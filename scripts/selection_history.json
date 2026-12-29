@@ -1,0 +1,3915 @@
+[
+ {
+  "title": "和大模型创业者聊一聊",
+  "type": "roundtable",
+  "slug": "ChatGPT时代的大模型创业",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "潘乱（「乱翻书」主理人，主持）",
+   "周明（澜舟科技创始人兼 CEO）",
+   "黄民烈（清华大学副教授、聆心智能创始人）",
+   "罗江春（一览科技创始人兼 CEO）",
+   "肖涵（Jina AI 创始人兼 CEO）",
+   "龙海涛（启元世界联合创始人兼 CTO）"
+  ],
+  "entrepreneurs": [
+   "周明",
+   "黄民烈",
+   "罗江春",
+   "肖涵",
+   "龙海涛"
+  ],
+  "roles": [
+   "澜舟科技创始人兼 CEO",
+   "清华大学副教授、聆心智能创始人",
+   "一览科技创始人兼 CEO",
+   "Jina AI 创始人兼 CEO",
+   "启元世界联合创始人兼 CTO"
+  ],
+  "interviewers": [
+   "张鹏",
+   "潘乱"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 圆桌讨论",
+  "team": "",
+  "tags": [
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/Ag9toSCE3qX4nMqezA7Vvw",
+  "key": "2247515122_1",
+  "date": "2023-03-14",
+  "path": "roundtables/2023/圆桌_ChatGPT时代的大模型创业_2023-03-14.md"
+ },
+ {
+  "title": "李彦宏复盘文心一言",
+  "type": "interview",
+  "team": "百度",
+  "interviewees": [
+   "李彦宏"
+  ],
+  "roles": [
+   "创始人、董事长兼 CEO"
+  ],
+  "entrepreneurs": [
+   "李彦宏"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "文心一言发布后对谈",
+  "tags": [
+   "大模型",
+   "文心一言",
+   "百度"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/5WovR-p_aqNbUN_-iA661w",
+  "key": "2247515128_1",
+  "date": "2023-03-24",
+  "path": "interviews/2023/对话_百度_李彦宏_2023-03-24.md"
+ },
+ {
+  "title": "张鹏对谈傅盛、王俊煜、潘乱",
+  "type": "roundtable",
+  "slug": "大模型时代的产品经理",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "潘乱（「乱翻书」主理人，主持）",
+   "傅盛（猎户星空董事长）",
+   "王俊煜（阅览室、豌豆荚创始人）"
+  ],
+  "entrepreneurs": [
+   "傅盛",
+   "王俊煜"
+  ],
+  "roles": [
+   "猎户星空董事长",
+   "阅览室、豌豆荚创始人"
+  ],
+  "interviewers": [
+   "张鹏",
+   "潘乱"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 圆桌讨论",
+  "team": "",
+  "tags": [
+   "AI 搜索",
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/L5U23FG7mMbBgdQv7TK-Kw",
+  "key": "2247515131_1",
+  "date": "2023-03-27",
+  "path": "roundtables/2023/圆桌_大模型时代的产品经理_2023-03-27.md"
+ },
+ {
+  "title": "张鹏对话李志飞",
+  "type": "interview",
+  "team": "出门问问",
+  "interviewees": [
+   "李志飞"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "李志飞"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "大模型",
+   "AI 创业"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/R8Lm8dG9YZMF3Gdxxxg5Pw",
+  "key": "2247515135_1",
+  "date": "2023-04-02",
+  "path": "interviews/2023/对话_出门问问_李志飞_2023-04-02.md"
+ },
+ {
+  "title": "张鹏对谈王俊煜、李志飞",
+  "type": "roundtable",
+  "slug": "ChatGPT插件与互联网格局",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "王俊煜（阅览室、豌豆荚创始人）",
+   "李志飞（出门问问创始人兼 CEO）"
+  ],
+  "entrepreneurs": [
+   "王俊煜",
+   "李志飞"
+  ],
+  "roles": [
+   "阅览室、豌豆荚创始人",
+   "出门问问创始人兼 CEO"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 圆桌讨论",
+  "team": "",
+  "tags": [
+   "AI 搜索"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/alhwRFi55mYuz-RZhhRM1A",
+  "key": "2247515140_1",
+  "date": "2023-04-12",
+  "path": "roundtables/2023/圆桌_ChatGPT插件与互联网格局_2023-04-12.md"
+ },
+ {
+  "title": "NV、OpenAI官方合作的中国创业公司",
+  "type": "interview",
+  "team": "Zilliz",
+  "interviewees": [
+   "星爵"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "星爵"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "向量数据库",
+   "大模型",
+   "基础设施"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/htHIuuKbRulVgQ6gsuWiBg",
+  "key": "2247515171_1",
+  "date": "2023-05-12",
+  "path": "interviews/2023/对话_Zilliz_星爵_2023-05-12.md"
+ },
+ {
+  "title": "对话 Anker CEO 阳萌",
+  "type": "interview",
+  "team": "安克创新",
+  "interviewees": [
+   "阳萌"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "阳萌"
+  ],
+  "interviewers": [
+   "GLOBAL READY"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "GLOBAL READY 专访",
+  "tags": [
+   "硬件",
+   "出海",
+   "组织管理"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/QjDn7p95EFLnVZdWsuiVVg",
+  "key": "2247515174_1",
+  "date": "2023-05-15",
+  "path": "interviews/2023/对话_安克创新_阳萌_2023-05-15.md"
+ },
+ {
+  "title": "印象笔记唐毅",
+  "type": "interview",
+  "team": "印象笔记",
+  "interviewees": [
+   "唐毅"
+  ],
+  "roles": [
+   "CEO"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "大模型",
+   "笔记",
+   "效率工具"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/hG99fWkZRG4JkCl1Gvk__w",
+  "key": "2247515188_1",
+  "date": "2023-05-30",
+  "path": "interviews/2023/对话_印象笔记_唐毅_2023-05-30.md"
+ },
+ {
+  "title": "《云·原神》之后是《云·幻塔》",
+  "type": "interview",
+  "team": "蔚领时代",
+  "interviewees": [
+   "郭建君"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "郭建君"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "云游戏",
+   "VR"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/fz9ZBHs4tm95oJgH0WdAsg",
+  "key": "2247515191_1",
+  "date": "2023-06-02",
+  "path": "interviews/2023/对话_蔚领时代_郭建君_2023-06-02.md"
+ },
+ {
+  "title": "对话面壁智能李大海",
+  "type": "interview",
+  "team": "面壁智能",
+  "interviewees": [
+   "李大海"
+  ],
+  "roles": [
+   "联合创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "李大海"
+  ],
+  "interviewers": [
+   "凌梓郡",
+   "卫诗婕"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "大模型",
+   "开源"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/DTwdz_QA5EFGDbjaQBwaaQ",
+  "key": "2247515210_1",
+  "date": "2023-06-26",
+  "path": "interviews/2023/对话_面壁智能_李大海_2023-06-26.md"
+ },
+ {
+  "title": "Moka李国兴",
+  "type": "interview",
+  "team": "Moka",
+  "interviewees": [
+   "李国兴"
+  ],
+  "roles": [
+   "联合创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "李国兴"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "SaaS",
+   "大模型",
+   "人力资源"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/FPvvxfP87FIYUmoH-IYCnQ",
+  "key": "2247515217_1",
+  "date": "2023-07-03",
+  "path": "interviews/2023/对话_Moka_李国兴_2023-07-03.md"
+ },
+ {
+  "title": "百川智能王小川：大模型创业100天",
+  "type": "interview",
+  "team": "百川智能",
+  "interviewees": [
+   "王小川"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "王小川"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2023",
+  "tags": [
+   "大模型",
+   "开源",
+   "创业"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/BGlbXqpjRh5xEQZiZeiQYA",
+  "key": "2247515234_1",
+  "date": "2023-07-22",
+  "path": "interviews/2023/对话_百川智能_王小川_2023-07-22.md"
+ },
+ {
+  "title": "傅盛的AI-Native创业思考",
+  "type": "talk",
+  "team": "猎户星空",
+  "interviewees": [
+   "傅盛"
+  ],
+  "roles": [
+   "董事长"
+  ],
+  "entrepreneurs": [
+   "傅盛"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2023 演讲",
+  "tags": [
+   "AI 创业",
+   "大模型",
+   "应用"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/Ei6ZvdbC9POYxC1uvS-K5Q",
+  "key": "2247515235_1",
+  "date": "2023-07-23",
+  "path": "talks/2023/演讲_猎户星空_傅盛_2023-07-23.md"
+ },
+ {
+  "title": "周鸿祎的大模型产品方法论",
+  "type": "talk",
+  "team": "360 集团",
+  "interviewees": [
+   "周鸿祎"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "周鸿祎"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2023 演讲",
+  "tags": [
+   "大模型",
+   "企业服务",
+   "360"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/z4j_Q1REF8EOAx1T4IoL4A",
+  "key": "2247515236_1",
+  "date": "2023-07-24",
+  "path": "talks/2023/演讲_360 集团_周鸿祎_2023-07-24.md"
+ },
+ {
+  "title": "无法想象全闭源的世界",
+  "type": "roundtable",
+  "slug": "AGI大会开源圆桌",
+  "participants": [
+   "陈昱（云启资本合伙人，主持）",
+   "刘聪（BentoML 亚太区负责人）",
+   "罗璇（RWKV、Syrius 炬星联合创始人）",
+   "尹一峰（Hugging Face 机器学习工程师）",
+   "郑屹州（Stability AI 技术产品总监）",
+   "张萌（TabbyML 创始人）"
+  ],
+  "entrepreneurs": [
+   "罗璇",
+   "张萌"
+  ],
+  "roles": [
+   "RWKV、Syrius 炬星联合创始人",
+   "TabbyML 创始人"
+  ],
+  "interviewers": [
+   "陈昱"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2023 开源圆桌",
+  "team": "",
+  "tags": [
+   "开源"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/zFjcdCUWVbnWCNArmqsF6g",
+  "key": "2247515237_1",
+  "date": "2023-07-25",
+  "path": "roundtables/2023/圆桌_AGI大会开源圆桌_2023-07-25.md"
+ },
+ {
+  "title": "AI-Native的产品要怎么做",
+  "type": "panel",
+  "slug": "AI Native产品方法论",
+  "participants": [
+   "李国锐（即时设计创始人兼 CEO）",
+   "肖弘（Monica.im 创始人）",
+   "张鹏（极客公园创始人兼总裁，主持）"
+  ],
+  "entrepreneurs": [
+   "李国锐",
+   "肖弘"
+  ],
+  "roles": [
+   "即时设计创始人兼 CEO",
+   "Monica.im 创始人"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2023",
+  "team": "",
+  "tags": [],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/LR1KAHnWtxFlVlJqnAkNHw",
+  "key": "2247515239_1",
+  "date": "2023-07-28",
+  "path": "panels/2023/对谈_AI Native产品方法论_2023-07-28.md"
+ },
+ {
+  "title": "国内顶流模型层和中间层",
+  "type": "roundtable",
+  "slug": "模型层与中间层看大模型落地",
+  "participants": [
+   "张鹏（智谱 AI CEO）",
+   "星爵（Zilliz 创始人兼 CEO）",
+   "张路宇（Dify AI 创始人兼 CEO）",
+   "张鹏（极客公园创始人兼总裁，主持）"
+  ],
+  "entrepreneurs": [
+   "张鹏（智谱 AI CEO）",
+   "星爵",
+   "张路宇"
+  ],
+  "roles": [
+   "智谱 AI CEO",
+   "Zilliz 创始人兼 CEO",
+   "Dify AI 创始人兼 CEO"
+  ],
+  "interviewers": [
+   "张鹏（智谱 AI CEO）",
+   "星爵",
+   "张路宇",
+   "张鹏（极客公园创始人兼总裁）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "team": "",
+  "tags": [
+   "基础设施",
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/IqMxkJsi4vGvePCUCTgF2Q",
+  "key": "2247515280_1",
+  "date": "2023-09-21",
+  "path": "roundtables/2023/圆桌_模型层与中间层看大模型落地_2023-09-21.md"
+ },
+ {
+  "title": "大模型时代，未来所有公司都是 Data+AI 公司",
+  "type": "interview",
+  "team": "Kyligence",
+  "interviewees": [
+   "韩卿"
+  ],
+  "roles": [
+   "联合创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "韩卿"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "数据",
+   "AI",
+   "企业服务"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/v0LidIZK0gYkpr0fP8wSiw",
+  "key": "2247515282_1",
+  "date": "2023-09-25",
+  "path": "interviews/2023/对话_Kyligence_韩卿_2023-09-25.md"
+ },
+ {
+  "title": "对话声网 RTE 创新大赛三强",
+  "type": "roundtable",
+  "slug": "RTE创新大赛三强",
+  "participants": [
+   "曾振（舞指科技创始人兼 CEO）",
+   "邵鹏（萤火空间创始人兼 CTO）",
+   "张天夫（弥知科技创始人兼 CEO）"
+  ],
+  "entrepreneurs": [
+   "曾振",
+   "邵鹏",
+   "张天夫"
+  ],
+  "roles": [
+   "舞指科技创始人兼 CEO",
+   "萤火空间创始人兼 CTO",
+   "弥知科技创始人兼 CEO"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "声网 RTE2023 创新大赛三强访谈",
+  "team": "",
+  "tags": [
+   "出海"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/l2LaooN6-jRWuXw9SqSM_g",
+  "key": "2247515317_1",
+  "date": "2023-11-03",
+  "path": "roundtables/2023/圆桌_RTE创新大赛三强_2023-11-03.md"
+ },
+ {
+  "title": "AutoGame：AI 原生游戏的尝试和思考",
+  "type": "talk",
+  "team": "AutoGame",
+  "interviewees": [
+   "张昊阳"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "张昊阳"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground Workshop 分享（2023-10）",
+  "tags": [
+   "AI 游戏",
+   "Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/6phl9rwT75dj_JPYTILu_w",
+  "key": "2247515329_1",
+  "date": "2023-11-16",
+  "path": "talks/2023/演讲_AutoGame_张昊阳_2023-11-16.md"
+ },
+ {
+  "title": "张鹏对话谢欣",
+  "type": "interview",
+  "team": "飞书",
+  "interviewees": [
+   "谢欣"
+  ],
+  "roles": [
+   "飞书 CEO"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "飞书",
+   "协同办公",
+   "AI 办公"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/NYLSZyRKxBe4StrFl90Sbw",
+  "key": "2247515339_1",
+  "date": "2023-11-27",
+  "path": "interviews/2023/对话_飞书_谢欣_2023-11-27.md"
+ },
+ {
+  "title": "月之暗面杨植麟",
+  "type": "interview",
+  "team": "月之暗面 Moonshot AI",
+  "interviewees": [
+   "杨植麟"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "杨植麟"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "大模型",
+   "Kimi",
+   "创业"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/nYHicm9MVewV6LEhwimZHg",
+  "key": "2247515340_1",
+  "date": "2023-11-28",
+  "path": "interviews/2023/对话_月之暗面 Moonshot AI_杨植麟_2023-11-28.md"
+ },
+ {
+  "title": "王小川创业 8 个月",
+  "type": "interview",
+  "team": "百川智能",
+  "interviewees": [
+   "王小川"
+  ],
+  "roles": [
+   "创始人、CEO"
+  ],
+  "entrepreneurs": [
+   "王小川"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "大模型",
+   "百川智能",
+   "PMF"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/lTjN-bZpMKlDex8XjKh9SQ",
+  "key": "2247515356_1",
+  "date": "2023-12-16",
+  "path": "interviews/2023/对话_百川智能_王小川_2023-12-16.md"
+ },
+ {
+  "title": "小熊猫生物：释放合成生物学技术",
+  "type": "interview",
+  "team": "小熊猫生物",
+  "interviewees": [
+   "郭昊天"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "郭昊天"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder 100 专访",
+  "tags": [
+   "合成生物",
+   "生物计算"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/WqMOIDxZp9I8glY3oM-siA",
+  "key": "2247515153_1",
+  "date": "2023-04-25",
+  "path": "interviews/2023/对话_小熊猫生物_郭昊天_2023-04-25.md"
+ },
+ {
+  "title": "ToB 公司如何在东南亚拿下第一桶金",
+  "type": "talk",
+  "team": "WIZ.AI",
+  "interviewees": [
+   "陆剑锋"
+  ],
+  "roles": [
+   "董事长、联合创始人"
+  ],
+  "entrepreneurs": [
+   "陆剑锋"
+  ],
+  "interviewers": [
+   "GLOBAL READY"
+  ],
+  "editors": [
+   "GLOBAL READY"
+  ],
+  "occasion": "GLOBAL READY 闭门分享（2023-04）",
+  "tags": [
+   "出海",
+   "东南亚",
+   "ToB"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/96YFDcfaiVAQSnBJPm-obA",
+  "key": "2247515155_2",
+  "date": "2023-04-26",
+  "path": "talks/2023/演讲_WIZ.AI_陆剑锋_2023-04-26.md"
+ },
+ {
+  "title": "拥抱东南亚市场前的「思想准备」",
+  "type": "talk",
+  "team": "ATM Capital",
+  "interviewees": [
+   "屈田"
+  ],
+  "roles": [
+   "创始合伙人"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Global Ready"
+  ],
+  "editors": [
+   "Global Ready"
+  ],
+  "occasion": "GLOBAL READY 社区活动分享",
+  "tags": [
+   "出海",
+   "东南亚",
+   "投资"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/pym0WTyr6zpFpAEPGcqgvA",
+  "key": "2247515126_1",
+  "date": "2023-03-20",
+  "path": "talks/2023/演讲_ATM Capital_屈田_2023-03-20.md"
+ },
+ {
+  "title": "创业者深度解读苹果Vision Pro",
+  "type": "roundtable",
+  "slug": "VisionPro与XR行业",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "夏勇峰（蜂巢科技创始人、董事长兼 CEO）",
+   "戴若犁（诺亦腾联合创始人兼 CTO）",
+   "朱力（光鉴科技创始人兼 CEO）"
+  ],
+  "entrepreneurs": [
+   "夏勇峰",
+   "戴若犁",
+   "朱力"
+  ],
+  "roles": [
+   "蜂巢科技创始人、董事长兼 CEO",
+   "诺亦腾联合创始人兼 CTO",
+   "光鉴科技创始人兼 CEO"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 苹果发布会直播（2023-06-06）",
+  "team": "",
+  "tags": [],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/bzrXF9hOaa74JRcZiylTXQ",
+  "key": "2247515196_1",
+  "date": "2023-06-07",
+  "path": "roundtables/2023/圆桌_VisionPro与XR行业_2023-06-07.md"
+ },
+ {
+  "title": "闭门交流纪要：大模型在机器人领域",
+  "type": "livestream",
+  "slug": "大模型与机器人闭门交流",
+  "participants": [
+   "行业资深创业者、投资人、科学家（匿名）"
+  ],
+  "entrepreneurs": [],
+  "roles": [],
+  "interviewers": [
+   "变量资本",
+   "吴江",
+   "王式"
+  ],
+  "editors": [
+   "变量资本"
+  ],
+  "occasion": "Tech Insight Corner 第 2 期（变量资本闭门交流）",
+  "team": "变量资本",
+  "tags": [
+   "大模型",
+   "机器人",
+   "闭门会"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/NgzxhAu6d96tN_IjDugIKQ",
+  "key": "2247515193_1",
+  "date": "2023-06-04",
+  "path": "livestreams/2023/活动_大模型与机器人闭门交流_2023-06-04.md"
+ },
+ {
+  "title": "张鹏、潘乱对谈白鸦、肖弘",
+  "type": "panel",
+  "slug": "大模型时代的产品经理",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁）",
+   "潘乱（「乱翻书」主理人）",
+   "白鸦（有赞创始人兼 CEO）",
+   "肖弘（Monica 创始人）"
+  ],
+  "entrepreneurs": [
+   "白鸦",
+   "肖弘"
+  ],
+  "roles": [
+   "有赞创始人兼 CEO",
+   "Monica 创始人"
+  ],
+  "interviewers": [
+   "张鹏",
+   "潘乱"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "team": "",
+  "tags": [
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/DUxkTpgdXgAGcVBjf-0cPg",
+  "key": "2247515384_1",
+  "date": "2024-01-17",
+  "path": "panels/2024/对谈_大模型时代的产品经理_2024-01-17.md"
+ },
+ {
+  "title": "张鹏对话 Pika 创始人 Demi",
+  "type": "interview",
+  "team": "Pika Labs",
+  "interviewees": [
+   "Demi Guo"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "Demi Guo"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "硅谷深度交流",
+  "tags": [
+   "AI 视频",
+   "视频生成",
+   "创业"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/8QMkfyKXXuLPqQvr-VptSg",
+  "key": "2247515399_1",
+  "date": "2024-02-04",
+  "path": "interviews/2024/对话_Pika Labs_Demi Guo_2024-02-04.md"
+ },
+ {
+  "title": "创业者聊 Sora",
+  "type": "roundtable",
+  "slug": "创业者聊Sora",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "Demi Guo（Pika Labs Co-founder & CEO）",
+   "胡渊鸣（Meshy.ai Co-Founder & CEO）",
+   "杨植麟（Moonshot AI Founder & CEO）"
+  ],
+  "entrepreneurs": [
+   "Demi Guo",
+   "胡渊鸣",
+   "杨植麟"
+  ],
+  "roles": [
+   "Pika Labs Co-founder & CEO",
+   "Meshy.ai Co-Founder & CEO",
+   "Moonshot AI Founder & CEO"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Global Ready 闭门分享（2024-02）",
+  "team": "",
+  "tags": [],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/wUH9ee4HJmyP24mADltJbQ",
+  "key": "2247515420_1",
+  "date": "2024-02-28",
+  "path": "roundtables/2024/圆桌_创业者聊Sora_2024-02-28.md"
+ },
+ {
+  "title": "国内创业者和投资人如何看待 Figure 01",
+  "type": "roundtable",
+  "slug": "Figure01与具身智能",
+  "participants": [
+   "李志飞（出门问问创始人兼 CEO）",
+   "韩峰涛（千寻 SpiritAI CEO）",
+   "曹巍（蓝驰创投合伙人）"
+  ],
+  "entrepreneurs": [
+   "李志飞",
+   "韩峰涛"
+  ],
+  "roles": [
+   "出门问问创始人兼 CEO",
+   "千寻 SpiritAI CEO"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "群访",
+  "team": "",
+  "tags": [
+   "具身智能"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/BxbHzmBV976q537G30u93A",
+  "key": "2247515438_1",
+  "date": "2024-03-16",
+  "path": "roundtables/2024/圆桌_Figure01与具身智能_2024-03-16.md"
+ },
+ {
+  "title": "10位拿到钱的AI创业者",
+  "type": "roundtable",
+  "slug": "10位AI创业者访谈",
+  "participants": [
+   "唐家渝（生数科技联合创始人兼 CEO）",
+   "徐怀哲（Morph AI 创始人兼 CEO）",
+   "郭人通（Zilliz 合伙人兼产品负责人）",
+   "李笛（小冰公司 CEO）",
+   "周健（澜码科技创始人兼 CEO）",
+   "曾国洋（面壁智能 CTO）",
+   "夏立雪（无问芯穹联合创始人兼 CEO）",
+   "尤洋（潞晨科技创始人）",
+   "周泽安（必优科技 CEO）",
+   "胡成文（深势科技 CTO）"
+  ],
+  "entrepreneurs": [
+   "唐家渝",
+   "徐怀哲",
+   "李笛",
+   "周健",
+   "夏立雪",
+   "尤洋",
+   "周泽安"
+  ],
+  "roles": [
+   "生数科技联合创始人兼 CEO",
+   "Morph AI 创始人兼 CEO",
+   "小冰公司 CEO",
+   "澜码科技创始人兼 CEO",
+   "无问芯穹联合创始人兼 CEO",
+   "潞晨科技创始人",
+   "必优科技 CEO"
+  ],
+  "interviewers": [
+   "FP 研究中心"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "FP 研究中心 2023 年融资盘点访谈",
+  "team": "",
+  "tags": [
+   "基础设施",
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/jRPn9xFFQpgbA0MxtEo5bg",
+  "key": "2247515450_1",
+  "date": "2024-03-28",
+  "path": "roundtables/2024/圆桌_10位AI创业者访谈_2024-03-28.md"
+ },
+ {
+  "title": "张鹏对谈安克阳萌",
+  "type": "interview",
+  "team": "安克创新",
+  "interviewees": [
+   "阳萌"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "阳萌"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "AI 硬件",
+   "大模型",
+   "硬件"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/n9s63T7fSD0Y0KQmOojHGQ",
+  "key": "2247515452_1",
+  "date": "2024-03-30",
+  "path": "interviews/2024/对话_安克创新_阳萌_2024-03-30.md"
+ },
+ {
+  "title": "腾讯大模型落地实操",
+  "type": "talk",
+  "team": "腾讯云",
+  "interviewees": [
+   "叶帆"
+  ],
+  "roles": [
+   "腾讯云异构 AI 研发副总监"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 闭门分享",
+  "tags": [
+   "大模型",
+   "推理引擎",
+   "企业服务"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/AOS8C1IYD-WQ56EbmOZ8EQ",
+  "key": "2247515459_1",
+  "date": "2024-04-09",
+  "path": "talks/2024/演讲_腾讯云_叶帆_2024-04-09.md"
+ },
+ {
+  "title": "张鹏对话无问芯穹夏立雪",
+  "type": "interview",
+  "team": "无问芯穹",
+  "interviewees": [
+   "夏立雪"
+  ],
+  "roles": [
+   "联合创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "夏立雪"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "大模型",
+   "算力",
+   "基础设施"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/Wz_ho8QCzTP126VB7Zdg5A",
+  "key": "2247515463_1",
+  "date": "2024-04-15",
+  "path": "interviews/2024/对话_无问芯穹_夏立雪_2024-04-15.md"
+ },
+ {
+  "title": "张鹏、傅盛&方汉",
+  "type": "roundtable",
+  "slug": "AI搜索与OpenAI",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "方汉（昆仑万维董事长兼 CEO）",
+   "傅盛（猎豹移动董事长兼 CEO、猎户星空董事长）"
+  ],
+  "entrepreneurs": [
+   "方汉",
+   "傅盛"
+  ],
+  "roles": [
+   "昆仑万维董事长兼 CEO",
+   "猎豹移动董事长兼 CEO、猎户星空董事长"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "team": "",
+  "tags": [
+   "AI 搜索"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/jM_ekKndQkROfzTaiqVvjQ",
+  "key": "2247515489_1",
+  "date": "2024-05-16",
+  "path": "roundtables/2024/圆桌_AI搜索与OpenAI_2024-05-16.md"
+ },
+ {
+  "title": "王小川：「百小应」发布后",
+  "type": "talk",
+  "team": "百川智能",
+  "interviewees": [
+   "王小川"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "王小川"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "百川智能发布会问答整理",
+  "tags": [
+   "大模型",
+   "百小应",
+   "AI 应用"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/_e1x_1kocVXeP1iUHpVTbg",
+  "key": "2247515494_1",
+  "date": "2024-05-22",
+  "path": "talks/2024/演讲_百川智能_王小川_2024-05-22.md"
+ },
+ {
+  "title": "MiniMax 闫俊杰",
+  "type": "interview",
+  "team": "MiniMax",
+  "interviewees": [
+   "闫俊杰"
+  ],
+  "roles": [
+   "创始人、CEO"
+  ],
+  "entrepreneurs": [
+   "闫俊杰"
+  ],
+  "interviewers": [
+   "张鹏",
+   "黎诗韵"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "大模型",
+   "MiniMax",
+   "创业"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/6h9YlzDQUyof_nFO_ci3Mw",
+  "key": "2247515496_1",
+  "date": "2024-05-24",
+  "path": "interviews/2024/对话_MiniMax_闫俊杰_2024-05-24.md"
+ },
+ {
+  "title": "对话李开复",
+  "type": "interview",
+  "team": "零一万物",
+  "interviewees": [
+   "李开复"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "李开复"
+  ],
+  "interviewers": [
+   "张鹏",
+   "连冉"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "大模型",
+   "零一万物",
+   "创业"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/Z0ftjUn-zN0fFabuXazWmg",
+  "key": "2247515514_1",
+  "date": "2024-06-12",
+  "path": "interviews/2024/对话_零一万物_李开复_2024-06-12.md"
+ },
+ {
+  "title": "对话王小川：除了杀时间",
+  "type": "interview",
+  "team": "百川智能",
+  "interviewees": [
+   "王小川"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "王小川"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2024",
+  "tags": [
+   "大模型",
+   "AI 应用"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/cXs-NaZF5uPv4HXN6enuRA",
+  "key": "2247515524_1",
+  "date": "2024-06-22",
+  "path": "interviews/2024/对话_百川智能_王小川_2024-06-22.md"
+ },
+ {
+  "title": "对话杨植麟：聚焦生产力",
+  "type": "interview",
+  "team": "月之暗面 Moonshot AI",
+  "interviewees": [
+   "杨植麟"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "杨植麟"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2024",
+  "tags": [
+   "大模型",
+   "Kimi"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/-S5xy1-H4izX_QbLEnqTEw",
+  "key": "2247515525_1",
+  "date": "2024-06-23",
+  "path": "interviews/2024/对话_月之暗面 Moonshot AI_杨植麟_2024-06-23.md"
+ },
+ {
+  "title": "对话爱诗科技王长虎",
+  "type": "interview",
+  "team": "爱诗科技",
+  "interviewees": [
+   "王长虎"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "王长虎"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2024",
+  "tags": [
+   "AI 视频",
+   "视频生成"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/pV_ZqqBBDxW-zpLCC1Pnbw",
+  "key": "2247515526_1",
+  "date": "2024-06-24",
+  "path": "interviews/2024/对话_爱诗科技_王长虎_2024-06-24.md"
+ },
+ {
+  "title": "创新工场汪华",
+  "type": "talk",
+  "team": "创新工场",
+  "interviewees": [
+   "汪华"
+  ],
+  "roles": [
+   "管理合伙人"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2024 演讲",
+  "tags": [
+   "AI 应用",
+   "投资"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/3BUMw7JshFZcoF-7BCoG4A",
+  "key": "2247515527_1",
+  "date": "2024-06-25",
+  "path": "talks/2024/演讲_创新工场_汪华_2024-06-25.md"
+ },
+ {
+  "title": "对话面壁智能李大海",
+  "type": "interview",
+  "team": "面壁智能",
+  "interviewees": [
+   "李大海"
+  ],
+  "roles": [
+   "联合创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "李大海"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "大模型",
+   "端侧模型",
+   "开源"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/VWLanTvrZ9oIFUtcMHnSDg",
+  "key": "2247515528_2",
+  "date": "2024-06-26",
+  "path": "interviews/2024/对话_面壁智能_李大海_2024-06-26.md"
+ },
+ {
+  "title": "两位硬件创业者之间的对话",
+  "type": "panel",
+  "slug": "AI硬件创业对话",
+  "participants": [
+   "阳萌（安克创新创始人兼 CEO）",
+   "杨健勃（可以科技创始人兼 CEO）"
+  ],
+  "entrepreneurs": [
+   "阳萌",
+   "杨健勃"
+  ],
+  "roles": [
+   "安克创新创始人兼 CEO",
+   "可以科技创始人兼 CEO"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 对话",
+  "team": "",
+  "tags": [
+   "AI 硬件",
+   "Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/Doll1Qq2EMggoKF1HGg2zA",
+  "key": "2247515531_1",
+  "date": "2024-06-29",
+  "path": "panels/2024/对谈_AI硬件创业对话_2024-06-29.md"
+ },
+ {
+  "title": "对话无限光年创始人漆远",
+  "type": "interview",
+  "team": "无限光年",
+  "interviewees": [
+   "漆远"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "漆远"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "大模型",
+   "Scaling Law",
+   "AI 落地"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/r4tL2-tVRiA_7uYDxNpqvQ",
+  "key": "2247515536_1",
+  "date": "2024-07-04",
+  "path": "interviews/2024/对话_无限光年_漆远_2024-07-04.md"
+ },
+ {
+  "title": "蛙蛙写作如何找到AI产品的PMF",
+  "type": "interview",
+  "team": "波形智能",
+  "interviewees": [
+   "姜昱辰"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "姜昱辰"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "AI 写作",
+   "大模型",
+   "PMF"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/5LWRpVeTXC3J42olz_fUvg",
+  "key": "2247515564_1",
+  "date": "2024-08-02",
+  "path": "interviews/2024/对话_波形智能_姜昱辰_2024-08-02.md"
+ },
+ {
+  "title": "张鹏对话夏勇峰",
+  "type": "interview",
+  "team": "蜂巢科技",
+  "interviewees": [
+   "夏勇峰"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "夏勇峰"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "AI 硬件",
+   "智能眼镜"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/djyFGhuDhdTsq4WtAAzkpA",
+  "key": "2247515578_1",
+  "date": "2024-08-12",
+  "path": "interviews/2024/对话_蜂巢科技_夏勇峰_2024-08-12.md"
+ },
+ {
+  "title": "宇树科技王兴兴：具身智能才能通往AGI",
+  "type": "interview",
+  "team": "宇树科技",
+  "interviewees": [
+   "王兴兴"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "王兴兴"
+  ],
+  "interviewers": [
+   "黎诗韵"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "具身智能",
+   "机器人"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/4iXiLPYrV0hd8keHchOe0Q",
+  "key": "2247515598_1",
+  "date": "2024-08-31",
+  "path": "interviews/2024/对话_宇树科技_王兴兴_2024-08-31.md"
+ },
+ {
+  "title": "20万周活，50%次月留存",
+  "type": "interview",
+  "team": "捏Ta",
+  "interviewees": [
+   "胡修涵"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "胡修涵"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 陪伴",
+   "AI 内容",
+   "创业"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/k9ndoREcDWqpsh6eKGu0NA",
+  "key": "2247515609_1",
+  "date": "2024-09-12",
+  "path": "interviews/2024/对话_捏Ta_胡修涵_2024-09-12.md"
+ },
+ {
+  "title": "o1发布后，信息量最大的圆桌对话",
+  "type": "roundtable",
+  "slug": "o1与模型技术路径",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "杨植麟（月之暗面创始人兼 CEO）",
+   "姜大昕（阶跃星辰创始人兼 CEO）",
+   "朱军（生数科技首席科学家、清华大学教授）"
+  ],
+  "entrepreneurs": [
+   "杨植麟",
+   "姜大昕"
+  ],
+  "roles": [
+   "月之暗面创始人兼 CEO",
+   "阶跃星辰创始人兼 CEO"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "2024 云栖大会圆桌实录",
+  "team": "",
+  "tags": [
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/CRqWYDVM6wM-_oI8u_vbuw",
+  "key": "2247515616_1",
+  "date": "2024-09-19",
+  "path": "roundtables/2024/圆桌_o1与模型技术路径_2024-09-19.md"
+ },
+ {
+  "title": "微亿智造CEO",
+  "type": "interview",
+  "team": "微亿智造",
+  "interviewees": [
+   "张志琦",
+   "贺岩"
+  ],
+  "roles": [
+   "微亿智造董事长兼 CEO",
+   "捷勃特机器人副总裁兼 CTO"
+  ],
+  "entrepreneurs": [
+   "张志琦"
+  ],
+  "interviewers": [
+   "艾之"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "具身智能",
+   "工业机器人"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/s5lMLrBggmkDVNlIJxzQYQ",
+  "key": "2247515641_1",
+  "date": "2024-10-21",
+  "path": "interviews/2024/对话_微亿智造_张志琦_贺岩_2024-10-21.md"
+ },
+ {
+  "title": "不只是YC、a16z",
+  "type": "interview",
+  "team": "Foothill Ventures（清源创投）",
+  "interviewees": [
+   "邵旭辉"
+  ],
+  "roles": [
+   "合伙人"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Founder Park 研究中心"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "FP 研究中心「海外融资入门」系列",
+  "tags": [
+   "投资",
+   "硅谷",
+   "融资"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/bOrqRoiOZ_5XdkqDBd_Fzg",
+  "key": "2247515647_2",
+  "date": "2024-10-27",
+  "path": "interviews/2024/对话_Foothill Ventures（清源创投）_邵旭辉_2024-10-27.md"
+ },
+ {
+  "title": "独立开发者idoubi",
+  "type": "interview",
+  "team": "独立开发者",
+  "interviewees": [
+   "idoubi"
+  ],
+  "roles": [
+   "独立开发者"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "独立开发",
+   "AI 产品"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/2Y645rrTCBDQo3aeem05tw",
+  "key": "2247515649_1",
+  "date": "2024-10-29",
+  "path": "interviews/2024/对话_独立开发者_idoubi_2024-10-29.md"
+ },
+ {
+  "title": "对话Kyth",
+  "type": "interview",
+  "team": "小宇宙",
+  "interviewees": [
+   "Kyth"
+  ],
+  "roles": [
+   "小宇宙 CEO"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "黎诗韵"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 播客",
+   "音频"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/7MVuK-hVjjKwOGYoVhULsw",
+  "key": "2247515650_2",
+  "date": "2024-10-30",
+  "path": "interviews/2024/对话_小宇宙_Kyth_2024-10-30.md"
+ },
+ {
+  "title": "RTE年度场景三强专访",
+  "type": "roundtable",
+  "slug": "RTE创新大赛三强",
+  "participants": [
+   "张颖峰（Infiniflow 创始人兼 CEO）",
+   "俞佳（聊会小天联合创始人）",
+   "孙邻家 Arvin（Traini 创始人）"
+  ],
+  "entrepreneurs": [
+   "张颖峰",
+   "俞佳",
+   "孙邻家 Arvin"
+  ],
+  "roles": [
+   "Infiniflow 创始人兼 CEO",
+   "聊会小天联合创始人",
+   "Traini 创始人"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "RTE 创新大赛三强访谈",
+  "team": "",
+  "tags": [
+   "AI 音乐",
+   "Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/X9j7iy04NFMi021tXNG2aQ",
+  "key": "2247515651_1",
+  "date": "2024-10-31",
+  "path": "roundtables/2024/圆桌_RTE创新大赛三强_2024-10-31.md"
+ },
+ {
+  "title": "秘塔科技专访",
+  "type": "interview",
+  "team": "秘塔科技",
+  "interviewees": [
+   "闵可锐"
+  ],
+  "roles": [
+   "CEO"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 搜索",
+   "秘塔"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/zI78lu9c9dTIQFq3OX_-fg",
+  "key": "2247515652_2",
+  "date": "2024-11-01",
+  "path": "interviews/2024/对话_秘塔科技_闵可锐_2024-11-01.md"
+ },
+ {
+  "title": "对话Me.bot产品负责人",
+  "type": "interview",
+  "team": "心识宇宙 / Me.bot",
+  "interviewees": [
+   "陈阳"
+  ],
+  "roles": [
+   "联合创始人、Me.bot 产品负责人"
+  ],
+  "entrepreneurs": [
+   "陈阳"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 陪伴",
+   "AI 笔记"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/y4ykiQ6AettInm5XB0VygQ",
+  "key": "2247515657_1",
+  "date": "2024-11-07",
+  "path": "interviews/2024/对话_心识宇宙 Me.bot_陈阳_2024-11-07.md"
+ },
+ {
+  "title": "对话百度智能云",
+  "type": "interview",
+  "team": "百度智能云",
+  "interviewees": [
+   "阮瑜",
+   "谢广军"
+  ],
+  "roles": [
+   "百度副总裁",
+   "百度副总裁"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "2024 百度世界大会",
+  "tags": [
+   "大模型",
+   "AI 应用",
+   "云计算"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/8vTM8QncLCtXQOoKBAz_lg",
+  "key": "2247515663_1",
+  "date": "2024-11-15",
+  "path": "interviews/2024/对话_百度智能云_阮瑜_谢广军_2024-11-15.md"
+ },
+ {
+  "title": "AI 创业出海欧洲，如何找到投资",
+  "type": "interview",
+  "team": "Airbridge Equity Partners",
+  "interviewees": [
+   "Jingyi Wang"
+  ],
+  "roles": [
+   "投资经理"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Founder Park 研究中心"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "FP 研究中心「海外融资入门」系列",
+  "tags": [
+   "投资",
+   "欧洲",
+   "融资"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/5zoGW8XOgdJdAUGgdhF59Q",
+  "key": "2247515664_2",
+  "date": "2024-11-17",
+  "path": "interviews/2024/对话_Airbridge Equity Partners_Jingyi Wang_2024-11-17.md"
+ },
+ {
+  "title": "对话王诗沐",
+  "type": "interview",
+  "team": "全灵 SEELE",
+  "interviewees": [
+   "王诗沐"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "王诗沐"
+  ],
+  "interviewers": [
+   "王式",
+   "Nico"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "3D AI",
+   "游戏",
+   "内容平台"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/Mb34Y4vMG1V739Ioepq83g",
+  "key": "2247515665_1",
+  "date": "2024-11-18",
+  "path": "interviews/2024/对话_全灵 SEELE_王诗沐_2024-11-18.md"
+ },
+ {
+  "title": "对话AIGCode创始人",
+  "type": "interview",
+  "team": "AIGCode",
+  "interviewees": [
+   "宿文",
+   "陈秋武"
+  ],
+  "roles": [
+   "CEO",
+   "CTO"
+  ],
+  "entrepreneurs": [
+   "宿文",
+   "陈秋武"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 编程",
+   "代码生成",
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/a1tPHmMvdJdhZh-Z4AKC7w",
+  "key": "2247515668_1",
+  "date": "2024-11-21",
+  "path": "interviews/2024/对话_AIGCode_宿文_陈秋武_2024-11-21.md"
+ },
+ {
+  "title": "张鹏对话生数科技",
+  "type": "interview",
+  "team": "生数科技",
+  "interviewees": [
+   "鲍凡"
+  ],
+  "roles": [
+   "联合创始人兼 CTO"
+  ],
+  "entrepreneurs": [
+   "鲍凡"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 视频",
+   "视频模型",
+   "Vidu"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/8_vd8kcSXrjOGshC6N5-dA",
+  "key": "2247515677_2",
+  "date": "2024-12-02",
+  "path": "interviews/2024/对话_生数科技_鲍凡_2024-12-02.md"
+ },
+ {
+  "title": "对话flomo少楠",
+  "type": "interview",
+  "team": "flomo",
+  "interviewees": [
+   "少楠"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "少楠"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "笔记",
+   "AI",
+   "产品"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/vLnnszKCN8gV8Wl3hO-R5w",
+  "key": "2247515678_1",
+  "date": "2024-12-03",
+  "path": "interviews/2024/对话_flomo_少楠_2024-12-03.md"
+ },
+ {
+  "title": "王小川：AI医疗",
+  "type": "interview",
+  "team": "百川智能",
+  "interviewees": [
+   "王小川"
+  ],
+  "roles": [
+   "创始人、CEO"
+  ],
+  "entrepreneurs": [
+   "王小川"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园 IF2025 创新大会",
+  "tags": [
+   "AI 医疗",
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/I-Dbpe9r7jYOMiFtGCEzzw",
+  "key": "2247515689_1",
+  "date": "2024-12-15",
+  "path": "interviews/2024/对话_百川智能_王小川_2024-12-15.md"
+ },
+ {
+  "title": "宇树科技王兴兴：5 年内",
+  "type": "interview",
+  "team": "宇树科技",
+  "interviewees": [
+   "王兴兴"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "王兴兴"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园 IF2025 创新大会",
+  "tags": [
+   "人形机器人",
+   "具身智能"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/omD8nqO2NdlRJJbfjvdVLw",
+  "key": "2247515690_2",
+  "date": "2024-12-16",
+  "path": "interviews/2024/对话_宇树科技_王兴兴_2024-12-16.md"
+ },
+ {
+  "title": "地平线余凯",
+  "type": "interview",
+  "team": "地平线",
+  "interviewees": [
+   "余凯"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "余凯"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园 IF2025 创新大会",
+  "tags": [
+   "自动驾驶",
+   "芯片"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/UlhtT_d3sFSL28tTW_pj8A",
+  "key": "2247515691_2",
+  "date": "2024-12-17",
+  "path": "interviews/2024/对话_地平线_余凯_2024-12-17.md"
+ },
+ {
+  "title": "做AI Infra，Dify",
+  "type": "talk",
+  "team": "Dify",
+  "interviewees": [
+   "张路宇"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "张路宇"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园 IF2025 创新大会演讲",
+  "tags": [
+   "AI Infra",
+   "开源",
+   "出海"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/OevfkyTn4BC-jF7x6t6VFw",
+  "key": "2247515693_2",
+  "date": "2024-12-19",
+  "path": "talks/2024/演讲_Dify_张路宇_2024-12-19.md"
+ },
+ {
+  "title": "对话谷歌科学家",
+  "type": "interview",
+  "team": "Google / Kaggle",
+  "interviewees": [
+   "Nenad Tomasev",
+   "D. Sculley"
+  ],
+  "roles": [
+   "谷歌专家",
+   "Kaggle CEO"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "2024 极客公园创新大会",
+  "tags": [
+   "智能体",
+   "强化学习",
+   "AI 社区"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/k1BovEMjpdsPD2TRIXbong",
+  "key": "2247515693_1",
+  "date": "2024-12-19",
+  "path": "interviews/2024/对话_Google Kaggle_Nenad Tomasev_D. Sculley_2024-12-19.md"
+ },
+ {
+  "title": "影石刘靖康：「AI 硬件」的战场",
+  "type": "interview",
+  "team": "影石 Insta360",
+  "interviewees": [
+   "刘靖康"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "刘靖康"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园 IF2025 创新大会",
+  "tags": [
+   "AI 硬件",
+   "影像",
+   "智能眼镜"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/SVDlKL11OxkGL1g8b-cR4A",
+  "key": "2247515697_2",
+  "date": "2024-12-24",
+  "path": "interviews/2024/对话_影石 Insta360_刘靖康_2024-12-24.md"
+ },
+ {
+  "title": "李继刚：AI都这么智能了",
+  "type": "talk",
+  "team": "",
+  "interviewees": [
+   "李继刚"
+  ],
+  "roles": [
+   "Prompt 布道师、读书人"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园 IF2025 创新大会演讲",
+  "tags": [
+   "提示词",
+   "Prompt",
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/GzleBPUiVlaI1VJ3N0LJww",
+  "key": "2247515701_2",
+  "date": "2024-12-30",
+  "path": "talks/2024/演讲_李继刚_2024-12-30.md"
+ },
+ {
+  "title": "为什么这一波 AI 创业还值得干",
+  "type": "talk",
+  "team": "极客公园",
+  "interviewees": [
+   "张鹏"
+  ],
+  "roles": [
+   "极客公园创始人兼总裁"
+  ],
+  "entrepreneurs": [
+   "张鹏"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2024 演讲",
+  "tags": [
+   "AI 创业",
+   "AGI"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/A1TJ0Q0w1ALD-kY2mLKTwA",
+  "key": "2247515533_1",
+  "date": "2024-07-01",
+  "path": "talks/2024/演讲_极客公园_张鹏_2024-07-01.md"
+ },
+ {
+  "title": "对话汪华、袁进辉：C.AI并购事件",
+  "type": "panel",
+  "slug": "C.AI并购与AI创业",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "袁进辉（硅基流动联合创始人兼 CEO）",
+   "汪华（创新工场联合首席执行官、管理合伙人）"
+  ],
+  "entrepreneurs": [
+   "袁进辉",
+   "汪华"
+  ],
+  "roles": [
+   "硅基流动联合创始人兼 CEO",
+   "创新工场联合首席执行官、管理合伙人"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园直播对话",
+  "team": "",
+  "tags": [],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/aHHodSSUbpQzHFQCOakESw",
+  "key": "2247516163_1",
+  "date": "2024-08-12",
+  "path": "panels/2024/对谈_C.AI并购与AI创业_2024-08-12.md"
+ },
+ {
+  "title": "张鹏对谈汪华、袁进辉、胡修涵",
+  "type": "roundtable",
+  "slug": "2025年AI创业趋势",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "汪华（创新工场管理合伙人）",
+   "袁进辉（硅基流动联合创始人兼 CEO）",
+   "胡修涵（捏Ta 创始人）"
+  ],
+  "entrepreneurs": [
+   "袁进辉",
+   "胡修涵"
+  ],
+  "roles": [
+   "硅基流动联合创始人兼 CEO",
+   "捏Ta 创始人"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "team": "",
+  "tags": [],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/icMvzkEXVYJ55E2PJ4_xGQ",
+  "key": "2247515703_1",
+  "date": "2025-01-01",
+  "path": "roundtables/2025/圆桌_2025年AI创业趋势_2025-01-01.md"
+ },
+ {
+  "title": "已经验证了PMF的AI Coding",
+  "type": "livestream",
+  "slug": "AI Coding的国内落地",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁）",
+   "宿文（AIGCode 创始人兼 CEO）",
+   "石扬（豆包 MarsCode 产品负责人）"
+  ],
+  "entrepreneurs": [
+   "宿文"
+  ],
+  "roles": [
+   "AIGCode 创始人兼 CEO"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "极客公园"
+  ],
+  "occasion": "极客公园「今夜科技谈」直播间（2024-12-27）",
+  "team": "",
+  "tags": [
+   "AI 编程"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/BCkurdlXXvO8QCLFTVs5dQ",
+  "key": "2247515706_2",
+  "date": "2025-01-06",
+  "path": "livestreams/2025/活动_AI Coding的国内落地_2025-01-06.md"
+ },
+ {
+  "title": "对话Mirumi创造者",
+  "type": "interview",
+  "team": "Yukai Engineering",
+  "interviewees": [
+   "青木俊介"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "青木俊介"
+  ],
+  "interviewers": [
+   "Li Yuan",
+   "苏子华"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "机器人",
+   "AI 陪伴",
+   "硬件"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/gIh6HBwPOusr8EFCOc2GIA",
+  "key": "2247515716_2",
+  "date": "2025-01-20",
+  "path": "interviews/2025/对话_Yukai Engineering_青木俊介_2025-01-20.md"
+ },
+ {
+  "title": "中美 AI 创业者的闭门讨论",
+  "type": "livestream",
+  "slug": "中美AI创业者闭门讨论",
+  "participants": [
+   "60 余位中外 AI 创业者与技术专家"
+  ],
+  "entrepreneurs": [],
+  "roles": [],
+  "interviewers": [
+   "Founder Park",
+   "Global Ready"
+  ],
+  "editors": [
+   "Founder Park"
+  ],
+  "occasion": "Founder Park × Global Ready 闭门讨论（2025-02-02）",
+  "team": "",
+  "tags": [
+   "Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/QCUUQgWwJAvWUZEQYJ-aMA",
+  "key": "2247515732_1",
+  "date": "2025-02-11",
+  "path": "livestreams/2025/活动_中美AI创业者闭门讨论_2025-02-11.md"
+ },
+ {
+  "title": "对谈闵可锐、方汉和吴翼",
+  "type": "roundtable",
+  "slug": "DeepSeek R1后的AI应用",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "闵可锐（秘塔科技 CEO）",
+   "方汉（昆仑万维董事长兼 CEO）",
+   "吴翼（清华大学交叉信息院助理教授）"
+  ],
+  "entrepreneurs": [
+   "闵可锐",
+   "方汉"
+  ],
+  "roles": [
+   "秘塔科技 CEO",
+   "昆仑万维董事长兼 CEO"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园「今夜科技谈」直播间（2025-02-08）",
+  "team": "",
+  "tags": [],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/f0MYYK13cwn8t3CXQufbWg",
+  "key": "2247515737_1",
+  "date": "2025-02-17",
+  "path": "roundtables/2025/圆桌_DeepSeek R1后的AI应用_2025-02-17.md"
+ },
+ {
+  "title": "对谈Ropet、LOOI、RingConn、Kickstarter",
+  "type": "roundtable",
+  "slug": "AI硬件赛道",
+  "participants": [
+   "何嘉斌（萌友智能 CEO、联合创始人）",
+   "张晓辉（TangibleFuture 创始人兼 CEO）",
+   "吴昊 Tony（玖治科技联合创始人兼 CEO）",
+   "Henri Pang（Kickstarter 中国首席战略代表兼高级顾问）"
+  ],
+  "entrepreneurs": [
+   "何嘉斌",
+   "张晓辉",
+   "吴昊 Tony"
+  ],
+  "roles": [
+   "萌友智能 CEO、联合创始人",
+   "TangibleFuture 创始人兼 CEO",
+   "玖治科技联合创始人兼 CEO"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 半闭门交流",
+  "team": "",
+  "tags": [
+   "AI 硬件"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/w10ETuOpkW136i6_O1rD1A",
+  "key": "2247515743_1",
+  "date": "2025-02-24",
+  "path": "roundtables/2025/圆桌_AI硬件赛道_2025-02-24.md"
+ },
+ {
+  "title": "对话出海一叮易宛尧",
+  "type": "interview",
+  "team": "出海一叮（Global OneClick）",
+  "interviewees": [
+   "易宛尧"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "易宛尧"
+  ],
+  "interviewers": [
+   "艾之"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播访谈",
+  "tags": [
+   "AI 硬件",
+   "出海",
+   "众筹"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/Wya90YazACweqWyI5xdoCQ",
+  "key": "2247515747_1",
+  "date": "2025-02-28",
+  "path": "interviews/2025/对话_出海一叮（Global OneClick）_易宛尧_2025-02-28.md"
+ },
+ {
+  "title": "对话AFFiNE贺嘉琛",
+  "type": "interview",
+  "team": "AFFiNE",
+  "interviewees": [
+   "贺嘉琛"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "贺嘉琛"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "开源",
+   "效率工具",
+   "知识管理"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/nnxNhlhYPMo7qW_hi1DAVQ",
+  "key": "2247515749_1",
+  "date": "2025-03-03",
+  "path": "interviews/2025/对话_AFFiNE_贺嘉琛_2025-03-03.md"
+ },
+ {
+  "title": "对话像素绽放PixelBloom赵充",
+  "type": "interview",
+  "team": "像素绽放 PixelBloom",
+  "interviewees": [
+   "赵充"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "赵充"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 直播间",
+  "tags": [
+   "AI PPT",
+   "办公",
+   "AI 应用"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/5rZ27DySK2U2BYDxrlQfGA",
+  "key": "2247515751_1",
+  "date": "2025-03-05",
+  "path": "interviews/2025/对话_像素绽放 PixelBloom_赵充_2025-03-05.md"
+ },
+ {
+  "title": "对话 LOOI",
+  "type": "interview",
+  "team": "可触未来 TangibleFuture",
+  "interviewees": [
+   "张晓辉",
+   "游威"
+  ],
+  "roles": [
+   "创始人兼 CEO",
+   "联合创始人"
+  ],
+  "entrepreneurs": [
+   "张晓辉",
+   "游威"
+  ],
+  "interviewers": [
+   "马多灵",
+   "Nico"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 陪伴",
+   "机器人",
+   "硬件"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/LrP_SAzZUyX2UUpTsz8wAQ",
+  "key": "2247515759_1",
+  "date": "2025-03-14",
+  "path": "interviews/2025/对话_可触未来 TangibleFuture_张晓辉_游威_2025-03-14.md"
+ },
+ {
+  "title": "跟硅谷创业者聊 Agent",
+  "type": "livestream",
+  "slug": "硅谷创业者聊Agent",
+  "participants": [
+   "Kecheng Huang（Emerging AI Co-founder & CEO）",
+   "Zheqing (Bill) Zhu（Pokee AI Founder & CEO）"
+  ],
+  "entrepreneurs": [
+   "Kecheng Huang",
+   "Zheqing (Bill) Zhu"
+  ],
+  "roles": [
+   "Emerging AI Co-founder & CEO",
+   "Pokee AI Founder & CEO"
+  ],
+  "interviewers": [
+   "Founder Park",
+   "Global Ready"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park Global Ready 闭门讨论（2025-03-16）",
+  "team": "",
+  "tags": [
+   "Agent",
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/WUP9ur8du7YkcBdgr8pM_w",
+  "key": "2247515766_1",
+  "date": "2025-03-22",
+  "path": "livestreams/2025/活动_硅谷创业者聊Agent_2025-03-22.md"
+ },
+ {
+  "title": "OWL团队万字分享",
+  "type": "livestream",
+  "slug": "OWL团队AgenticAI分享",
+  "participants": [
+   "李国豪（CAMEL-AI 开源社区创始人、OWL 团队）"
+  ],
+  "entrepreneurs": [
+   "李国豪"
+  ],
+  "roles": [
+   "CAMEL-AI 开源社区创始人"
+  ],
+  "interviewers": [
+   "Founder Park"
+  ],
+  "editors": [
+   "Founder Park"
+  ],
+  "occasion": "Founder Park 线上闭门分享",
+  "team": "",
+  "tags": [
+   "Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/lMWHvSHDeUUiEWBNF2RhlQ",
+  "key": "2247515772_1",
+  "date": "2025-03-28",
+  "path": "livestreams/2025/活动_OWL团队AgenticAI分享_2025-03-28.md"
+ },
+ {
+  "title": "宇树科技王兴兴的早期故事",
+  "type": "interview",
+  "team": "极客公园 / 变量资本",
+  "interviewees": [
+   "张鹏"
+  ],
+  "roles": [
+   "极客公园创始人兼总裁、变量资本创始合伙人"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "《开始连接 LinkStart》"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "《开始连接 LinkStart》播客",
+  "tags": [
+   "宇树科技",
+   "早期投资",
+   "创业"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/M8kSKzgarpLylfQNxetDfQ",
+  "key": "2247515777_1",
+  "date": "2025-04-02",
+  "path": "interviews/2025/对话_极客公园 变量资本_张鹏_2025-04-02.md"
+ },
+ {
+  "title": "中国 AI 投资人：练习时长两年半",
+  "type": "roundtable",
+  "slug": "中国AI投资人访谈",
+  "participants": [
+   "陈哲（Alphaist 创始人）",
+   "邵帅（Atypical Ventures 合伙人）",
+   "任博冰（创新工场执行董事）",
+   "李一豪（Creek Stone 创始人）",
+   "钟陆欢（Creek Stone 创始人）",
+   "王蓓（高瓴创投合伙人）",
+   "臧天宇（锦秋基金合伙人）",
+   "何沛（靖亚资本创始合伙人）",
+   "夏令（明势创投合伙人）",
+   "郑灿（线性资本董事总经理）"
+  ],
+  "entrepreneurs": [],
+  "roles": [],
+  "interviewers": [
+   "Nico"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 投资人合订访谈",
+  "team": "",
+  "tags": [],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/7ox9DGZl8GKncY-0-R87kQ",
+  "key": "2247515804_1",
+  "date": "2025-05-06",
+  "path": "roundtables/2025/圆桌_中国AI投资人访谈_2025-05-06.md"
+ },
+ {
+  "title": "Agent 如何在企业里落地？我们和火山引擎聊了聊",
+  "type": "interview",
+  "team": "火山引擎",
+  "interviewees": [
+   "火山引擎 Data Agent 团队"
+  ],
+  "roles": [
+   "产品团队"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "Agent",
+   "数据",
+   "企业服务"
+  ],
+  "needs_review": true,
+  "url": "https://mp.weixin.qq.com/s/Jjk9l_qpZ7OnVUbDx6GqZw",
+  "key": "2247515806_1",
+  "date": "2025-05-08",
+  "path": "interviews/2025/对话_火山引擎_火山引擎 Data Agent 团队_2025-05-08.md"
+ },
+ {
+  "title": "独家对话Lovart创始人陈冕",
+  "type": "interview",
+  "team": "Lovart",
+  "interviewees": [
+   "陈冕"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "陈冕"
+  ],
+  "interviewers": [
+   "Nico"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "独家专访",
+  "tags": [
+   "AI 设计",
+   "设计 Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/IjM9C_fTuH_IIM-K91kdXg",
+  "key": "2247515814_1",
+  "date": "2025-05-16",
+  "path": "interviews/2025/对话_Lovart_陈冕_2025-05-16.md"
+ },
+ {
+  "title": "对话创始人刘靖康",
+  "type": "interview",
+  "team": "影石 Insta360",
+  "interviewees": [
+   "刘靖康"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "刘靖康"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园 IF2025 创新大会对谈回放",
+  "tags": [
+   "AI 硬件",
+   "影像"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/CTqB5FnptyrWUpTGxNcpeg",
+  "key": "2247516279_1",
+  "date": "2025-06-11",
+  "path": "interviews/2025/对话_影石 Insta360_刘靖康_2025-06-11.md"
+ },
+ {
+  "title": "张鹏对谈李广密",
+  "type": "panel",
+  "slug": "Agent的真问题与真机会",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁）",
+   "李广密（拾象科技创始人）"
+  ],
+  "entrepreneurs": [
+   "李广密"
+  ],
+  "roles": [
+   "拾象科技创始人"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园「今夜科技谈」直播间",
+  "team": "",
+  "tags": [
+   "Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/y2mrhcY8VV3iOcHcY792-Q",
+  "key": "2247515838_1",
+  "date": "2025-06-14",
+  "path": "panels/2025/对谈_Agent的真问题与真机会_2025-06-14.md"
+ },
+ {
+  "title": "对话言创万物创始人",
+  "type": "interview",
+  "team": "言创万物",
+  "interviewees": [
+   "陈志杰",
+   "刘晓春"
+  ],
+  "roles": [
+   "联合创始人兼 CEO",
+   "联合创始人"
+  ],
+  "entrepreneurs": [
+   "陈志杰",
+   "刘晓春"
+  ],
+  "interviewers": [
+   "Nico",
+   "李一豪"
+  ],
+  "editors": [
+   "Nico",
+   "万户"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 编程",
+   "AI SWE"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/psVBunZ0j7j4puWlxDJ-fA",
+  "key": "2247515841_1",
+  "date": "2025-06-17",
+  "path": "interviews/2025/对话_言创万物_陈志杰_刘晓春_2025-06-17.md"
+ },
+ {
+  "title": "对话 ClackyAI 李亚飞",
+  "type": "interview",
+  "team": "ClackyAI",
+  "interviewees": [
+   "李亚飞"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "李亚飞"
+  ],
+  "interviewers": [
+   "万户",
+   "Nico"
+  ],
+  "editors": [
+   "万户",
+   "Nico"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 编程",
+   "套壳",
+   "创业"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/hgOotDuI2WFA0QorUY4vdw",
+  "key": "2247515844_1",
+  "date": "2025-06-20",
+  "path": "interviews/2025/对话_ClackyAI_李亚飞_2025-06-20.md"
+ },
+ {
+  "title": "罗永浩：梁文锋建议我",
+  "type": "roundtable",
+  "slug": "AGI创业者圆桌",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "罗永浩（科技创业者）",
+   "王登科（独响创始人）",
+   "谢扬（Fellou 创始人）"
+  ],
+  "entrepreneurs": [
+   "罗永浩",
+   "王登科",
+   "谢扬"
+  ],
+  "roles": [
+   "科技创业者",
+   "独响创始人",
+   "Fellou 创始人"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2025 现场圆桌",
+  "team": "",
+  "tags": [
+   "AI 音乐"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/N00O_-X5JhfrCbl93gWSXA",
+  "key": "2247515845_1",
+  "date": "2025-06-21",
+  "path": "roundtables/2025/圆桌_AGI创业者圆桌_2025-06-21.md"
+ },
+ {
+  "title": "星海图高继扬",
+  "type": "talk",
+  "team": "星海图",
+  "interviewees": [
+   "高继扬"
+  ],
+  "roles": [
+   "CEO"
+  ],
+  "entrepreneurs": [
+   "高继扬"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2025 现场分享",
+  "tags": [
+   "具身智能",
+   "机器人"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/2mpWc7gDgBr4nWfrc46Prw",
+  "key": "2247516288_1",
+  "date": "2025-06-23",
+  "path": "talks/2025/演讲_星海图_高继扬_2025-06-23.md"
+ },
+ {
+  "title": "多模态内容生成的机会",
+  "type": "roundtable",
+  "slug": "多模态内容生成圆桌",
+  "participants": [
+   "程曼祺（晚点 LatePost 科技负责人，《晚点聊》主播，主持）",
+   "谢旭璋（爱诗科技联合创始人）",
+   "宋亚宸（VAST 创始人兼 CEO）",
+   "戴勃（Feeling AI 创始人兼首席科学家）"
+  ],
+  "entrepreneurs": [
+   "谢旭璋",
+   "宋亚宸",
+   "戴勃"
+  ],
+  "roles": [
+   "爱诗科技联合创始人",
+   "VAST 创始人兼 CEO",
+   "Feeling AI 创始人兼首席科学家"
+  ],
+  "interviewers": [
+   "程曼祺"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2025 × AI Cloud 100 China 圆桌",
+  "team": "",
+  "tags": [
+   "内容创作"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/BV61XNIPkvr9dmBYrSeTNg",
+  "key": "2247516289_1",
+  "date": "2025-06-24",
+  "path": "roundtables/2025/圆桌_多模态内容生成圆桌_2025-06-24.md"
+ },
+ {
+  "title": "纳米 AI 梁志辉",
+  "type": "talk",
+  "team": "360 / 纳米 AI",
+  "interviewees": [
+   "梁志辉"
+  ],
+  "roles": [
+   "360 集团副总裁、纳米 AI 负责人"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2025 演讲",
+  "tags": [
+   "AI 搜索",
+   "Agent",
+   "360"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/YR81igNPJq04ftQn7HBxPw",
+  "key": "2247515847_1",
+  "date": "2025-06-23",
+  "path": "talks/2025/演讲_360 纳米 AI_梁志辉_2025-06-23.md"
+ },
+ {
+  "title": "TRAE 如何思考 AI Coding",
+  "type": "talk",
+  "team": "TRAE",
+  "interviewees": [
+   "Leon"
+  ],
+  "roles": [
+   "TRAE 产品经理"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2025 演讲",
+  "tags": [
+   "AI 编程",
+   "AI IDE",
+   "字节跳动"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/wAr8itHOFpgGvpbihHXw9w",
+  "key": "2247516290_1",
+  "date": "2025-06-25",
+  "path": "talks/2025/演讲_TRAE_Leon_2025-06-25.md"
+ },
+ {
+  "title": "李志飞：1 个人、2 天",
+  "type": "talk",
+  "team": "出门问问",
+  "interviewees": [
+   "李志飞"
+  ],
+  "roles": [
+   "创始人、CEO"
+  ],
+  "entrepreneurs": [
+   "李志飞"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "出门问问发布会演讲",
+  "tags": [
+   "AI 应用",
+   "一人公司",
+   "Founder Mode"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/QaWQEspUdybgnTUAFR7wJg",
+  "key": "2247515850_1",
+  "date": "2025-06-26",
+  "path": "talks/2025/演讲_出门问问_李志飞_2025-06-26.md"
+ },
+ {
+  "title": "下一站AI创业主线",
+  "type": "panel",
+  "slug": "Agent时代的投资主线",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "郑靖伟 Peter（靖亚资本创始管理合伙人）",
+   "Santi Subotovsky（Emergence Capital 合伙人）",
+   "蒋珊珊（阿里巴巴战略投资部前沿科技板块投资负责人）"
+  ],
+  "entrepreneurs": [],
+  "roles": [],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park"
+  ],
+  "occasion": "AGI Playground 2025 现场对谈",
+  "team": "",
+  "tags": [
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/z7GDishVQ1V09J_Q9G8h2w",
+  "key": "2247515851_1",
+  "date": "2025-06-27",
+  "path": "panels/2025/对谈_Agent时代的投资主线_2025-06-27.md"
+ },
+ {
+  "title": "AI 陪伴硬件的反共识讨论",
+  "type": "roundtable",
+  "slug": "AI陪伴硬件圆桌",
+  "participants": [
+   "何嘉斌（萌友智能 CEO、联合创始人）",
+   "张晓辉（可触未来 TangibleFuture 创始人兼 CEO）",
+   "张鹏（极客公园创始人兼总裁，主持）"
+  ],
+  "entrepreneurs": [
+   "何嘉斌",
+   "张晓辉"
+  ],
+  "roles": [
+   "萌友智能 CEO、联合创始人",
+   "可触未来 TangibleFuture 创始人兼 CEO"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2025 圆桌",
+  "team": "",
+  "tags": [
+   "AI 硬件",
+   "AI 陪伴"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/FYShWRuaRHH9Jhe51TWjtg",
+  "key": "2247516295_1",
+  "date": "2025-07-08",
+  "path": "roundtables/2025/圆桌_AI陪伴硬件圆桌_2025-07-08.md"
+ },
+ {
+  "title": "垂直赛道 Agent 闷声发财指南",
+  "type": "roundtable",
+  "slug": "垂直Agent商业化",
+  "participants": [
+   "翟星吉（语核科技创始人兼 CEO）",
+   "王士昊（上海马勒热数字化管理官）",
+   "赵德旭（华宝国际副总裁）"
+  ],
+  "entrepreneurs": [
+   "翟星吉"
+  ],
+  "roles": [
+   "语核科技创始人兼 CEO"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2025 现场对谈",
+  "team": "",
+  "tags": [
+   "AI 硬件",
+   "Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/tMbRtyUDzOAo8MFH0PiLTA",
+  "key": "2247516297_1",
+  "date": "2025-07-10",
+  "path": "roundtables/2025/圆桌_垂直Agent商业化_2025-07-10.md"
+ },
+ {
+  "title": "跟华人创业者聊日本市场",
+  "type": "roundtable",
+  "slug": "日本市场创业",
+  "participants": [
+   "Luke（Asu Capital Partners 合伙人，Co-Host）",
+   "Edwin（Flux CTO）",
+   "Joe（Funfo 联合创始人兼 CEO）",
+   "Terry（Inforich CTO）"
+  ],
+  "entrepreneurs": [
+   "Edwin",
+   "Joe",
+   "Terry"
+  ],
+  "roles": [
+   "Flux CTO",
+   "Funfo 联合创始人兼 CEO",
+   "Inforich CTO"
+  ],
+  "interviewers": [
+   "Founder Park",
+   "Global Ready"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park Global Ready 日本市场分享",
+  "team": "",
+  "tags": [
+   "出海"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/VLfiJCWLGkeJ_BfPggz8zA",
+  "key": "2247515892_1",
+  "date": "2025-08-12",
+  "path": "roundtables/2025/圆桌_日本市场创业_2025-08-12.md"
+ },
+ {
+  "title": "对话王小川：换个身位",
+  "type": "interview",
+  "team": "百川智能",
+  "interviewees": [
+   "王小川"
+  ],
+  "roles": [
+   "创始人、CEO"
+  ],
+  "entrepreneurs": [
+   "王小川"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 医疗",
+   "大模型"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/JT0E6jcP9T7RL7insWdxTg",
+  "key": "2247516324_1",
+  "date": "2025-08-14",
+  "path": "interviews/2025/对话_百川智能_王小川_2025-08-14.md"
+ },
+ {
+  "title": "张鹏对谈王蓓、段江",
+  "type": "panel",
+  "slug": "AI创业与Prosumer",
+  "participants": [
+   "张鹏（极客公园创始人兼总裁，主持）",
+   "王蓓（高瓴创投合伙人）",
+   "段江（Fotor AI 创始人）",
+   "孙素梅 Jenny Sun（Google Cloud 大中华区客户解决方案董事总经理）"
+  ],
+  "entrepreneurs": [
+   "段江"
+  ],
+  "roles": [
+   "Fotor AI 创始人"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Google Cloud 初创企业峰会圆桌（2025-09-12）",
+  "team": "",
+  "tags": [],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/jYEl6Rv6g9CDQhTpte6oyA",
+  "key": "2247515930_1",
+  "date": "2025-09-18",
+  "path": "panels/2025/对谈_AI创业与Prosumer_2025-09-18.md"
+ },
+ {
+  "title": "对话 Plaud 莫子皓",
+  "type": "interview",
+  "team": "Plaud",
+  "interviewees": [
+   "莫子皓"
+  ],
+  "roles": [
+   "合伙人、中国区 CEO"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "艾之"
+  ],
+  "editors": [
+   "Nico"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 硬件",
+   "录音",
+   "PMF"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/uJKBmryEoylq3mX_OIqOeg",
+  "key": "2247515939_1",
+  "date": "2025-09-25",
+  "path": "interviews/2025/对话_Plaud_莫子皓_2025-09-25.md"
+ },
+ {
+  "title": "对话 OPPO AI 姜昱辰",
+  "type": "interview",
+  "team": "OPPO ColorOS",
+  "interviewees": [
+   "姜昱辰"
+  ],
+  "roles": [
+   "OPPO ColorOS 智慧产品研发总监"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "艾之"
+  ],
+  "editors": [
+   "Nico"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 手机",
+   "记忆",
+   "ColorOS"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/e7AUbh21hKqWtzlxu4votw",
+  "key": "2247515959_1",
+  "date": "2025-10-15",
+  "path": "interviews/2025/对话_OPPO ColorOS_姜昱辰_2025-10-15.md"
+ },
+ {
+  "title": "赵长鹏投了一个华人大三学生",
+  "type": "interview",
+  "team": "VideoTutor",
+  "interviewees": [
+   "Kai Zhao（赵凯）",
+   "James Zhan"
+  ],
+  "roles": [
+   "创始人兼 CEO",
+   "CTO"
+  ],
+  "entrepreneurs": [
+   "Kai Zhao（赵凯）"
+  ],
+  "interviewers": [
+   "万户"
+  ],
+  "editors": [
+   "万户"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 教育",
+   "Agent",
+   "融资"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/hSeNWJvvrN_Z-k-yeJo-Qw",
+  "key": "2247515969_1",
+  "date": "2025-10-30",
+  "path": "interviews/2025/对话_VideoTutor_Kai Zhao（赵凯）_James Zhan_2025-10-30.md"
+ },
+ {
+  "title": "前小米 OS 高管创业",
+  "type": "interview",
+  "team": "光帆科技",
+  "interviewees": [
+   "董红光"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "董红光"
+  ],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园对话（2025-10-30）",
+  "tags": [
+   "AI 硬件",
+   "操作系统"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/Pp2wj79KDYNblxPGBSXR3A",
+  "key": "2247515974_1",
+  "date": "2025-11-05",
+  "path": "interviews/2025/对话_光帆科技_董红光_2025-11-05.md"
+ },
+ {
+  "title": "为 120 个 AI 项目做增长",
+  "type": "interview",
+  "team": "Cubo Group（矩阵魔方）",
+  "interviewees": [
+   "叶晨曦"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "叶晨曦"
+  ],
+  "interviewers": [
+   "艾之"
+  ],
+  "editors": [
+   "Nico"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 营销",
+   "增长",
+   "GTM"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/Mt5UH40dbz_D27QpX2XZig",
+  "key": "2247515975_1",
+  "date": "2025-11-06",
+  "path": "interviews/2025/对话_Cubo Group（矩阵魔方）_叶晨曦_2025-11-06.md"
+ },
+ {
+  "title": "Agent 如何用搜索",
+  "type": "livestream",
+  "slug": "AI Agent的搜索",
+  "participants": [
+   "杜知恒 William（小宿科技联合创始人兼 CEO）",
+   "杨政骥（小宿科技智能搜索产品经理）"
+  ],
+  "entrepreneurs": [
+   "杜知恒 William",
+   "杨政骥"
+  ],
+  "roles": [
+   "小宿科技联合创始人兼 CEO",
+   "小宿科技智能搜索产品经理"
+  ],
+  "interviewers": [
+   "Founder Park"
+  ],
+  "editors": [
+   "Founder Park"
+  ],
+  "occasion": "Founder Park 闭门 Workshop 分享",
+  "team": "",
+  "tags": [
+   "AI 搜索",
+   "Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/J7N1QDNNfrtHs8zjLoxTQQ",
+  "key": "2247515984_1",
+  "date": "2025-11-17",
+  "path": "livestreams/2025/活动_AI Agent的搜索_2025-11-17.md"
+ },
+ {
+  "title": "对话申哲先",
+  "type": "interview",
+  "team": "Articuler.ai",
+  "interviewees": [
+   "申哲先"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "申哲先"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "职场社交",
+   "AI",
+   "招聘"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/N9WPoXZkL5zUpEvp8k8LbQ",
+  "key": "2247515986_1",
+  "date": "2025-11-19",
+  "path": "interviews/2025/对话_Articuler.ai_申哲先_2025-11-19.md"
+ },
+ {
+  "title": "Stripe 闭门分享：营收增长快的 AI 企业",
+  "type": "livestream",
+  "slug": "AI企业定价与变现",
+  "participants": [
+   "Pamela Chung（Stripe 大中华区企业客户总监）",
+   "Stan Wang（Stripe 大中华区解决方案架构师）",
+   "Lina Shen（Stripe 亚太区财务自动化解决方案架构师）"
+  ],
+  "entrepreneurs": [],
+  "roles": [],
+  "interviewers": [
+   "Founder Park"
+  ],
+  "editors": [
+   "Founder Park"
+  ],
+  "occasion": "Founder Park 闭门 Workshop",
+  "team": "",
+  "tags": [
+   "企业服务"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/9_n9oWQlcDJo3V7vhzAeMQ",
+  "key": "2247516372_1",
+  "date": "2025-12-01",
+  "path": "livestreams/2025/活动_AI企业定价与变现_2025-12-01.md"
+ },
+ {
+  "title": "字节即梦张楠",
+  "type": "interview",
+  "team": "字节跳动 / 即梦",
+  "interviewees": [
+   "张楠"
+  ],
+  "roles": [
+   "字节跳动即梦业务负责人"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "张鹏"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园 IF2026 创新大会",
+  "tags": [
+   "AI 视频",
+   "即梦",
+   "内容创作"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/8gEl_yE2IszNC3Y70e89hg",
+  "key": "2247515999_1",
+  "date": "2025-12-07",
+  "path": "interviews/2025/对话_字节跳动 即梦_张楠_2025-12-07.md"
+ },
+ {
+  "title": "罗永浩的十字路口",
+  "type": "interview",
+  "team": "",
+  "interviewees": [
+   "罗永浩"
+  ],
+  "roles": [
+   "科技创业者"
+  ],
+  "entrepreneurs": [
+   "罗永浩"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "极客公园 IF2026 创新大会",
+  "tags": [
+   "罗永浩",
+   "播客",
+   "AI 浪潮"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/zhp7cX946EqJwtq-0GjnbQ",
+  "key": "2247516000_1",
+  "date": "2025-12-08",
+  "path": "interviews/2025/对话_罗永浩的十字路口：播客、_罗永浩_2025-12-08.md"
+ },
+ {
+  "title": "朱啸虎投资，Refly.AI黄巍",
+  "type": "interview",
+  "team": "Refly.AI",
+  "interviewees": [
+   "黄巍"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "黄巍"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI Workflow",
+   "Vibe Workflow",
+   "Agent"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/O9T_auqktRrABl5WyNBaFQ",
+  "key": "2247516001_1",
+  "date": "2025-12-10",
+  "path": "interviews/2025/对话_Refly.AI_黄巍_2025-12-10.md"
+ },
+ {
+  "title": "这家公司想成为 AI 时代用户的安全执行顾问",
+  "type": "interview",
+  "team": "缔零科技",
+  "interviewees": [
+   "谭亦朗"
+  ],
+  "roles": [
+   "联合创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "谭亦朗"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 安全",
+   "内容安全",
+   "认知安全"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/iZk2SCL1H7jJ1R8A1SsraQ",
+  "key": "2247516377_1",
+  "date": "2025-12-15",
+  "path": "interviews/2025/对话_缔零科技_谭亦朗_2025-12-15.md"
+ },
+ {
+  "title": "独家对话 Looki 创始人孙洋",
+  "type": "interview",
+  "team": "光智时空 Looki",
+  "interviewees": [
+   "孙洋"
+  ],
+  "roles": [
+   "创始人兼 CEO"
+  ],
+  "entrepreneurs": [
+   "孙洋"
+  ],
+  "interviewers": [
+   "艾之"
+  ],
+  "editors": [
+   "Nico"
+  ],
+  "occasion": "独家专访",
+  "tags": [
+   "AI 硬件",
+   "可穿戴",
+   "Lifelogging"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/sOIYLD2i2oPumqMbk2yUbQ",
+  "key": "2247516003_1",
+  "date": "2025-12-16",
+  "path": "interviews/2025/对话_光智时空 Looki_孙洋_2025-12-16.md"
+ },
+ {
+  "title": "对话商汤如影",
+  "type": "interview",
+  "team": "商汤科技如影",
+  "interviewees": [
+   "商汤如影团队"
+  ],
+  "roles": [
+   "产品团队"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "Agent",
+   "电商",
+   "数字人"
+  ],
+  "needs_review": true,
+  "url": "https://mp.weixin.qq.com/s/-WX_U5bUdND1kOA92Hi1FA",
+  "key": "2247516006_1",
+  "date": "2025-12-18",
+  "path": "interviews/2025/对话_商汤科技如影_商汤如影团队_2025-12-18.md"
+ },
+ {
+  "title": "Kotoko AI 乔海鑫",
+  "type": "interview",
+  "team": "Kotoko AI",
+  "interviewees": [
+   "乔海鑫"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "entrepreneurs": [
+   "乔海鑫"
+  ],
+  "interviewers": [
+   "Nico",
+   "王式"
+  ],
+  "editors": [
+   "Nico"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 陪伴",
+   "OC",
+   "二次元"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/3jsjUL6y0lQTuv_90RoH2w",
+  "key": "2247515822_1",
+  "date": "2025-05-26",
+  "path": "interviews/2025/对话_Kotoko AI_乔海鑫_2025-05-26.md"
+ },
+ {
+  "title": "45天100万美金ARR",
+  "type": "interview",
+  "team": "影眸科技",
+  "interviewees": [
+   "吴迪",
+   "张启煊"
+  ],
+  "roles": [
+   "CEO",
+   "CTO"
+  ],
+  "entrepreneurs": [
+   "吴迪",
+   "张启煊"
+  ],
+  "interviewers": [
+   "甘德"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 3D",
+   "3D 生成",
+   "融资"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/XdFZ_A9nB3xD3dkeLpaX_w",
+  "key": "2247515714_1",
+  "date": "2025-01-16",
+  "path": "interviews/2025/对话_影眸科技_吴迪_张启煊_2025-01-16.md"
+ },
+ {
+  "title": "对话生数科技Vidu产品负责人",
+  "type": "interview",
+  "team": "生数科技",
+  "interviewees": [
+   "廖谦"
+  ],
+  "roles": [
+   "生数科技产品副总裁、Vidu 产品负责人"
+  ],
+  "entrepreneurs": [],
+  "interviewers": [
+   "Nico",
+   "万户"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "tags": [
+   "AI 视频",
+   "Vidu",
+   "视频生成"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/aUo92iFMMz2R0F41YsVUMw",
+  "key": "2247515716_1",
+  "date": "2025-01-20",
+  "path": "interviews/2025/对话_生数科技_廖谦_2025-01-20.md"
+ },
+ {
+  "title": "跟硅谷AI新星聊了一圈后",
+  "type": "panel",
+  "slug": "中美AI创业差异",
+  "participants": [
+   "臧天宇（锦秋基金合伙人）",
+   "子健（TalkMe 创始人）",
+   "Alex 阿立（BodyPark 创始人、FITURE 沸彻魔镜合伙人）"
+  ],
+  "entrepreneurs": [
+   "子健",
+   "Alex 阿立"
+  ],
+  "roles": [
+   "TalkMe 创始人",
+   "BodyPark 创始人、FITURE 沸彻魔镜合伙人"
+  ],
+  "interviewers": [
+   "Founder Park",
+   "锦秋基金"
+  ],
+  "editors": [
+   "Founder Park"
+  ],
+  "occasion": "Founder Park × 锦秋基金 线上交流",
+  "team": "",
+  "tags": [
+   "出海"
+  ],
+  "needs_review": false,
+  "url": "https://mp.weixin.qq.com/s/CqbYe7TmMBnL4ss1yAnmlg",
+  "key": "2247515738_1",
+  "date": "2025-02-18",
+  "path": "panels/2025/对谈_中美AI创业差异_2025-02-18.md"
+ }
+]

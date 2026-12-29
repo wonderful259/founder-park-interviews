@@ -1,0 +1,1562 @@
+# Founder Park 访谈公开库 · 完整索引
+
+共 195 篇。每篇给出标题、日期、类型、团队、人物、场合、标签、摘要、仓库路径与原文链接。
+
+## 2023
+
+### 和大模型创业者聊一聊：ChatGPT 火了，国内创业者的机会在哪里？
+- 日期：2023-03-14；类型：圆桌/群访；团队：—；人物：张鹏、潘乱、周明、黄民烈、罗江春、肖涵、龙海涛
+- 场合：Founder Park 圆桌讨论
+- 标签：大模型
+- 摘要：Founder Park 圆桌系列第二期，聊聊大模型的逻辑和未来。
+- 仓库路径：`roundtables/2023/圆桌_ChatGPT时代的大模型创业_2023-03-14.md`
+- 原文：https://mp.weixin.qq.com/s/Ag9toSCE3qX4nMqezA7Vvw
+
+### 拥抱东南亚市场前的「思想准备」，都在这 3 个问题和 8 个回答中
+- 日期：2023-03-20；类型：演讲/口述；团队：ATM Capital；人物：屈田
+- 场合：GLOBAL READY 社区活动分享
+- 标签：出海、东南亚、投资
+- 摘要：出海东南亚，必须知道的8个点！
+- 仓库路径：`talks/2023/演讲_ATM Capital_屈田_2023-03-20.md`
+- 原文：https://mp.weixin.qq.com/s/pym0WTyr6zpFpAEPGcqgvA
+
+### 李彦宏复盘文心一言：和 GPT-4 还有多少差距？
+- 日期：2023-03-24；类型：专访；团队：百度；人物：李彦宏
+- 场合：文心一言发布后对谈
+- 标签：大模型、文心一言、百度
+- 摘要：中国大模型行业迈出了第一步，创业者们之后要怎么走？
+- 仓库路径：`interviews/2023/对话_百度_李彦宏_2023-03-24.md`
+- 原文：https://mp.weixin.qq.com/s/5WovR-p_aqNbUN_-iA661w
+
+### 张鹏对谈傅盛、王俊煜、潘乱：大模型时代，产品经理的机会在哪里？
+- 日期：2023-03-27；类型：圆桌/群访；团队：—；人物：张鹏、潘乱、傅盛、王俊煜
+- 场合：Founder Park 圆桌讨论
+- 标签：AI 搜索、大模型
+- 摘要：GPT 不只会改变搜索，还有手机形态和产品经理。
+- 仓库路径：`roundtables/2023/圆桌_大模型时代的产品经理_2023-03-27.md`
+- 原文：https://mp.weixin.qq.com/s/L5U23FG7mMbBgdQv7TK-Kw
+
+### 张鹏对话李志飞：大模型不只 OpenAI 一种做法，未来中国可能会有 50 家大模型
+- 日期：2023-04-02；类型：专访；团队：出门问问；人物：李志飞
+- 场合：Founder Park 直播间
+- 标签：大模型、AI 创业
+- 摘要：如果未来五年甚至十年大模型都会很重要，今天早3个月发布有那么重要吗？
+- 仓库路径：`interviews/2023/对话_出门问问_李志飞_2023-04-02.md`
+- 原文：https://mp.weixin.qq.com/s/R8Lm8dG9YZMF3Gdxxxg5Pw
+
+### 张鹏对谈王俊煜、李志飞：ChatGPT 插件模式会如何颠覆互联网格局？
+- 日期：2023-04-12；类型：圆桌/群访；团队：—；人物：张鹏、王俊煜、李志飞
+- 场合：Founder Park 圆桌讨论
+- 标签：AI 搜索
+- 摘要：不只是搜索引擎需要重做。
+- 仓库路径：`roundtables/2023/圆桌_ChatGPT插件与互联网格局_2023-04-12.md`
+- 原文：https://mp.weixin.qq.com/s/alhwRFi55mYuz-RZhhRM1A
+
+### 小熊猫生物：释放合成生物学技术的先进生产力 | Founder 100
+- 日期：2023-04-25；类型：专访；团队：小熊猫生物；人物：郭昊天
+- 场合：Founder 100 专访
+- 标签：合成生物、生物计算
+- 摘要：合成生物学虽然还处在早期阶段，但已有万亿美元的市场机会。
+- 仓库路径：`interviews/2023/对话_小熊猫生物_郭昊天_2023-04-25.md`
+- 原文：https://mp.weixin.qq.com/s/WqMOIDxZp9I8glY3oM-siA
+
+### ToB 公司如何在东南亚拿下第一桶金？
+- 日期：2023-04-26；类型：演讲/口述；团队：WIZ.AI；人物：陆剑锋
+- 场合：GLOBAL READY 闭门分享（2023-04）
+- 标签：出海、东南亚、ToB
+- 摘要：用最朴素的方式，做好每一个订单。
+- 仓库路径：`talks/2023/演讲_WIZ.AI_陆剑锋_2023-04-26.md`
+- 原文：https://mp.weixin.qq.com/s/96YFDcfaiVAQSnBJPm-obA
+
+### NV、OpenAI官方合作的中国创业公司，大模型时代的数据库基建该怎么做？
+- 日期：2023-05-12；类型：专访；团队：Zilliz；人物：星爵
+- 场合：常规专访
+- 标签：向量数据库、大模型、基础设施
+- 摘要：黄仁勋认为，对于构建专有大型语言模型的组织而言，向量数据库至关重要。
+- 仓库路径：`interviews/2023/对话_Zilliz_星爵_2023-05-12.md`
+- 原文：https://mp.weixin.qq.com/s/htHIuuKbRulVgQ6gsuWiBg
+
+### 对话 Anker CEO 阳萌：关于自洽、产品赛道、本地化和组织管理
+- 日期：2023-05-15；类型：专访；团队：安克创新；人物：阳萌
+- 场合：GLOBAL READY 专访
+- 标签：硬件、出海、组织管理
+- 摘要：做和自己禀赋相匹配的事。
+- 仓库路径：`interviews/2023/对话_安克创新_阳萌_2023-05-15.md`
+- 原文：https://mp.weixin.qq.com/s/QjDn7p95EFLnVZdWsuiVVg
+
+### 印象笔记唐毅：通用大模型不会一统天下，用户需要不同的「机器大脑」
+- 日期：2023-05-30；类型：专访；团队：印象笔记；人物：唐毅
+- 场合：Founder Park 直播间
+- 标签：大模型、笔记、效率工具
+- 摘要：「全球共享一个大脑是不现实的。」
+- 仓库路径：`interviews/2023/对话_印象笔记_唐毅_2023-05-30.md`
+- 原文：https://mp.weixin.qq.com/s/hG99fWkZRG4JkCl1Gvk__w
+
+### 《云·原神》之后是《云·幻塔》，引领云游戏的蔚领时代，为什么要做VR？
+- 日期：2023-06-02；类型：专访；团队：蔚领时代；人物：郭建君
+- 场合：常规专访
+- 标签：云游戏、VR
+- 摘要：VR 内容即将百花齐放。
+- 仓库路径：`interviews/2023/对话_蔚领时代_郭建君_2023-06-02.md`
+- 原文：https://mp.weixin.qq.com/s/fz9ZBHs4tm95oJgH0WdAsg
+
+### 闭门交流纪要：大模型在机器人领域的应用探讨
+- 日期：2023-06-04；类型：直播/活动沉淀；团队：变量资本；人物：行业资深创业者、投资人、科学家
+- 场合：Tech Insight Corner 第 2 期（变量资本闭门交流）
+- 标签：大模型、机器人、闭门会
+- 摘要：大模型会给机器人行业带来什么影响？
+- 仓库路径：`livestreams/2023/活动_大模型与机器人闭门交流_2023-06-04.md`
+- 原文：https://mp.weixin.qq.com/s/NgzxhAu6d96tN_IjDugIKQ
+
+### 创业者深度解读苹果Vision Pro，XR行业的未来在哪里？
+- 日期：2023-06-07；类型：圆桌/群访；团队：—；人物：张鹏、夏勇峰、戴若犁、朱力
+- 场合：Founder Park 苹果发布会直播（2023-06-06）
+- 摘要：希望库克大爷多干几年CEO。
+- 仓库路径：`roundtables/2023/圆桌_VisionPro与XR行业_2023-06-07.md`
+- 原文：https://mp.weixin.qq.com/s/bzrXF9hOaa74JRcZiylTXQ
+
+### 对话面壁智能李大海：模型能力是关键，开源目前还没人做出「安卓」
+- 日期：2023-06-26；类型：专访；团队：面壁智能；人物：李大海
+- 场合：常规专访
+- 标签：大模型、开源
+- 摘要：开源很好，但目前没人能做成谷歌「安卓」。
+- 仓库路径：`interviews/2023/对话_面壁智能_李大海_2023-06-26.md`
+- 原文：https://mp.weixin.qq.com/s/DTwdz_QA5EFGDbjaQBwaaQ
+
+### Moka李国兴谈SaaS+大模型：越垂直，越具象，越能挖掘出AI的价值
+- 日期：2023-07-03；类型：专访；团队：Moka；人物：李国兴
+- 场合：Founder Park 直播间
+- 标签：SaaS、大模型、人力资源
+- 摘要：最重要的是敏捷，要快。
+- 仓库路径：`interviews/2023/对话_Moka_李国兴_2023-07-03.md`
+- 原文：https://mp.weixin.qq.com/s/FPvvxfP87FIYUmoH-IYCnQ
+
+### 百川智能王小川：大模型创业100天，我确认找到了属于我的「无人区」
+- 日期：2023-07-22；类型：专访；团队：百川智能；人物：王小川
+- 场合：AGI Playground 2023
+- 标签：大模型、开源、创业
+- 摘要：「以前没人说小川你适合做搜索，现在大家都说小川适合做大模型。」
+- 仓库路径：`interviews/2023/对话_百川智能_王小川_2023-07-22.md`
+- 原文：https://mp.weixin.qq.com/s/BGlbXqpjRh5xEQZiZeiQYA
+
+### 傅盛的AI-Native创业思考：所有创业者都要相信，这就是最好的时代
+- 日期：2023-07-23；类型：演讲/口述；团队：猎户星空；人物：傅盛
+- 场合：AGI Playground 2023 演讲
+- 标签：AI 创业、大模型、应用
+- 摘要：「建议大家保持好奇心，深入学习，把细节做好，相信每个人都有机会成功。」
+- 仓库路径：`talks/2023/演讲_猎户星空_傅盛_2023-07-23.md`
+- 原文：https://mp.weixin.qq.com/s/Ei6ZvdbC9POYxC1uvS-K5Q
+
+### 周鸿祎的大模型产品方法论：企业的5个痛点和垂直大模型的6个趋势
+- 日期：2023-07-24；类型：演讲/口述；团队：360 集团；人物：周鸿祎
+- 场合：AGI Playground 2023 演讲
+- 标签：大模型、企业服务、360
+- 摘要：「我们的目标是要把它拉下神坛。」
+- 仓库路径：`talks/2023/演讲_360 集团_周鸿祎_2023-07-24.md`
+- 原文：https://mp.weixin.qq.com/s/z4j_Q1REF8EOAx1T4IoL4A
+
+### 无法想象全闭源的世界：AGI 大会上的开源讨论
+- 日期：2023-07-25；类型：圆桌/群访；团队：—；人物：陈昱、刘聪、罗璇、尹一峰、郑屹州、张萌
+- 场合：AGI Playground 2023 开源圆桌
+- 标签：开源
+- 摘要：更多，更大，更好，更有价值的开源社区。
+- 仓库路径：`roundtables/2023/圆桌_AGI大会开源圆桌_2023-07-25.md`
+- 原文：https://mp.weixin.qq.com/s/zFjcdCUWVbnWCNArmqsF6g
+
+### AI-Native的产品要怎么做？追求自然交互，忘记过去的包袱
+- 日期：2023-07-28；类型：对谈；团队：—；人物：李国锐、肖弘、张鹏
+- 场合：AGI Playground 2023
+- 摘要：产品形态、用户人群、交互形式都在改变，所有产品都值得用AI重做一遍。
+- 仓库路径：`panels/2023/对谈_AI Native产品方法论_2023-07-28.md`
+- 原文：https://mp.weixin.qq.com/s/LR1KAHnWtxFlVlJqnAkNHw
+
+### 国内顶流模型层和中间层，怎么看大模型落地应用？
+- 日期：2023-09-21；类型：圆桌/群访；团队：—；人物：张鹏、星爵、张路宇、张鹏
+- 场合：Founder Park 直播间
+- 标签：基础设施、大模型
+- 摘要：是时候进入下个阶段了。
+- 仓库路径：`roundtables/2023/圆桌_模型层与中间层看大模型落地_2023-09-21.md`
+- 原文：https://mp.weixin.qq.com/s/IqMxkJsi4vGvePCUCTgF2Q
+
+### 大模型时代，未来所有公司都是 Data+AI 公司
+- 日期：2023-09-25；类型：专访；团队：Kyligence；人物：韩卿
+- 场合：Founder Park 直播间
+- 标签：数据、AI、企业服务
+- 摘要：实际落地后，大模型带来了哪些改变？
+- 仓库路径：`interviews/2023/对话_Kyligence_韩卿_2023-09-25.md`
+- 原文：https://mp.weixin.qq.com/s/v0LidIZK0gYkpr0fP8wSiw
+
+### 对话声网 RTE 创新大赛三强：新一代全球化创业者在思考什么？
+- 日期：2023-11-03；类型：圆桌/群访；团队：—；人物：曾振、邵鹏、张天夫
+- 场合：声网 RTE2023 创新大赛三强访谈
+- 标签：出海
+- 摘要：今天的科技创业公司，应该是生而全球化。
+- 仓库路径：`roundtables/2023/圆桌_RTE创新大赛三强_2023-11-03.md`
+- 原文：https://mp.weixin.qq.com/s/l2LaooN6-jRWuXw9SqSM_g
+
+### AutoGame：AI 原生游戏的尝试和思考 | Workshop 分享
+- 日期：2023-11-16；类型：演讲/口述；团队：AutoGame；人物：张昊阳
+- 场合：AGI Playground Workshop 分享（2023-10）
+- 标签：AI 游戏、Agent
+- 摘要：「全要素生成」到来之时，所有人都可以创作自己的游戏。
+- 仓库路径：`talks/2023/演讲_AutoGame_张昊阳_2023-11-16.md`
+- 原文：https://mp.weixin.qq.com/s/6phl9rwT75dj_JPYTILu_w
+
+### 张鹏对话谢欣：飞书 7.0，如何重塑 AI 时代「人和组织」的关系？
+- 日期：2023-11-27；类型：专访；团队：飞书；人物：谢欣
+- 场合：常规专访
+- 标签：飞书、协同办公、AI 办公
+- 摘要：AI 智能体会如何融入公司组织？
+- 仓库路径：`interviews/2023/对话_飞书_谢欣_2023-11-27.md`
+- 原文：https://mp.weixin.qq.com/s/NYLSZyRKxBe4StrFl90Sbw
+
+### 月之暗面杨植麟：大模型需要新的组织范式，场景摩尔定律能催生 Super App
+- 日期：2023-11-28；类型：专访；团队：月之暗面 Moonshot AI；人物：杨植麟
+- 场合：Founder Park 直播间
+- 标签：大模型、Kimi、创业
+- 摘要：新时代的产品经理，成长性比背景履历更重要。
+- 仓库路径：`interviews/2023/对话_月之暗面 Moonshot AI_杨植麟_2023-11-28.md`
+- 原文：https://mp.weixin.qq.com/s/nYHicm9MVewV6LEhwimZHg
+
+### 王小川创业 8 个月：大模型还没到谈 PMF 的时候
+- 日期：2023-12-16；类型：专访；团队：百川智能；人物：王小川
+- 场合：常规专访
+- 标签：大模型、百川智能、PMF
+- 摘要：做大模型的 Super-App，最好的选择是加入大模型公司。
+- 仓库路径：`interviews/2023/对话_百川智能_王小川_2023-12-16.md`
+- 原文：https://mp.weixin.qq.com/s/lTjN-bZpMKlDex8XjKh9SQ
+
+## 2024
+
+### 张鹏、潘乱对谈白鸦、肖弘：大模型时代的产品经理，需要 Back to the Future
+- 日期：2024-01-17；类型：对谈；团队：—；人物：张鹏、潘乱、白鸦、肖弘
+- 场合：Founder Park 直播间
+- 标签：大模型
+- 摘要：大模型是新时代的计算机，像做消费电子一样去做应用。
+- 仓库路径：`panels/2024/对谈_大模型时代的产品经理_2024-01-17.md`
+- 原文：https://mp.weixin.qq.com/s/DUxkTpgdXgAGcVBjf-0cPg
+
+### 张鹏对话 Pika 创始人 Demi：AGI 时代的产品，需要「少年气」和为用户「留白」
+- 日期：2024-02-04；类型：专访；团队：Pika Labs；人物：Demi Guo
+- 场合：硅谷深度交流
+- 标签：AI 视频、视频生成、创业
+- 摘要：经验只会限制更大的创新。
+- 仓库路径：`interviews/2024/对话_Pika Labs_Demi Guo_2024-02-04.md`
+- 原文：https://mp.weixin.qq.com/s/8QMkfyKXXuLPqQvr-VptSg
+
+### 创业者聊 Sora：可复刻吗、如何产品化、创业公司的机会在哪里？
+- 日期：2024-02-28；类型：圆桌/群访；团队：—；人物：张鹏、Demi Guo、胡渊鸣、杨植麟
+- 场合：Global Ready 闭门分享（2024-02）
+- 摘要：OpenAI 会把 Sora 产品化吗？
+- 仓库路径：`roundtables/2024/圆桌_创业者聊Sora_2024-02-28.md`
+- 原文：https://mp.weixin.qq.com/s/wUH9ee4HJmyP24mADltJbQ
+
+### 国内创业者和投资人如何看待 Figure 01 机器人：距离具身智能还有多远？
+- 日期：2024-03-16；类型：圆桌/群访；团队：—；人物：李志飞、韩峰涛、曹巍
+- 场合：群访
+- 标签：具身智能
+- 摘要：具身智能的 Scaling Law 大有可为。
+- 仓库路径：`roundtables/2024/圆桌_Figure01与具身智能_2024-03-16.md`
+- 原文：https://mp.weixin.qq.com/s/BxbHzmBV976q537G30u93A
+
+### 10位拿到钱的AI创业者：他们的焦虑、预判和规划
+- 日期：2024-03-28；类型：圆桌/群访；团队：—；人物：唐家渝、徐怀哲、郭人通、李笛、周健、曾国洋、夏立雪、尤洋、周泽安、胡成文
+- 场合：FP 研究中心 2023 年融资盘点访谈
+- 标签：基础设施、大模型
+- 摘要：模型层、中间层、应用层的创业者都在思考什么？
+- 仓库路径：`roundtables/2024/圆桌_10位AI创业者访谈_2024-03-28.md`
+- 原文：https://mp.weixin.qq.com/s/jRPn9xFFQpgbA0MxtEo5bg
+
+### 张鹏对谈安克阳萌：GPU+Transformer 不是最终状态，大模型会催生新的硬件机会
+- 日期：2024-03-30；类型：专访；团队：安克创新；人物：阳萌
+- 场合：Founder Park 直播间
+- 标签：AI 硬件、大模型、硬件
+- 摘要：做机器人的安克，如何看通用机器人的未来？
+- 仓库路径：`interviews/2024/对话_安克创新_阳萌_2024-03-30.md`
+- 原文：https://mp.weixin.qq.com/s/n9s63T7fSD0Y0KQmOojHGQ
+
+### 腾讯大模型落地实操：模型推理引擎 TACO-LLM 的实践、腾讯乐享的 AI 功能探索
+- 日期：2024-04-09；类型：演讲/口述；团队：腾讯云；人物：叶帆
+- 场合：Founder Park 闭门分享
+- 标签：大模型、推理引擎、企业服务
+- 摘要：腾讯如何用大模型改造自身业务？
+- 仓库路径：`talks/2024/演讲_腾讯云_叶帆_2024-04-09.md`
+- 原文：https://mp.weixin.qq.com/s/AOS8C1IYD-WQ56EbmOZ8EQ
+
+### 张鹏对话无问芯穹夏立雪：中国的Scaling Law是场景优势，异构算力解决大模型落地难题
+- 日期：2024-04-15；类型：专访；团队：无问芯穹；人物：夏立雪
+- 场合：Founder Park 直播间
+- 标签：大模型、算力、基础设施
+- 摘要：无问芯穹想成为算力和大模型的运营商。
+- 仓库路径：`interviews/2024/对话_无问芯穹_夏立雪_2024-04-15.md`
+- 原文：https://mp.weixin.qq.com/s/Wz_ho8QCzTP126VB7Zdg5A
+
+### 张鹏、傅盛&方汉：连谷歌都下场了，为什么OpenAI 没有推 AI 搜索？
+- 日期：2024-05-16；类型：圆桌/群访；团队：—；人物：张鹏、方汉、傅盛
+- 场合：Founder Park 直播间
+- 标签：AI 搜索
+- 摘要：AI 搜索，成本要低于 5 美分才挣钱。
+- 仓库路径：`roundtables/2024/圆桌_AI搜索与OpenAI_2024-05-16.md`
+- 原文：https://mp.weixin.qq.com/s/jM_ekKndQkROfzTaiqVvjQ
+
+### 王小川：「百小应」发布后，我对超级应用有新的画面感
+- 日期：2024-05-22；类型：演讲/口述；团队：百川智能；人物：王小川
+- 场合：百川智能发布会问答整理
+- 标签：大模型、百小应、AI 应用
+- 摘要：这波大模型价格战，百川不参加。
+- 仓库路径：`talks/2024/演讲_百川智能_王小川_2024-05-22.md`
+- 原文：https://mp.weixin.qq.com/s/_e1x_1kocVXeP1iUHpVTbg
+
+### MiniMax 闫俊杰：今天的 AI 应用都不会成为 Super App，但这不重要
+- 日期：2024-05-24；类型：专访；团队：MiniMax；人物：闫俊杰
+- 场合：常规专访
+- 标签：大模型、MiniMax、创业
+- 摘要：多模态融合是行业必答题。
+- 仓库路径：`interviews/2024/对话_MiniMax_闫俊杰_2024-05-24.md`
+- 原文：https://mp.weixin.qq.com/s/6h9YlzDQUyof_nFO_ci3Mw
+
+### 对话李开复：价格战烧不出 AI 超级应用，未来国内可能只剩下 10 家大模型公司
+- 日期：2024-06-12；类型：专访；团队：零一万物；人物：李开复
+- 场合：Founder Park 直播间
+- 标签：大模型、零一万物、创业
+- 摘要：要在正确的时候做正确的应用。
+- 仓库路径：`interviews/2024/对话_零一万物_李开复_2024-06-12.md`
+- 原文：https://mp.weixin.qq.com/s/Z0ftjUn-zN0fFabuXazWmg
+
+### 对话王小川：除了杀时间、省时间，「加时间」才是 AI 应用的好赛道
+- 日期：2024-06-22；类型：专访；团队：百川智能；人物：王小川
+- 场合：AGI Playground 2024
+- 标签：大模型、AI 应用
+- 摘要：医疗是通往 AGI 的「难而正确的事情」。
+- 仓库路径：`interviews/2024/对话_百川智能_王小川_2024-06-22.md`
+- 原文：https://mp.weixin.qq.com/s/cXs-NaZF5uPv4HXN6enuRA
+
+### 对话杨植麟：聚焦生产力，做好Kimi这一个产品
+- 日期：2024-06-23；类型：专访；团队：月之暗面 Moonshot AI；人物：杨植麟
+- 场合：AGI Playground 2024
+- 标签：大模型、Kimi
+- 摘要：「我们内部一直说，要爬楼梯，不只是看风景。」
+- 仓库路径：`interviews/2024/对话_月之暗面 Moonshot AI_杨植麟_2024-06-23.md`
+- 原文：https://mp.weixin.qq.com/s/-S5xy1-H4izX_QbLEnqTEw
+
+### 对话爱诗科技王长虎：视频生成赛道存在平台级产品的机会
+- 日期：2024-06-24；类型：专访；团队：爱诗科技；人物：王长虎
+- 场合：AGI Playground 2024
+- 标签：AI 视频、视频生成
+- 摘要：视频生成与大语言模型的路径截然不同。
+- 仓库路径：`interviews/2024/对话_爱诗科技_王长虎_2024-06-24.md`
+- 原文：https://mp.weixin.qq.com/s/pV_ZqqBBDxW-zpLCC1Pnbw
+
+### AGI 大会上好评如潮的演讲：创新工场汪华解读 AI 应用爆发何时到来？
+- 日期：2024-06-25；类型：演讲/口述；团队：创新工场；人物：汪华
+- 场合：AGI Playground 2024 演讲
+- 标签：AI 应用、投资
+- 摘要：一位跨越周期的投资人的视角。
+- 仓库路径：`talks/2024/演讲_创新工场_汪华_2024-06-25.md`
+- 原文：https://mp.weixin.qq.com/s/3BUMw7JshFZcoF-7BCoG4A
+
+### 对话面壁智能李大海：Scaling Law 之外，大模型的另一条关键路径
+- 日期：2024-06-26；类型：专访；团队：面壁智能；人物：李大海
+- 场合：常规专访
+- 标签：大模型、端侧模型、开源
+- 摘要：「2026 年，我们可以做到 GPT-4 水平的端侧模型。」
+- 仓库路径：`interviews/2024/对话_面壁智能_李大海_2024-06-26.md`
+- 原文：https://mp.weixin.qq.com/s/VWLanTvrZ9oIFUtcMHnSDg
+
+### 两位硬件创业者之间的对话：围绕下一个千万级销量 AI 硬件展开的思考
+- 日期：2024-06-29；类型：对谈；团队：—；人物：阳萌、杨健勃
+- 场合：Founder Park 对话
+- 标签：AI 硬件、Agent
+- 摘要：未来是一个超级智能体，还是多个有限智能体？
+- 仓库路径：`panels/2024/对谈_AI硬件创业对话_2024-06-29.md`
+- 原文：https://mp.weixin.qq.com/s/Doll1Qq2EMggoKF1HGg2zA
+
+### 为什么这一波 AI 创业还值得干？
+- 日期：2024-07-01；类型：演讲/口述；团队：极客公园；人物：张鹏
+- 场合：AGI Playground 2024 演讲
+- 标签：AI 创业、AGI
+- 摘要：全新的技术时代，「做题」之前，不妨先一起来「审题」。
+- 仓库路径：`talks/2024/演讲_极客公园_张鹏_2024-07-01.md`
+- 原文：https://mp.weixin.qq.com/s/A1TJ0Q0w1ALD-kY2mLKTwA
+
+### 对话无限光年创始人漆远：Scaling Law 不通往 AGI，AI 落地需要「灰盒大模型」
+- 日期：2024-07-04；类型：专访；团队：无限光年；人物：漆远
+- 场合：Founder Park 直播间
+- 标签：大模型、Scaling Law、AI 落地
+- 摘要：真正的 AGI，应该是 AI 的爱因斯坦。
+- 仓库路径：`interviews/2024/对话_无限光年_漆远_2024-07-04.md`
+- 原文：https://mp.weixin.qq.com/s/r4tL2-tVRiA_7uYDxNpqvQ
+
+### 30万用户，日均使用4.7小时，蛙蛙写作如何找到AI产品的PMF？
+- 日期：2024-08-02；类型：专访；团队：波形智能；人物：姜昱辰
+- 场合：Founder Park 直播间
+- 标签：AI 写作、大模型、PMF
+- 摘要：波形智能姜昱辰创业的500天。
+- 仓库路径：`interviews/2024/对话_波形智能_姜昱辰_2024-08-02.md`
+- 原文：https://mp.weixin.qq.com/s/5LWRpVeTXC3J42olz_fUvg
+
+### 对话汪华、袁进辉：C.AI并购事件对中国AI创业者意味着什么？
+- 日期：2024-08-12；类型：对谈；团队：—；人物：张鹏、袁进辉、汪华
+- 场合：极客公园直播对话
+- 摘要：如果是米哈游或者 张小龙来做C.AI
+- 仓库路径：`panels/2024/对谈_C.AI并购与AI创业_2024-08-12.md`
+- 原文：https://mp.weixin.qq.com/s/aHHodSSUbpQzHFQCOakESw
+
+### 张鹏对话夏勇峰：使用时长超过 5 小时的 AI 硬件，才能留在牌桌上
+- 日期：2024-08-12；类型：专访；团队：蜂巢科技；人物：夏勇峰
+- 场合：Founder Park 直播间
+- 标签：AI 硬件、智能眼镜
+- 摘要：做一款好用的眼镜，然后加上 AI。
+- 仓库路径：`interviews/2024/对话_蜂巢科技_夏勇峰_2024-08-12.md`
+- 原文：https://mp.weixin.qq.com/s/djyFGhuDhdTsq4WtAAzkpA
+
+### 宇树科技王兴兴：具身智能才能通往AGI，但今天的机器人公司对AI都还在观望
+- 日期：2024-08-31；类型：专访；团队：宇树科技；人物：王兴兴
+- 场合：常规专访
+- 标签：具身智能、机器人
+- 摘要：人形机器人的AI还没到GPT-1水平。
+- 仓库路径：`interviews/2024/对话_宇树科技_王兴兴_2024-08-31.md`
+- 原文：https://mp.weixin.qq.com/s/4iXiLPYrV0hd8keHchOe0Q
+
+### 20万周活，50%次月留存，做年轻人的AI产品，用户真的留下来了
+- 日期：2024-09-12；类型：专访；团队：捏Ta；人物：胡修涵
+- 场合：常规专访
+- 标签：AI 陪伴、AI 内容、创业
+- 摘要：社区是一种保护。
+- 仓库路径：`interviews/2024/对话_捏Ta_胡修涵_2024-09-12.md`
+- 原文：https://mp.weixin.qq.com/s/k9ndoREcDWqpsh6eKGu0NA
+
+### o1发布后，信息量最大的圆桌对话：杨植麟、姜大昕、朱军探讨大模型技术路径
+- 日期：2024-09-19；类型：圆桌/群访；团队：—；人物：张鹏、杨植麟、姜大昕、朱军
+- 场合：2024 云栖大会圆桌实录
+- 标签：大模型
+- 摘要：AI发展很快，并且还在加速。
+- 仓库路径：`roundtables/2024/圆桌_o1与模型技术路径_2024-09-19.md`
+- 原文：https://mp.weixin.qq.com/s/CRqWYDVM6wM-_oI8u_vbuw
+
+### 微亿智造CEO：具身智能落地工业场景，人形不一定是最优解
+- 日期：2024-10-21；类型：专访；团队：微亿智造；人物：张志琦、贺岩
+- 场合：Founder Park 直播间
+- 标签：具身智能、工业机器人
+- 摘要：不要人形、成本优先、基于多模态大模型。
+- 仓库路径：`interviews/2024/对话_微亿智造_张志琦_贺岩_2024-10-21.md`
+- 原文：https://mp.weixin.qq.com/s/s5lMLrBggmkDVNlIJxzQYQ
+
+### 不只是YC、a16z，硅谷的投资基金怎么投AI？
+- 日期：2024-10-27；类型：专访；团队：Foothill Ventures（清源创投）；人物：邵旭辉
+- 场合：FP 研究中心「海外融资入门」系列
+- 标签：投资、硅谷、融资
+- 摘要：硅谷投资跟国内区别在哪里？
+- 仓库路径：`interviews/2024/对话_Foothill Ventures（清源创投）_邵旭辉_2024-10-27.md`
+- 原文：https://mp.weixin.qq.com/s/bOrqRoiOZ_5XdkqDBd_Fzg
+
+### 独立开发者idoubi：一年做11个产品，「也许砍掉一半会更开心」
+- 日期：2024-10-29；类型：专访；团队：独立开发者；人物：idoubi
+- 场合：常规专访
+- 标签：独立开发、AI 产品
+- 摘要：他想有「代表作」，一个就够了。
+- 仓库路径：`interviews/2024/对话_独立开发者_idoubi_2024-10-29.md`
+- 原文：https://mp.weixin.qq.com/s/2Y645rrTCBDQo3aeem05tw
+
+### 对话Kyth：小宇宙CEO如何理解AI播客？
+- 日期：2024-10-30；类型：专访；团队：小宇宙；人物：Kyth
+- 场合：常规专访
+- 标签：AI 播客、音频
+- 摘要：最重要的，还是真实。
+- 仓库路径：`interviews/2024/对话_小宇宙_Kyth_2024-10-30.md`
+- 原文：https://mp.weixin.qq.com/s/7MVuK-hVjjKwOGYoVhULsw
+
+### RTE年度场景三强专访：实时语音、多模态Agent，创业机会在哪里？
+- 日期：2024-10-31；类型：圆桌/群访；团队：—；人物：张颖峰、俞佳、孙邻家 Arvin
+- 场合：RTE 创新大赛三强访谈
+- 标签：AI 音乐、Agent
+- 摘要：技术输出后，是时候直接服务用户了。
+- 仓库路径：`roundtables/2024/圆桌_RTE创新大赛三强_2024-10-31.md`
+- 原文：https://mp.weixin.qq.com/s/X9j7iy04NFMi021tXNG2aQ
+
+### 秘塔科技专访：AI搜索这件事，我们是怎么想的？
+- 日期：2024-11-01；类型：专访；团队：秘塔科技；人物：闵可锐
+- 场合：常规专访
+- 标签：AI 搜索、秘塔
+- 摘要：当一个小团队选择进入大厂的赛道。
+- 仓库路径：`interviews/2024/对话_秘塔科技_闵可锐_2024-11-01.md`
+- 原文：https://mp.weixin.qq.com/s/zI78lu9c9dTIQFq3OX_-fg
+
+### 对话Me.bot产品负责人：PH月榜第二，用另一种方式做AI陪伴
+- 日期：2024-11-07；类型：专访；团队：心识宇宙 / Me.bot；人物：陈阳
+- 场合：常规专访
+- 标签：AI 陪伴、AI 笔记
+- 摘要：AI 产品也需要信赖感。
+- 仓库路径：`interviews/2024/对话_心识宇宙 Me.bot_陈阳_2024-11-07.md`
+- 原文：https://mp.weixin.qq.com/s/y4ykiQ6AettInm5XB0VygQ
+
+### 对话百度智能云：LLM两年，我们找到了做AI应用的正确范式
+- 日期：2024-11-15；类型：专访；团队：百度智能云；人物：阮瑜、谢广军
+- 场合：2024 百度世界大会
+- 标签：大模型、AI 应用、云计算
+- 摘要：开发范式变了，但做企业级产品的目标原则没有变。
+- 仓库路径：`interviews/2024/对话_百度智能云_阮瑜_谢广军_2024-11-15.md`
+- 原文：https://mp.weixin.qq.com/s/8vTM8QncLCtXQOoKBAz_lg
+
+### AI 创业出海欧洲，如何找到投资？
+- 日期：2024-11-17；类型：专访；团队：Airbridge Equity Partners；人物：Jingyi Wang
+- 场合：FP 研究中心「海外融资入门」系列
+- 标签：投资、欧洲、融资
+- 摘要：海外基金基础情况浅析——荷兰篇。
+- 仓库路径：`interviews/2024/对话_Airbridge Equity Partners_Jingyi Wang_2024-11-17.md`
+- 原文：https://mp.weixin.qq.com/s/5zoGW8XOgdJdAUGgdhF59Q
+
+### 对话王诗沐：走出大厂创业，做 3D AI 游戏，瞄准新的内容平台机会
+- 日期：2024-11-18；类型：专访；团队：全灵 SEELE；人物：王诗沐
+- 场合：常规专访
+- 标签：3D AI、游戏、内容平台
+- 摘要：个性化的 3D 游戏平台。
+- 仓库路径：`interviews/2024/对话_全灵 SEELE_王诗沐_2024-11-18.md`
+- 原文：https://mp.weixin.qq.com/s/Mb34Y4vMG1V739Ioepq83g
+
+### 对话AIGCode创始人：只有从底层训模型，才能真正释放Coding生产力
+- 日期：2024-11-21；类型：专访；团队：AIGCode；人物：宿文、陈秋武
+- 场合：常规专访
+- 标签：AI 编程、代码生成、大模型
+- 摘要：用终局思维实现普通人的软件自由。
+- 仓库路径：`interviews/2024/对话_AIGCode_宿文_陈秋武_2024-11-21.md`
+- 原文：https://mp.weixin.qq.com/s/a1tPHmMvdJdhZh-Z4AKC7w
+
+### 张鹏对话生数科技：视频模型迎来「首次涌现」，视觉更可能通往通用智能
+- 日期：2024-12-02；类型：专访；团队：生数科技；人物：鲍凡
+- 场合：常规专访
+- 标签：AI 视频、视频模型、Vidu
+- 摘要：创业公司最重要的是目标的创新与坚持。
+- 仓库路径：`interviews/2024/对话_生数科技_鲍凡_2024-12-02.md`
+- 原文：https://mp.weixin.qq.com/s/8_vd8kcSXrjOGshC6N5-dA
+
+### 对话flomo少楠：当然会对AI感到恐慌，但别着急
+- 日期：2024-12-03；类型：专访；团队：flomo；人物：少楠
+- 场合：常规专访
+- 标签：笔记、AI、产品
+- 摘要：「不求胜，求的是不败；不求爆发，求的是不退场」
+- 仓库路径：`interviews/2024/对话_flomo_少楠_2024-12-03.md`
+- 原文：https://mp.weixin.qq.com/s/vLnnszKCN8gV8Wl3hO-R5w
+
+### 王小川：AI医疗，代表了 AGI 之后更大的世界
+- 日期：2024-12-15；类型：专访；团队：百川智能；人物：王小川
+- 场合：极客公园 IF2025 创新大会
+- 标签：AI 医疗、大模型
+- 摘要：生命科学是本心，AI 是实现梦想的工具。
+- 仓库路径：`interviews/2024/对话_百川智能_王小川_2024-12-15.md`
+- 原文：https://mp.weixin.qq.com/s/I-Dbpe9r7jYOMiFtGCEzzw
+
+### 宇树科技王兴兴：5 年内，人形机器人成本会降到2万元
+- 日期：2024-12-16；类型：专访；团队：宇树科技；人物：王兴兴
+- 场合：极客公园 IF2025 创新大会
+- 标签：人形机器人、具身智能
+- 摘要：核心不是数据，而是整个 AI 模型架构还未确定。
+- 仓库路径：`interviews/2024/对话_宇树科技_王兴兴_2024-12-16.md`
+- 原文：https://mp.weixin.qq.com/s/omD8nqO2NdlRJJbfjvdVLw
+
+### 地平线余凯：3年内，自动驾驶的「ChatGPT时刻」就会到来
+- 日期：2024-12-17；类型：专访；团队：地平线；人物：余凯
+- 场合：极客公园 IF2025 创新大会
+- 标签：自动驾驶、芯片
+- 摘要：大规模的 L4 和 L5 差不多 5 年就能搞定。
+- 仓库路径：`interviews/2024/对话_地平线_余凯_2024-12-17.md`
+- 原文：https://mp.weixin.qq.com/s/UlhtT_d3sFSL28tTW_pj8A
+
+### 做AI Infra，Dify如何拿下日本市场，并且实现盈利？
+- 日期：2024-12-19；类型：演讲/口述；团队：Dify；人物：张路宇
+- 场合：极客公园 IF2025 创新大会演讲
+- 标签：AI Infra、开源、出海
+- 摘要：Dify 全球化，「选择大于努力」。
+- 仓库路径：`talks/2024/演讲_Dify_张路宇_2024-12-19.md`
+- 原文：https://mp.weixin.qq.com/s/OevfkyTn4BC-jF7x6t6VFw
+
+### 对话谷歌科学家：智能体是大模型落地重点，AI的未来是大小模型协作
+- 日期：2024-12-19；类型：专访；团队：Google / Kaggle；人物：Nenad Tomasev、D. Sculley
+- 场合：2024 极客公园创新大会
+- 标签：智能体、强化学习、AI 社区
+- 摘要：AI开发范式的关键不是数据而是模型。
+- 仓库路径：`interviews/2024/对话_Google Kaggle_Nenad Tomasev_D. Sculley_2024-12-19.md`
+- 原文：https://mp.weixin.qq.com/s/k1BovEMjpdsPD2TRIXbong
+
+### 影石刘靖康：「AI 硬件」的战场，大Boss是手机厂商，不是互联网公司
+- 日期：2024-12-24；类型：专访；团队：影石 Insta360；人物：刘靖康
+- 场合：极客公园 IF2025 创新大会
+- 标签：AI 硬件、影像、智能眼镜
+- 摘要：「先摸钉子，再造锤子」
+- 仓库路径：`interviews/2024/对话_影石 Insta360_刘靖康_2024-12-24.md`
+- 原文：https://mp.weixin.qq.com/s/SVDlKL11OxkGL1g8b-cR4A
+
+### 李继刚：AI都这么智能了，为什么还要研究写「提示词」？
+- 日期：2024-12-30；类型：演讲/口述；团队：—；人物：李继刚
+- 场合：极客公园 IF2025 创新大会演讲
+- 标签：提示词、Prompt、大模型
+- 摘要：为什么大家都误会了「提示词」？
+- 仓库路径：`talks/2024/演讲_李继刚_2024-12-30.md`
+- 原文：https://mp.weixin.qq.com/s/GzleBPUiVlaI1VJ3N0LJww
+
+## 2025
+
+### 张鹏对谈汪华、袁进辉、胡修涵：2025 年，匍匐也要前进，活下来最重要
+- 日期：2025-01-01；类型：圆桌/群访；团队：—；人物：张鹏、汪华、袁进辉、胡修涵
+- 场合：Founder Park 直播间
+- 摘要：这种寒武纪爆发级别的大机会，要抓住。
+- 仓库路径：`roundtables/2025/圆桌_2025年AI创业趋势_2025-01-01.md`
+- 原文：https://mp.weixin.qq.com/s/icMvzkEXVYJ55E2PJ4_xGQ
+
+### 已经验证了PMF的AI Coding，在国内的落地会有何不同？
+- 日期：2025-01-06；类型：直播/活动沉淀；团队：—；人物：张鹏、宿文、石扬
+- 场合：极客公园「今夜科技谈」直播间（2024-12-27）
+- 标签：AI 编程
+- 摘要：中国创业者的机会在哪里？
+- 仓库路径：`livestreams/2025/活动_AI Coding的国内落地_2025-01-06.md`
+- 原文：https://mp.weixin.qq.com/s/BCkurdlXXvO8QCLFTVs5dQ
+
+### 45天100万美金ARR，这家创业公司找到了AI 3D生成的PMF
+- 日期：2025-01-16；类型：专访；团队：影眸科技；人物：吴迪、张启煊
+- 场合：常规专访
+- 标签：AI 3D、3D 生成、融资
+- 摘要：3D 生成一定要做到 Production-Ready。
+- 仓库路径：`interviews/2025/对话_影眸科技_吴迪_张启煊_2025-01-16.md`
+- 原文：https://mp.weixin.qq.com/s/XdFZ_A9nB3xD3dkeLpaX_w
+
+### 对话Mirumi创造者：CES上爆火的陪伴机器人是怎样炼成的？
+- 日期：2025-01-20；类型：专访；团队：Yukai Engineering；人物：青木俊介
+- 场合：常规专访
+- 标签：机器人、AI 陪伴、硬件
+- 摘要：AI 可以让产品变强大，但审美可以让它变得伟大。
+- 仓库路径：`interviews/2025/对话_Yukai Engineering_青木俊介_2025-01-20.md`
+- 原文：https://mp.weixin.qq.com/s/gIh6HBwPOusr8EFCOc2GIA
+
+### 对话生数科技Vidu产品负责人：100天千万用户之后，2025年视频生成产品会变成怎样？
+- 日期：2025-01-20；类型：专访；团队：生数科技；人物：廖谦
+- 场合：常规专访
+- 标签：AI 视频、Vidu、视频生成
+- 摘要：AI Native不重要，关键是要解决用户问题。
+- 仓库路径：`interviews/2025/对话_生数科技_廖谦_2025-01-20.md`
+- 原文：https://mp.weixin.qq.com/s/aUo92iFMMz2R0F41YsVUMw
+
+### 中美 AI 创业者的闭门讨论：DeepSeek-R1 之后，AI 创业的变化和新趋势
+- 日期：2025-02-11；类型：直播/活动沉淀；团队：—；人物：60 余位中外 AI 创业者与技术专家
+- 场合：Founder Park × Global Ready 闭门讨论（2025-02-02）
+- 标签：Agent
+- 摘要：垂直领域的Agent能力会有大提升。
+- 仓库路径：`livestreams/2025/活动_中美AI创业者闭门讨论_2025-02-11.md`
+- 原文：https://mp.weixin.qq.com/s/QCUUQgWwJAvWUZEQYJ-aMA
+
+### 对谈闵可锐、方汉和吴翼：DeepSeek-R1 之后，AI 应用更好做了吗？
+- 日期：2025-02-17；类型：圆桌/群访；团队：—；人物：张鹏、闵可锐、方汉、吴翼
+- 场合：极客公园「今夜科技谈」直播间（2025-02-08）
+- 摘要：复盘DeepSeek的成功，聊聊未来。
+- 仓库路径：`roundtables/2025/圆桌_DeepSeek R1后的AI应用_2025-02-17.md`
+- 原文：https://mp.weixin.qq.com/s/f0MYYK13cwn8t3CXQufbWg
+
+### 跟硅谷AI新星聊了一圈后，我们发现了中美创业的不同，以及突围点
+- 日期：2025-02-18；类型：对谈；团队：—；人物：臧天宇、子健、Alex 阿立
+- 场合：Founder Park × 锦秋基金 线上交流
+- 标签：出海
+- 摘要：2025，中国创业者如何在海外拿融资？
+- 仓库路径：`panels/2025/对谈_中美AI创业差异_2025-02-18.md`
+- 原文：https://mp.weixin.qq.com/s/CqbYe7TmMBnL4ss1yAnmlg
+
+### 对谈Ropet、LOOI、RingConn、Kickstarter：两万字聊明白AI硬件赛道
+- 日期：2025-02-24；类型：圆桌/群访；团队：—；人物：何嘉斌、张晓辉、吴昊 Tony、Henri Pang
+- 场合：Founder Park 半闭门交流
+- 标签：AI 硬件
+- 摘要：除了眼镜以外，AI 硬件还有很多值得做。
+- 仓库路径：`roundtables/2025/圆桌_AI硬件赛道_2025-02-24.md`
+- 原文：https://mp.weixin.qq.com/s/w10ETuOpkW136i6_O1rD1A
+
+### 对话出海一叮易宛尧：服务了Oladance 等50+硬件公司后，这是我理解的AI硬件创业
+- 日期：2025-02-28；类型：专访；团队：出海一叮（Global OneClick）；人物：易宛尧
+- 场合：Founder Park 直播访谈
+- 标签：AI 硬件、出海、众筹
+- 摘要：先把硬件做好，才有 AI 硬件的机会。
+- 仓库路径：`interviews/2025/对话_出海一叮（Global OneClick）_易宛尧_2025-02-28.md`
+- 原文：https://mp.weixin.qq.com/s/Wya90YazACweqWyI5xdoCQ
+
+### 对话AFFiNE贺嘉琛：开源软件不是xx的平替，它可以成为比闭源更成功的产品
+- 日期：2025-03-03；类型：专访；团队：AFFiNE；人物：贺嘉琛
+- 场合：常规专访
+- 标签：开源、效率工具、知识管理
+- 摘要：让「开源」成为一款产品纯粹的加分项。
+- 仓库路径：`interviews/2025/对话_AFFiNE_贺嘉琛_2025-03-03.md`
+- 原文：https://mp.weixin.qq.com/s/nnxNhlhYPMo7qW_hi1DAVQ
+
+### 对话像素绽放PixelBloom赵充：一年内用户超千万，而且挣到钱，AiPPT.cn是怎么做到的？
+- 日期：2025-03-05；类型：专访；团队：像素绽放 PixelBloom；人物：赵充
+- 场合：Founder Park 直播间
+- 标签：AI PPT、办公、AI 应用
+- 摘要：大厂林立的办公赛道，小团队如何切入。
+- 仓库路径：`interviews/2025/对话_像素绽放 PixelBloom_赵充_2025-03-05.md`
+- 原文：https://mp.weixin.qq.com/s/5rZ27DySK2U2BYDxrlQfGA
+
+### 对话 LOOI：硬件作为内容，像设计生命一样设计机器人
+- 日期：2025-03-14；类型：专访；团队：可触未来 TangibleFuture；人物：张晓辉、游威
+- 场合：常规专访
+- 标签：AI 陪伴、机器人、硬件
+- 摘要：对 LOOI 来说，硬件就是内容。
+- 仓库路径：`interviews/2025/对话_可触未来 TangibleFuture_张晓辉_游威_2025-03-14.md`
+- 原文：https://mp.weixin.qq.com/s/LrP_SAzZUyX2UUpTsz8wAQ
+
+### 跟硅谷创业者聊 Agent：今年创业做 Agent，技术卡点在哪里？
+- 日期：2025-03-22；类型：直播/活动沉淀；团队：—；人物：Kecheng Huang、Zheqing (Bill) Zhu
+- 场合：Founder Park Global Ready 闭门讨论（2025-03-16）
+- 标签：Agent、大模型
+- 摘要：模型能力到了，场景也有了，该做 Agent 了。
+- 仓库路径：`livestreams/2025/活动_硅谷创业者聊Agent_2025-03-22.md`
+- 原文：https://mp.weixin.qq.com/s/WUP9ur8du7YkcBdgr8pM_w
+
+### OWL团队万字分享：复现Manus最好的团队，如何看待Agentic AI的落地现状？
+- 日期：2025-03-28；类型：直播/活动沉淀；团队：—；人物：李国豪
+- 场合：Founder Park 线上闭门分享
+- 标签：Agent
+- 摘要：垂直领域Agent大有可为。
+- 仓库路径：`livestreams/2025/活动_OWL团队AgenticAI分享_2025-03-28.md`
+- 原文：https://mp.weixin.qq.com/s/lMWHvSHDeUUiEWBNF2RhlQ
+
+### 宇树科技王兴兴的早期故事：还原天使轮投资人当年的坚定、纠结与今天的新期望
+- 日期：2025-04-02；类型：专访；团队：极客公园 / 变量资本；人物：张鹏
+- 场合：《开始连接 LinkStart》播客
+- 标签：宇树科技、早期投资、创业
+- 摘要：宇树的第一笔钱，是怎么拿到的？
+- 仓库路径：`interviews/2025/对话_极客公园 变量资本_张鹏_2025-04-02.md`
+- 原文：https://mp.weixin.qq.com/s/M8kSKzgarpLylfQNxetDfQ
+
+### 中国 AI 投资人：练习时长两年半
+- 日期：2025-05-06；类型：圆桌/群访；团队：—；人物：陈哲、邵帅、任博冰、李一豪、钟陆欢、王蓓、臧天宇、何沛、夏令、郑灿
+- 场合：Founder Park 投资人合订访谈
+- 摘要：没必要为了某个「新范式」去创业。
+- 仓库路径：`roundtables/2025/圆桌_中国AI投资人访谈_2025-05-06.md`
+- 原文：https://mp.weixin.qq.com/s/7ox9DGZl8GKncY-0-R87kQ
+
+### Agent 如何在企业里落地？我们和火山引擎聊了聊
+- 日期：2025-05-08；类型：专访；团队：火山引擎；人物：火山引擎 Data Agent 团队
+- 场合：常规专访
+- 标签：Agent、数据、企业服务
+- 摘要：Data Agent，让数据真正能「用起来」。
+- 仓库路径：`interviews/2025/对话_火山引擎_火山引擎 Data Agent 团队_2025-05-08.md`
+- 原文：https://mp.weixin.qq.com/s/Jjk9l_qpZ7OnVUbDx6GqZw
+
+### 独家对话Lovart创始人陈冕：我们没有产品经理，只有设计师
+- 日期：2025-05-16；类型：专访；团队：Lovart；人物：陈冕
+- 场合：独家专访
+- 标签：AI 设计、设计 Agent
+- 摘要：爆火设计 Agent 是如何诞生的？
+- 仓库路径：`interviews/2025/对话_Lovart_陈冕_2025-05-16.md`
+- 原文：https://mp.weixin.qq.com/s/IjM9C_fTuH_IIM-K91kdXg
+
+### Kotoko AI 乔海鑫：C.Al 的故事已经结束，我们用 OC 链接 05后
+- 日期：2025-05-26；类型：专访；团队：Kotoko AI；人物：乔海鑫
+- 场合：常规专访
+- 标签：AI 陪伴、OC、二次元
+- 摘要：创造，是唤醒无法预设的灵魂。
+- 仓库路径：`interviews/2025/对话_Kotoko AI_乔海鑫_2025-05-26.md`
+- 原文：https://mp.weixin.qq.com/s/3jsjUL6y0lQTuv_90RoH2w
+
+### 对话创始人刘靖康：影石上市了，从哪里来，又要向哪里去？
+- 日期：2025-06-11；类型：专访；团队：影石 Insta360；人物：刘靖康
+- 场合：极客公园 IF2025 创新大会对谈回放
+- 标签：AI 硬件、影像
+- 摘要：影石的创新方法论：先摸钉子，再造锤子。
+- 仓库路径：`interviews/2025/对话_影石 Insta360_刘靖康_2025-06-11.md`
+- 原文：https://mp.weixin.qq.com/s/CTqB5FnptyrWUpTGxNcpeg
+
+### 张鹏对谈李广密：Agent 的真问题与真机会，究竟藏在哪里？
+- 日期：2025-06-14；类型：对谈；团队：—；人物：张鹏、李广密
+- 场合：极客公园「今夜科技谈」直播间
+- 标签：Agent
+- 摘要：一个真正的 AI Native 产品，应该是内建了服务 AI 和人类的双向机制。
+- 仓库路径：`panels/2025/对谈_Agent的真问题与真机会_2025-06-14.md`
+- 原文：https://mp.weixin.qq.com/s/y2mrhcY8VV3iOcHcY792-Q
+
+### 对话言创万物创始人：AI Coding 是在「垒砖」，我们想用 AI「盖房子」
+- 日期：2025-06-17；类型：专访；团队：言创万物；人物：陈志杰、刘晓春
+- 场合：常规专访
+- 标签：AI 编程、AI SWE
+- 摘要：写代码只占软件工程师工作的 30%。
+- 仓库路径：`interviews/2025/对话_言创万物_陈志杰_刘晓春_2025-06-17.md`
+- 原文：https://mp.weixin.qq.com/s/psVBunZ0j7j4puWlxDJ-fA
+
+### 对话 ClackyAI 李亚飞：「套壳」之上还有厚度，数据闭环没那么重要
+- 日期：2025-06-20；类型：专访；团队：ClackyAI；人物：李亚飞
+- 场合：常规专访
+- 标签：AI 编程、套壳、创业
+- 摘要：面向专业级产品的 AI Coding，是非常重要的命题。
+- 仓库路径：`interviews/2025/对话_ClackyAI_李亚飞_2025-06-20.md`
+- 原文：https://mp.weixin.qq.com/s/hgOotDuI2WFA0QorUY4vdw
+
+### 罗永浩：梁文锋建议我「靠嘴吃饭」，我想做个播客帮助科技创业者
+- 日期：2025-06-21；类型：圆桌/群访；团队：—；人物：张鹏、罗永浩、王登科、谢扬
+- 场合：AGI Playground 2025 现场圆桌
+- 标签：AI 音乐
+- 摘要：老罗的新产品，还有两三个月就上线了。
+- 仓库路径：`roundtables/2025/圆桌_AGI创业者圆桌_2025-06-21.md`
+- 原文：https://mp.weixin.qq.com/s/N00O_-X5JhfrCbl93gWSXA
+
+### 星海图高继扬：具身智能下半场，应用为王
+- 日期：2025-06-23；类型：演讲/口述；团队：星海图；人物：高继扬
+- 场合：AGI Playground 2025 现场分享
+- 标签：具身智能、机器人
+- 摘要：具身智能商业闭环的核心在于开发者。
+- 仓库路径：`talks/2025/演讲_星海图_高继扬_2025-06-23.md`
+- 原文：https://mp.weixin.qq.com/s/2mpWc7gDgBr4nWfrc46Prw
+
+### 纳米 AI 梁志辉：超级搜索智能体是 AI 时代的真正入口
+- 日期：2025-06-23；类型：演讲/口述；团队：360 / 纳米 AI；人物：梁志辉
+- 场合：AGI Playground 2025 演讲
+- 标签：AI 搜索、Agent、360
+- 摘要：纳米 AI 超级搜索智能体的实践与复盘。
+- 仓库路径：`talks/2025/演讲_360 纳米 AI_梁志辉_2025-06-23.md`
+- 原文：https://mp.weixin.qq.com/s/YR81igNPJq04ftQn7HBxPw
+
+### 多模态内容生成的机会，为什么属于中国公司？
+- 日期：2025-06-24；类型：圆桌/群访；团队：—；人物：程曼祺、谢旭璋、宋亚宸、戴勃
+- 场合：AGI Playground 2025 × AI Cloud 100 China 圆桌
+- 标签：内容创作
+- 摘要：大厂竞争是创业公司的「成人礼」。
+- 仓库路径：`roundtables/2025/圆桌_多模态内容生成圆桌_2025-06-24.md`
+- 原文：https://mp.weixin.qq.com/s/BV61XNIPkvr9dmBYrSeTNg
+
+### TRAE 如何思考 AI Coding ：未来的 AI IDE，是构建真正的「AI 工程师」
+- 日期：2025-06-25；类型：演讲/口述；团队：TRAE；人物：Leon
+- 场合：AGI Playground 2025 演讲
+- 标签：AI 编程、AI IDE、字节跳动
+- 摘要：好的 AI IDE，是产品能力、工程能力和模型能力的有机结合。
+- 仓库路径：`talks/2025/演讲_TRAE_Leon_2025-06-25.md`
+- 原文：https://mp.weixin.qq.com/s/wAr8itHOFpgGvpbihHXw9w
+
+### 李志飞：1 个人、2 天做出 AI 时代的「飞书」，真正的 Founder Mode
+- 日期：2025-06-26；类型：演讲/口述；团队：出门问问；人物：李志飞
+- 场合：出门问问发布会演讲
+- 标签：AI 应用、一人公司、Founder Mode
+- 摘要：上市公司老板的亲身实践，预演了未来的工作方式。
+- 仓库路径：`talks/2025/演讲_出门问问_李志飞_2025-06-26.md`
+- 原文：https://mp.weixin.qq.com/s/QaWQEspUdybgnTUAFR7wJg
+
+### 下一站AI创业主线：别卷模型了，把这件事干成才重要
+- 日期：2025-06-27；类型：对谈；团队：—；人物：张鹏、郑靖伟 Peter、Santi Subotovsky、蒋珊珊
+- 场合：AGI Playground 2025 现场对谈
+- 标签：大模型
+- 摘要：Job to be done 才是 AI 创业的出发点。
+- 仓库路径：`panels/2025/对谈_Agent时代的投资主线_2025-06-27.md`
+- 原文：https://mp.weixin.qq.com/s/z7GDishVQ1V09J_Q9G8h2w
+
+### AI 陪伴硬件的反共识讨论：主体性很重要，同质化竞争不存在
+- 日期：2025-07-08；类型：圆桌/群访；团队：—；人物：何嘉斌、张晓辉、张鹏
+- 场合：AGI Playground 2025 圆桌
+- 标签：AI 硬件、AI 陪伴
+- 摘要：「无用之美」在当下市场有很多机会。
+- 仓库路径：`roundtables/2025/圆桌_AI陪伴硬件圆桌_2025-07-08.md`
+- 原文：https://mp.weixin.qq.com/s/FYShWRuaRHH9Jhe51TWjtg
+
+### 垂直赛道 Agent 闷声发财指南：如何实现一年超千万营收？
+- 日期：2025-07-10；类型：圆桌/群访；团队：—；人物：翟星吉、王士昊、赵德旭
+- 场合：AGI Playground 2025 现场对谈
+- 标签：AI 硬件、Agent
+- 摘要：如何把 Agent 从玩具做成可落地的产品。
+- 仓库路径：`roundtables/2025/圆桌_垂直Agent商业化_2025-07-10.md`
+- 原文：https://mp.weixin.qq.com/s/tMbRtyUDzOAo8MFH0PiLTA
+
+### 跟华人创业者聊日本市场，在日本创业有哪些机会？
+- 日期：2025-08-12；类型：圆桌/群访；团队：—；人物：Luke、Edwin、Joe、Terry
+- 场合：Founder Park Global Ready 日本市场分享
+- 标签：出海
+- 摘要：「中国研发 + 日本故事」正在成为 AI 创企出海日本的最佳模式。
+- 仓库路径：`roundtables/2025/圆桌_日本市场创业_2025-08-12.md`
+- 原文：https://mp.weixin.qq.com/s/VLfiJCWLGkeJ_BfPggz8zA
+
+### 对话王小川：换个身位，做一家「医疗突出」的模型公司
+- 日期：2025-08-14；类型：专访；团队：百川智能；人物：王小川
+- 场合：常规专访
+- 标签：AI 医疗、大模型
+- 摘要：一次对过去两年喧嚣的总结。
+- 仓库路径：`interviews/2025/对话_百川智能_王小川_2025-08-14.md`
+- 原文：https://mp.weixin.qq.com/s/JT0E6jcP9T7RL7insWdxTg
+
+### 张鹏对谈王蓓、段江：AI 创业，别着急降本增效， 先有 Prosumer 再说
+- 日期：2025-09-18；类型：对谈；团队：—；人物：张鹏、王蓓、段江、孙素梅 Jenny Sun
+- 场合：Google Cloud 初创企业峰会圆桌（2025-09-12）
+- 摘要：AI 创业，懂产品也要懂人性。
+- 仓库路径：`panels/2025/对谈_AI创业与Prosumer_2025-09-18.md`
+- 原文：https://mp.weixin.qq.com/s/jYEl6Rv6g9CDQhTpte6oyA
+
+### 对话 Plaud 莫子皓：你还记得 PMF 的感觉吗？
+- 日期：2025-09-25；类型：专访；团队：Plaud；人物：莫子皓
+- 场合：常规专访
+- 标签：AI 硬件、录音、PMF
+- 摘要：赚了一亿美金后，Plaud 发现了更大的机会。
+- 仓库路径：`interviews/2025/对话_Plaud_莫子皓_2025-09-25.md`
+- 原文：https://mp.weixin.qq.com/s/uJKBmryEoylq3mX_OIqOeg
+
+### 对话 OPPO AI 姜昱辰：手机才是 Memory 最好的土壤，AI 一定会彻底改变智能手机
+- 日期：2025-10-15；类型：专访；团队：OPPO ColorOS；人物：姜昱辰
+- 场合：常规专访
+- 标签：AI 手机、记忆、ColorOS
+- 摘要：记不住用户的手机，一定会被淘汰。
+- 仓库路径：`interviews/2025/对话_OPPO ColorOS_姜昱辰_2025-10-15.md`
+- 原文：https://mp.weixin.qq.com/s/e7AUbh21hKqWtzlxu4votw
+
+### 赵长鹏投了一个华人大三学生，1100 万美元种子轮，做教育 Agent
+- 日期：2025-10-30；类型：专访；团队：VideoTutor；人物：Kai Zhao（赵凯）、James Zhan
+- 场合：常规专访
+- 标签：AI 教育、Agent、融资
+- 摘要：K12赛道，可视化学习才是真方向。
+- 仓库路径：`interviews/2025/对话_VideoTutor_Kai Zhao（赵凯）_James Zhan_2025-10-30.md`
+- 原文：https://mp.weixin.qq.com/s/hSeNWJvvrN_Z-k-yeJo-Qw
+
+### 前小米 OS 高管创业：你的下一部「手机」未必是手机
+- 日期：2025-11-05；类型：专访；团队：光帆科技；人物：董红光
+- 场合：极客公园对话（2025-10-30）
+- 标签：AI 硬件、操作系统
+- 摘要：对话光帆科技董红光。
+- 仓库路径：`interviews/2025/对话_光帆科技_董红光_2025-11-05.md`
+- 原文：https://mp.weixin.qq.com/s/Pp2wj79KDYNblxPGBSXR3A
+
+### 为 120 个 AI 项目做增长，矩阵魔方叶晨曦：优秀的增长团队，不能去「爱」自己的产品
+- 日期：2025-11-06；类型：专访；团队：Cubo Group（矩阵魔方）；人物：叶晨曦
+- 场合：常规专访
+- 标签：AI 营销、增长、GTM
+- 摘要：AI 赛道 Marketing，钱不是问题，而是缺人。
+- 仓库路径：`interviews/2025/对话_Cubo Group（矩阵魔方）_叶晨曦_2025-11-06.md`
+- 原文：https://mp.weixin.qq.com/s/Mt5UH40dbz_D27QpX2XZig
+
+### Agent 如何用搜索？这家最懂 AI 搜索的团队，把踩过的坑都分享出来了
+- 日期：2025-11-17；类型：直播/活动沉淀；团队：—；人物：杜知恒 William、杨政骥
+- 场合：Founder Park 闭门 Workshop 分享
+- 标签：AI 搜索、Agent
+- 摘要：AI Agent 接入搜索 0-1 上手指南。
+- 仓库路径：`livestreams/2025/活动_AI Agent的搜索_2025-11-17.md`
+- 原文：https://mp.weixin.qq.com/s/J7N1QDNNfrtHs8zjLoxTQQ
+
+### 对话申哲先：领英很低效，我想用 AI 做一个全新的职场社交平台
+- 日期：2025-11-19；类型：专访；团队：Articuler.ai；人物：申哲先
+- 场合：常规专访
+- 标签：职场社交、AI、招聘
+- 摘要：LinkedIn 只解决了「展示」，没有解决「匹配」。
+- 仓库路径：`interviews/2025/对话_Articuler.ai_申哲先_2025-11-19.md`
+- 原文：https://mp.weixin.qq.com/s/N9WPoXZkL5zUpEvp8k8LbQ
+
+### Stripe 闭门分享：营收增长快的 AI 企业，往往在定价、变现上做对了这三点
+- 日期：2025-12-01；类型：直播/活动沉淀；团队：—；人物：Pamela Chung、Stan Wang、Lina Shen
+- 场合：Founder Park 闭门 Workshop
+- 标签：企业服务
+- 摘要：AI 产品的定价策略，很关键。
+- 仓库路径：`livestreams/2025/活动_AI企业定价与变现_2025-12-01.md`
+- 原文：https://mp.weixin.qq.com/s/9_n9oWQlcDJo3V7vhzAeMQ
+
+### 字节即梦张楠：帮人类提升创造力，才是更有意义的「目标函数」
+- 日期：2025-12-07；类型：专访；团队：字节跳动 / 即梦；人物：张楠
+- 场合：极客公园 IF2026 创新大会
+- 标签：AI 视频、即梦、内容创作
+- 摘要：AI 是人类能力的放大器。
+- 仓库路径：`interviews/2025/对话_字节跳动 即梦_张楠_2025-12-07.md`
+- 原文：https://mp.weixin.qq.com/s/8gEl_yE2IszNC3Y70e89hg
+
+### 罗永浩的十字路口：播客、年轻人和 AI 浪潮
+- 日期：2025-12-08；类型：专访；团队：—；人物：罗永浩
+- 场合：极客公园 IF2026 创新大会
+- 标签：罗永浩、播客、AI 浪潮
+- 摘要：「年轻人，不要怕，没什么可怕的。」
+- 仓库路径：`interviews/2025/对话_罗永浩的十字路口：播客、_罗永浩_2025-12-08.md`
+- 原文：https://mp.weixin.qq.com/s/zhp7cX946EqJwtq-0GjnbQ
+
+### 朱啸虎投资，Refly.AI黄巍：n8n太难用，Vibe Workflow才是更大众的解决方案
+- 日期：2025-12-10；类型：专访；团队：Refly.AI；人物：黄巍
+- 场合：常规专访
+- 标签：AI Workflow、Vibe Workflow、Agent
+- 摘要：做一个所有人都能上手用的 workflow 工具。
+- 仓库路径：`interviews/2025/对话_Refly.AI_黄巍_2025-12-10.md`
+- 原文：https://mp.weixin.qq.com/s/O9T_auqktRrABl5WyNBaFQ
+
+### 天使轮数千万元融资，这家公司想成为 AI 时代用户的安全执行顾问
+- 日期：2025-12-15；类型：专访；团队：缔零科技；人物：谭亦朗
+- 场合：常规专访
+- 标签：AI 安全、内容安全、认知安全
+- 摘要：用 AI 做内容审核只是第一步。
+- 仓库路径：`interviews/2025/对话_缔零科技_谭亦朗_2025-12-15.md`
+- 原文：https://mp.weixin.qq.com/s/iZk2SCL1H7jJ1R8A1SsraQ
+
+### 独家对话 Looki 创始人孙洋：摸着自己过河
+- 日期：2025-12-16；类型：专访；团队：光智时空 Looki；人物：孙洋
+- 场合：独家专访
+- 标签：AI 硬件、可穿戴、Lifelogging
+- 摘要：接下来的路，要和用户一起走了。
+- 仓库路径：`interviews/2025/对话_光智时空 Looki_孙洋_2025-12-16.md`
+- 原文：https://mp.weixin.qq.com/s/sOIYLD2i2oPumqMbk2yUbQ
+
+### 对话商汤如影：如何用 Agent，实现电商运营的 20 倍能效提升？
+- 日期：2025-12-18；类型：专访；团队：商汤科技如影；人物：商汤如影团队
+- 场合：常规专访
+- 标签：Agent、电商、数字人
+- 摘要：让电商增长，从「堆人」变成「堆 Agent」。
+- 仓库路径：`interviews/2025/对话_商汤科技如影_商汤如影团队_2025-12-18.md`
+- 原文：https://mp.weixin.qq.com/s/-WX_U5bUdND1kOA92Hi1FA
+
+## 2026
+
+### AI 陪伴赛道复盘：2026 年了，为什么还没有一款千万级 DAU 的产品跑出来？
+- 日期：2026-01-04；类型：直播/活动沉淀；团队：—；人物：20 余位 AI 陪伴赛道一线创业者
+- 场合：第二期 AI 产品市集 Meetup（2025 年 12 月）
+- 标签：AI 陪伴、AI 硬件
+- 摘要：来自 29 位一线创业者的真实体感。
+- 仓库路径：`livestreams/2026/活动_AI陪伴赛道复盘_2026-01-04.md`
+- 原文：https://mp.weixin.qq.com/s/bW9_vrJV0taemRGXitRu6A
+
+### 两次拿到陆奇投资，张浩然这次想用 Agencize AI 干掉所有工作流 Agent
+- 日期：2026-01-06；类型：专访；团队：Agencize AI；人物：张浩然
+- 场合：常规专访
+- 标签：AI 编程、企业服务、Agent
+- 摘要：大家都困在惯性里，没人敢「让流程消失来实现自动化」。
+- 仓库路径：`interviews/2026/对话_Agencize AI_张浩然_2026-01-06.md`
+- 原文：https://mp.weixin.qq.com/s/2Jo3fKzFQ8PcCJjpKwwnwg
+
+### 五源、陆奇投资，Humanify 97 年创始人专访：给 AI 做一套「有情商」的认知 OS
+- 日期：2026-01-14；类型：专访；团队：Humanify（人格智能）；人物：易和阳
+- 场合：常规专访
+- 标签：基础设施、Agent、大模型
+- 摘要：真正的 AGI，是让人开始与 AI 建立关系的那一刻。
+- 仓库路径：`interviews/2026/对话_Humanify_易和阳_2026-01-14.md`
+- 原文：https://mp.weixin.qq.com/s/v6Nu4xOzWXPcl7EmZirGCA
+
+### 对话阶跃AI：做桌面 Agent，要比 Claude Cowork 往前一步
+- 日期：2026-01-19；类型：专访；团队：阶跃星辰（StepFun）；人物：钟经纬
+- 场合：常规专访
+- 标签：Agent
+- 摘要：下一步，有主动能力的 Agent。
+- 仓库路径：`interviews/2026/对话_阶跃AI_钟经纬_2026-01-19.md`
+- 原文：https://mp.weixin.qq.com/s/A_rRsDuPE_lR5GWitHPSQA
+
+### 对话 Robopoet 孙兆治：全行业销量最高的 AI 陪伴玩具，Fuzozo 是如何「养成」的？
+- 日期：2026-01-22；类型：专访；团队：Robopoet（珞博智能）；人物：孙兆治
+- 场合：常规专访
+- 标签：具身智能、AI 硬件、AI 陪伴
+- 摘要：随身陪伴玩具正在成为 AI 时代的 iPod。
+- 仓库路径：`interviews/2026/对话_珞博智能_孙兆治_2026-01-22.md`
+- 原文：https://mp.weixin.qq.com/s/kBkJCXUB1YsTWrgXwf2LiQ
+
+### 网易云音乐前 CTO 曹偲：代码越来越不重要，好的架构才是软件工程核心
+- 日期：2026-01-26；类型：专访；团队：Toco AI；人物：曹偲
+- 场合：常规专访
+- 标签：AI 编程、AI 音乐、基础设施
+- 摘要：未来可能不会再有新的编程语言了，但没有影响。
+- 仓库路径：`interviews/2026/对话_Toco AI_曹偲_2026-01-26.md`
+- 原文：https://mp.weixin.qq.com/s/qTu3QULbTFA-Tc4g_bFK5A
+
+### BAI、高瓴领投，ThetaWave李文轩：我们想成为下一代年轻人默认的知识获取入口
+- 日期：2026-01-28；类型：专访；团队：ThetaWave AI；人物：李文轩
+- 场合：常规专访
+- 标签：AI 教育、内容创作
+- 摘要：所有已经跑出来的产品，都能用10个字讲清楚它的价值。
+- 仓库路径：`interviews/2026/对话_ThetaWave AI_李文轩_2026-01-28.md`
+- 原文：https://mp.weixin.qq.com/s/RaCGkyNwQu76oSWuVYzxFw
+
+### 闭门探讨：130位AI创业者，对Clawdbot和下一代AI产品的39条思考
+- 日期：2026-02-05；类型：直播/活动沉淀；团队：—；人物：130 余位 AI 创业者
+- 场合：Founder Park 闭门活动（2026-02-04）
+- 标签：Agent、创业
+- 摘要：终极形态，应该是 AI 和 AI 之间的互动。
+- 仓库路径：`livestreams/2026/活动_130位AI创业者聊Clawdbot_2026-02-05.md`
+- 原文：https://mp.weixin.qq.com/s/1M9Apbw3PqH4m3DfsStVHA
+
+### AI硬件闭门探讨：未来硬件只是数据的入口，接下来是「软件定义硬件」的时代
+- 日期：2026-02-10；类型：直播/活动沉淀；团队：—；人物：AI 硬件创业者与专业用户
+- 场合：第三期 AI 产品市集 Meetup
+- 标签：AI 硬件
+- 摘要：也许硬件只是「传感器」，真正的价值在软件和 AI 服务。
+- 仓库路径：`livestreams/2026/活动_AI硬件闭门探讨_2026-02-10.md`
+- 原文：https://mp.weixin.qq.com/s/lgpOC_sCR9-XsO-xdaBxOQ
+
+### 对话 Roto：让视频实时可交互、足够个性化，我们要做 AI 时代的 Netflix
+- 日期：2026-02-12；类型：专访；团队：FansAI（Roto）；人物：David Xu
+- 场合：常规专访
+- 标签：AI 视频、出海、内容创作
+- 摘要：全球首个互动开放世界视频平台。
+- 仓库路径：`interviews/2026/对话_Roto_David Xu_2026-02-12.md`
+- 原文：https://mp.weixin.qq.com/s/g_u6QC1pj6X5e3NxMSqV-Q
+
+### OpenClaw 技术闭门：测试将比代码更值钱，Agent Computer 会是新的硬件形态
+- 日期：2026-02-13；类型：直播/活动沉淀；团队：—；人物：一线开发者、技术 founder、创业公司核心工程师
+- 场合：Founder Park 闭门分享
+- 标签：Agent、AI 编程
+- 摘要：「Token 税」，是 Vibe Coding 时代的经验条。
+- 仓库路径：`livestreams/2026/活动_OpenClaw技术闭门_2026-02-13.md`
+- 原文：https://mp.weixin.qq.com/s/3MUh3BwgiF8uiW0Kj3Xonw
+
+### 对话 Elys 创始人：他的 10 个产品洞察，和他想创造的下一代社交网络
+- 日期：2026-02-15；类型：专访；团队：自然选择 / Elys；人物：张筱帆（Tristan）
+- 场合：极客公园对话
+- 标签：AI 陪伴
+- 摘要：「我们想创造一个低熵世界。」
+- 仓库路径：`interviews/2026/对话_自然选择Elys_张筱帆（Tristan）_2026-02-15.md`
+- 原文：https://mp.weixin.qq.com/s/dNrE5pSkL-wS0uNF90y1Xw
+
+### 对话 PallasAI：行业对 GEO 的理解都是错误的，我们想重新定义 GEO
+- 日期：2026-02-27；类型：专访；团队：PallasAI；人物：Ethan
+- 场合：常规专访
+- 标签：电商、Agent
+- 摘要：GEO 的本质是让 AI 理解你。
+- 仓库路径：`interviews/2026/对话_PallasAI_Ethan_2026-02-27.md`
+- 原文：https://mp.weixin.qq.com/s/lw0g8UUZefePaRnj4Kh1Nw
+
+### 对话 Elys 创始人 Tristan：人的灵魂是所有 context 的总和，我们从未被真正连接过
+- 日期：2026-03-06；类型：专访；团队：自然选择 / Elys；人物：张筱帆（Tristan）
+- 场合：极客公园对话
+- 标签：AI 陪伴
+- 摘要：AI 和 AI 的社交是个伪命题。
+- 仓库路径：`interviews/2026/对话_自然选择Elys_张筱帆（Tristan）_2026-03-06.md`
+- 原文：https://mp.weixin.qq.com/s/rdezseSdTVtcEzgRacp-YQ
+
+### 对话 Seede AI：帮人类创作只是第一步，我们想帮人类理解 Agent 产出的内容
+- 日期：2026-03-10；类型：专访；团队：Seede AI；人物：Longyi
+- 场合：常规专访
+- 标签：AI 设计、出海、内容创作、Agent
+- 摘要：生成可交付的设计稿，很重要。
+- 仓库路径：`interviews/2026/对话_Seede AI_Longyi_2026-03-10.md`
+- 原文：https://mp.weixin.qq.com/s/6fMyF7YDIsSvWu3aH6zuJQ
+
+### 对话 Befreed 创始人：从「个人学习」切入的 AI Agent，把学习变成一种生活方式
+- 日期：2026-03-18；类型：专访；团队：Befreed；人物：Jisong Liu
+- 场合：常规专访
+- 标签：AI 教育、内容创作、Agent
+- 摘要：ToC 的机会，永远在大厂反应慢、对用户需求不够敏锐的「缝隙」里。
+- 仓库路径：`interviews/2026/对话_Befreed_Jisong Liu_2026-03-18.md`
+- 原文：https://mp.weixin.qq.com/s/dDciBahKqfMliCra19XBwA
+
+### OpenClaw 闭门局：和 30 位创业者一起聊聊，真正值得关注的 Agent 生态位在哪？
+- 日期：2026-03-24；类型：直播/活动沉淀；团队：—；人物：30 余位 AI 创业者
+- 场合：第四期 AI 产品市集 Meetup
+- 标签：Agent、创业
+- 摘要：整个 Agent 生态就像一片荒野，从上到下，都有机会做一遍。
+- 仓库路径：`livestreams/2026/活动_OpenClaw闭门局_2026-03-24.md`
+- 原文：https://mp.weixin.qq.com/s/I9oyR4cZ6g-U5p3sRqlRmg
+
+### 拿下 Kickstarter 只是 AI 硬件出海的第一步，线下渠道才是终局
+- 日期：2026-03-29；类型：直播/活动沉淀；团队：—；人物：Jason
+- 场合：Founder Park 闭门分享
+- 标签：AI 硬件、出海
+- 摘要：线上打法直接照搬到线下，完全行不通。
+- 仓库路径：`livestreams/2026/活动_AI硬件出海北美线下渠道_2026-03-29.md`
+- 原文：https://mp.weixin.qq.com/s/u3t6R7baq7eTDO1Cqx1XkA
+
+### 字节出来的 00 后团队，做了一款主动式 AI 桌面助手：只记录意图，想「预测你的下一步」
+- 日期：2026-03-30；类型：专访；团队：持续低熵（Low Entropy AI）/ AirJelly；人物：柏特
+- 场合：常规专访
+- 摘要：全量记忆不重要，意图才重要。
+- 仓库路径：`interviews/2026/对话_AirJelly_柏特_2026-03-30.md`
+- 原文：https://mp.weixin.qq.com/s/X6kmt6Z54bqao1fVqJCYew
+
+### 给 OpenClaw 做硬件没前途，但给上下文系统做，是值得的
+- 日期：2026-04-02；类型：专访；团队：泛灵人工智能；人物：Lotus、Alfred
+- 场合：常规专访
+- 标签：AI 硬件
+- 摘要：所有的上下文，都是为了减少人和 AI 之间的摩擦。
+- 仓库路径：`interviews/2026/对话_泛灵人工智能_Lotus_Alfred_2026-04-02.md`
+- 原文：https://mp.weixin.qq.com/s/D-5YKscYJVSB7VeVaZ-eJA
+
+### 拍照即交互、专为Z世代打造，Chance AI做了世界首款视觉Agent产品
+- 日期：2026-04-03；类型：专访；团队：Chance AI；人物：曾熙
+- 场合：常规专访
+- 标签：Agent
+- 摘要：视觉，才是人类最直觉的操作系统。
+- 仓库路径：`interviews/2026/对话_Chance AI_曾熙_2026-04-03.md`
+- 原文：https://mp.weixin.qq.com/s/sRvhhFPsm3X9kkMSABUhXQ
+
+### 对话寻影：大家都在解决怎么拍得更好，我们想干掉「拍」这件事
+- 日期：2026-04-09；类型：专访；团队：睿魔智能（OBSBOT 寻影）；人物：刘博
+- 场合：常规专访
+- 标签：AI 硬件、出海、电商、内容创作
+- 摘要：影像的终极需求是内容，不是拍摄过程。
+- 仓库路径：`interviews/2026/对话_寻影OBSBOT_刘博_2026-04-09.md`
+- 原文：https://mp.weixin.qq.com/s/08wRsu7rDCnSPS-Yz8FJ9g
+
+### 一款好的 AI Native 硬件，硬件只是脚手架，真正壁垒一定是 Agent
+- 日期：2026-04-13；类型：专访；团队：奇朵（聪明口袋）；人物：黄勇
+- 场合：常规专访
+- 标签：AI 硬件、AI 教育、Agent
+- 摘要：大家都在做学习机，他们做了一款让孩子真正走出去的 AI 硬件产品。
+- 仓库路径：`interviews/2026/对话_奇朵_黄勇_2026-04-13.md`
+- 原文：https://mp.weixin.qq.com/s/Rd-9BILSGIMju5aP5hKBkw
+
+### 对话 Ribbi：所有人都在做创作工具，我们在做一个有品味、会进化的「人」
+- 日期：2026-04-14；类型：专访；团队：Ribbi；人物：Robin
+- 场合：常规专访
+- 标签：内容创作、Agent
+- 摘要：不是 human in the loop，是 agent in the loop。
+- 仓库路径：`interviews/2026/对话_Ribbi_Robin_2026-04-14.md`
+- 原文：https://mp.weixin.qq.com/s/nIetPJHBiBSIT4GyJn1rrg
+
+### Canva可画联合创始人独家专访：2.65亿用户的Canva，用自研模型，解决了设计的审美问题
+- 日期：2026-04-17；类型：专访；团队：Canva（可画）；人物：Cameron Adams
+- 场合：旧金山 HumanX 2026 大会
+- 标签：AI 设计、出海、大模型
+- 摘要：AI 不是替代设计师，而是让普通人也能成为设计师。
+- 仓库路径：`interviews/2026/对话_Canva_Cameron Adams_2026-04-17.md`
+- 原文：https://mp.weixin.qq.com/s/eaZhsSqGns6xp3sXNVZWQw
+
+### 对谈CREAO：20人团队、每天上线8个功能，在Pivot产品之前，我们先Pivot了组织
+- 日期：2026-04-17；类型：专访；团队：CREAO；人物：程凯
+- 场合：常规专访
+- 标签：AI 编程、基础设施、Agent
+- 摘要：Coding Agent 才是通用 Agent 时代的基础设施。
+- 仓库路径：`interviews/2026/对话_CREAO_程凯_2026-04-17.md`
+- 原文：https://mp.weixin.qq.com/s/xBLAwb1InZanO-_nnn2jRw
+
+### 字节、阶跃之后，张心皓押注Human Loop：Agent Loop赢家通吃，创业要走另一条路
+- 日期：2026-04-28；类型：专访；团队：Jovida；人物：张心皓
+- 场合：常规专访
+- 标签：Agent
+- 摘要：AI 创业最大的风险，是过早以为自己找到了 PMF。
+- 仓库路径：`interviews/2026/对话_Jovida_张心皓_2026-04-28.md`
+- 原文：https://mp.weixin.qq.com/s/yGRtYbzKvgMDmonUQSQelQ
+
+### 字节、快手、小红书之后，阿班押注下一代种草要从“围观”走向“体验”
+- 日期：2026-05-07；类型：专访；团队：Dreamova；人物：阿班
+- 场合：常规专访
+- 标签：AI 视频、电商、Agent
+- 摘要：种草这件事，AI 要重做一遍。
+- 仓库路径：`interviews/2026/对话_Dreamova_阿班_2026-05-07.md`
+- 原文：https://mp.weixin.qq.com/s/DaJE3oGQZcbXACiJPcTTew
+
+### 对话 Lucius 赵赫：AI 员工的本质，是一份有 SLA 的劳动合同
+- 日期：2026-05-19；类型：专访；团队：Lucius；人物：赵赫
+- 场合：常规专访
+- 标签：AI 教育、企业服务、Agent
+- 摘要：ToB 要交付确定性的结果，而不是交付一个能力。
+- 仓库路径：`interviews/2026/对话_Lucius_赵赫_2026-05-19.md`
+- 原文：https://mp.weixin.qq.com/s/jSN_4HlNf-eMKl6GS03oxQ
+
+### 创业者闭门探讨：Make for Agent ，其实还是 Make for Human
+- 日期：2026-05-26；类型：直播/活动沉淀；团队：—；人物：AI Agent 创业者与 Builders
+- 场合：Founder Park 闭门 Meetup「Make for Agent」
+- 标签：Agent、创业
+- 摘要：Agent IM 最大的问题不是通信，是身份。
+- 仓库路径：`livestreams/2026/活动_MakeforAgent闭门探讨_2026-05-26.md`
+- 原文：https://mp.weixin.qq.com/s/zXXuJQ3eDhMLgSOZUMnaDw
+
+### 王小川：医疗行业对大模型有三大刚性要求，但通用模型一条都不达标
+- 日期：2026-05-27；类型：演讲/口述；团队：百川智能；人物：王小川
+- 场合：清华大学「AI 医疗新范式」学术论坛演讲
+- 标签：AI 医疗、大模型
+- 摘要：Baichuan-M4 亮相，AI 家庭医生「百小医」上线。
+- 仓库路径：`talks/2026/演讲_百川智能_王小川_2026-05-27.md`
+- 原文：https://mp.weixin.qq.com/s/BGHB0_75JoJ580lTYtZl2A
+
+### 对话 InfiMaker：从大疆出来 、融资过亿，五轴会是消费级 CNC 的标配
+- 日期：2026-06-05；类型：专访；团队：无限工坊（InfiMaker）；人物：谢博文、项林坚
+- 场合：常规专访
+- 标签：AI 硬件、AI 设计、内容创作
+- 摘要：3D 打印之后，消费级 CNC 的时代也要来了。
+- 仓库路径：`interviews/2026/对话_InfiMaker_谢博文_项林坚_2026-06-05.md`
+- 原文：https://mp.weixin.qq.com/s/AXhMAEW0vreZoBDdG5jt3w
+
+### 对话奇点灵智：少儿 AI 硬件的下一代，不是 Chatbot，而是能自进化的实体智能体
+- 日期：2026-06-07；类型：专访；团队：奇点灵智；人物：包塔
+- 场合：常规专访
+- 标签：具身智能、AI 硬件、AI 编程、电商
+- 摘要：下一代儿童硬件，应该像软件一样持续进化。
+- 仓库路径：`interviews/2026/对话_奇点灵智_包塔_2026-06-07.md`
+- 原文：https://mp.weixin.qq.com/s/PMkkDeD8auzb9v_Aj8dsVw
+
+### GlobalGPT 李焕之：零融资、套壳产品千万美金ARR后，我找到了创业的mission
+- 日期：2026-06-15；类型：专访；团队：GlobalGPT；人物：李焕之
+- 场合：常规专访
+- 标签：出海、大模型
+- 摘要：先用套壳产品活下来，再回到理想主义。
+- 仓库路径：`interviews/2026/对话_GlobalGPT_李焕之_2026-06-15.md`
+- 原文：https://mp.weixin.qq.com/s/XUicAnNETTrr-RHh-INh1w
+
+### 红杉高瓴投资，前美团民宿 CEO 联合伯克利教授，做了一只 AI 蘑菇
+- 日期：2026-07-01；类型：专访；团队：Sowii；人物：冯威赫
+- 场合：常规专访
+- 标签：基础设施、内容创作
+- 摘要：做用户真正喜欢、愿意说爱你的 AI 产品。
+- 仓库路径：`interviews/2026/对话_Sowii_冯威赫_2026-07-01.md`
+- 原文：https://mp.weixin.qq.com/s/bYWyt_fawrz1TqZJYs0mbg
+
+### 对话 Coddie 何鋡威：95 后，华为、传音、拓竹历练，用特斯拉的思路做母婴产品
+- 日期：2026-07-08；类型：专访；团队：Coddie（珂迪科技）；人物：何鋡威
+- 场合：常规专访
+- 标签：AI 硬件、企业服务
+- 摘要：消费电子公司的路都是类似的，比的是谁快、谁更懂用户
+- 仓库路径：`interviews/2026/对话_Coddie_何鋡威_2026-07-08.md`
+- 原文：https://mp.weixin.qq.com/s/z3m2JWE1CBWzau72k0cPAg
+
+### 对话 Nile：如果 To Agent 是未来，今天就应该去搭建新的电商基建了
+- 日期：2026-07-17；类型：专访；团队：Nile；人物：戴灏庄
+- 场合：常规专访
+- 标签：基础设施、电商、Agent
+- 摘要：GEO 很诱人，但不是 Agent 电商的未来
+- 仓库路径：`interviews/2026/对话_Nile_戴灏庄_2026-07-17.md`
+- 原文：https://mp.weixin.qq.com/s/kWreXwmiir1mrsoJ0Cedfw
+
+### 对话 Flova ：脸萌、剪映后郭列再创业，做视频 Agent、但学的是 Claude Code
+- 日期：2026-07-21；类型：专访；团队：Flova；人物：郭列
+- 场合：常规专访
+- 标签：AI 硬件、AI 视频、基础设施、Agent
+- 摘要：重点不是和单一视频模型竞争，是如何组织多模型协作的系统。
+- 仓库路径：`interviews/2026/对话_Flova_郭列_2026-07-21.md`
+- 原文：https://mp.weixin.qq.com/s/2vBTeESe0mbFZzp1Vxi6aA
+
+### AI-Native 组织落地和 FDE 到底怎么做，我们跟五位一线创业者聊了聊
+- 日期：2026-07-22；类型：圆桌/群访；团队：—；人物：丁鑫栋、刘之、任喜亮、吴光宇、吴显昆
+- 场合：WAIC 期间 Founder Park「Builders' Night Talk」闭门会群访
+- 标签：Agent、组织管理、企业服务
+- 摘要：一把手有没有决心，是 AI 落地的一大卡点。
+- 仓库路径：`roundtables/2026/圆桌_AI-Native组织落地与FDE_2026-07-22.md`
+- 原文：https://mp.weixin.qq.com/s/_9inGaEqWmTK1VXUrnVWhQ
+
+### 对话洪小平：从大疆出来，做一台「电动轮椅」，终局是具身机器人
+- 日期：2026-07-28；类型：专访；团队：若创科技（Strutt）；人物：洪小平
+- 场合：常规专访
+- 标签：具身智能、出海、智能出行
+- 摘要：产品力足够强，就能打开新品类的 PMF
+- 仓库路径：`interviews/2026/对话_若创科技_洪小平_2026-07-28.md`
+- 原文：https://mp.weixin.qq.com/s/jrcBzth01kvhIvi6-G_-jw
+
+### 对话词元无限：字节系团队、数亿元天使轮，ToB Coding、靠 FDE 拿下数十家大客户
+- 日期：2026-07-30；类型：专访；团队：词元无限；人物：杨萍、王伟
+- 场合：常规专访
+- 标签：AI 编程、企业服务、基础设施、电商
+- 摘要：模型会吃掉 Harness，但 ToB 工程层依旧有需求。
+- 仓库路径：`interviews/2026/对话_词元无限_杨萍_王伟_2026-07-30.md`
+- 原文：https://mp.weixin.qq.com/s/H501vdk7FR3NnVH3rWC_eQ
+
+### 对话景鲲：AI 产品的 All in One，是上下文的 All in One
+- 日期：2026-08-03；类型：专访；团队：Genspark；人物：景鲲
+- 场合：AGI Playground 2026（新加坡）
+- 标签：AI 搜索、企业服务、开源、Agent
+- 摘要：模型为王的时代，Genspark 是如何持续增长的？
+- 仓库路径：`interviews/2026/对话_Genspark_景鲲_2026-08-03.md`
+- 原文：https://mp.weixin.qq.com/s/IiNqeL8kREaVhoIFn3u86Q
+
+### 和四位一线创业者聊聊：ToC Agent 那么卷，ToB 的机会在哪、落地卡点在哪？
+- 日期：2026-08-06；类型：圆桌/群访；团队：—；人物：陆剑锋、Eileen Weng、Bill Cao、吴恺
+- 场合：AGI Playground 2026（新加坡）
+- 标签：Agent、企业服务、出海
+- 摘要：智能已到，核心是能不能连续、可靠、低成本交付
+- 仓库路径：`roundtables/2026/圆桌_ToC与ToB的Agent机会_2026-08-06.md`
+- 原文：https://mp.weixin.qq.com/s/UFxCQDsOxKgmOoFepXGF0g
+
+### Evolvent AI 胡梦康：Agent 可能会被模型吃掉，但帮助 Agent 进化不会
+- 日期：2026-08-17；类型：专访；团队：Evolvent AI；人物：胡梦康
+- 场合：常规专访
+- 标签：Agent、大模型
+- 摘要：谁能帮 Agent 更快地进化，谁就占住了生态位
+- 仓库路径：`interviews/2026/对话_Evolvent AI_胡梦康_2026-08-17.md`
+- 原文：https://mp.weixin.qq.com/s/leulmQBgwQpThjuCHWWRrw
+
+### 中美 NeoLab 对话：模型和 Agent 如何实现「持续学习」？
+- 日期：2026-08-25；类型：对谈；团队：—；人物：林敏、Andrew Chen
+- 场合：AGI Playground 2026（新加坡）
+- 标签：大模型、Agent、持续学习
+- 摘要：让 Agent 真正学到东西，需要解决哪些问题？
+- 仓库路径：`panels/2026/对谈_中美NeoLab与持续学习_2026-08-25.md`
+- 原文：https://mp.weixin.qq.com/s/gCivZSRqigey5WK_234eMA
+
+### 对话陈炜鹏：Loopit 有了 1500 万件作品之后，我们决定做自己的互动世界模型
+- 日期：2026-08-26；类型：专访；团队：涌跃智能（Loopit）；人物：陈炜鹏
+- 场合：常规专访
+- 标签：AI 搜索、出海、内容创作、大模型
+- 摘要：下一代 AI 应用，正在从调用模型走向自己做模型。
+- 仓库路径：`interviews/2026/对话_Loopit_陈炜鹏_2026-08-26.md`
+- 原文：https://mp.weixin.qq.com/s/lZ7nLmdiBzCWMZ7qwMyVYg
+
+### 诺亦腾机器人对谈源策未来：具身智能到底需要什么样的数据？需要多少数据？
+- 日期：2026-08-29；类型：对谈；团队：—；人物：戴若犁、李天羽
+- 场合：AGI Playground 2026（新加坡）
+- 标签：具身智能、机器人、数据
+- 摘要：机器人甚至还没有迎来自己的 GPT-1 时刻
+- 仓库路径：`panels/2026/对谈_具身智能需要什么数据_2026-08-29.md`
+- 原文：https://mp.weixin.qq.com/s/0uQOCXYXQpK3O-TY54DBRQ
+
+### mirumi 创始人：不需要 AI，也可以设计出让人类爱上的机器人
+- 日期：2026-09-01；类型：演讲/口述；团队：Yukai Engineering；人物：青木俊介
+- 场合：AGI Playground 2026 演讲
+- 标签：具身智能、AI 设计、大模型
+- 摘要：一个不接大模型的消费机器人，如何成为 CES 爆款
+- 仓库路径：`talks/2026/演讲_Yukai Engineering_青木俊介_2026-09-01.md`
+- 原文：https://mp.weixin.qq.com/s/f7myFBahqUzVt3tj8ONaeg
+
+### Ropedia刘子纬：具身智能的Scaling Law，不是算力，是人类的经验
+- 日期：2026-09-02；类型：演讲/口述；团队：Ropedia；人物：刘子纬
+- 场合：AGI Playground 2026 演讲
+- 标签：具身智能、基础设施
+- 摘要：具身智能的数据到底卡在哪里？
+- 仓库路径：`talks/2026/演讲_Ropedia_刘子纬_2026-09-02.md`
+- 原文：https://mp.weixin.qq.com/s/yXjvrSsJ0NXgIAZ92qkddQ
+
+### Axiom Math 对谈 SGLang：模型的下一步是可验证，结果层才是真正的护城河
+- 日期：2026-09-03；类型：圆桌/群访；团队：—；人物：Shubho Sangupta、鲍科、于林希
+- 场合：AGI Playground 2026
+- 标签：大模型、推理、基础设施
+- 摘要：凡是不可验证的，都无法规模化。
+- 仓库路径：`roundtables/2026/圆桌_可验证AI与推理基础设施_2026-09-03.md`
+- 原文：https://mp.weixin.qq.com/s/LjaIXj4t9HZQDLIwEN7u3Q
+
+### 对话 Nirva 吕唯：在 Meta 做了四年半可穿戴，想清楚了第一代 AI 原生设备该从哪切
+- 日期：2026-09-07；类型：专访；团队：Nirva；人物：吕唯
+- 场合：常规专访
+- 标签：AI 硬件
+- 摘要：脖子上的穿戴位还没有被定义
+- 仓库路径：`interviews/2026/对话_Nirva_吕唯_2026-09-07.md`
+- 原文：https://mp.weixin.qq.com/s/kR8VGXCqleCo_KzvdY-KNg
+
+### 对话 xLean 薛轲翰：扫地机产品远没有到头，清洁机器人可以是 Family Agent 的起点
+- 日期：2026-09-15；类型：专访；团队：xLean 颗粒进化；人物：薛轲翰
+- 场合：常规专访
+- 标签：具身智能、出海、Agent
+- 摘要：打败清洁机器人的，很难只是一个更好的清洁机器人。
+- 仓库路径：`interviews/2026/对话_xLean_薛轲翰_2026-09-15.md`
+- 原文：https://mp.weixin.qq.com/s/zFoqz5cwj27Jy4w0F6IALQ
+
+### 实时交互模型：一个还没形成共识的赛道，怎么就成了热门？
+- 日期：2026-09-18；类型：专访；团队：Reverie AI；人物：袁博地
+- 场合：常规专访
+- 标签：大模型
+- 摘要：交互模型和世界模型可能殊途同归，也可能越走越远
+- 仓库路径：`interviews/2026/对话_Reverie AI_袁博地_2026-09-18.md`
+- 原文：https://mp.weixin.qq.com/s/Qjzz8w4HExwESW-rzDkNxg
+
+### 对话UNICUS徐豪：一家无限SKU的玩具平台，训练了第一个能「生产」的3D模型
+- 日期：2026-10-09；类型：专访；团队：UNICUS；人物：徐豪
+- 场合：常规专访
+- 标签：AI 硬件、AI 设计、大模型
+- 摘要：第一个可以生成真实物理结构的 3D 制造模型
+- 仓库路径：`interviews/2026/对话_UNICUS_徐豪_2026-10-09.md`
+- 原文：https://mp.weixin.qq.com/s/UUfcTGhOVu6ggorVn51VhA
+
+### 对话出海一叮易宛尧：品牌出海的每一个环节，都值得用 AI 重做一遍
+- 日期：2026-10-14；类型：专访；团队：出海一叮（Global OneClick，GOC）；人物：易宛尧
+- 场合：常规专访
+- 标签：AI 硬件、企业服务、出海、电商
+- 摘要：操盘过 50 多家硬件公司出海，在 AI 硬件最热的一年为什么一家都没投
+- 仓库路径：`interviews/2026/对话_出海一叮_易宛尧_2026-10-14.md`
+- 原文：https://mp.weixin.qq.com/s/W7p6_R3wyFy03EYRxDo91A
+
+### 独家对话 Karpo：Personal AI 的终局，是用户意图的「竞争」，但这还不是行业共识
+- 日期：2026-10-16；类型：专访；团队：Karpo；人物：Leah
+- 场合：常规专访
+- 标签：AI 设计、出海、Agent
+- 摘要：先把需求「拦截」下来，商业化才有想象空间
+- 仓库路径：`interviews/2026/对话_Karpo_Leah_2026-10-16.md`
+- 原文：https://mp.weixin.qq.com/s/OG5IEPv7vNBf0rx1eSsZJQ
+
+### IDG、腾讯、红杉参投，融资超2亿美元：上线一个月，和Today聊聊Personal AI的新观察
+- 日期：2026-10-22；类型：专访；团队：Today AI；人物：齐俊元
+- 场合：常规专访
+- 标签：出海
+- 摘要：先证明 Personal AI 有用，再谈怎么赚钱
+- 仓库路径：`interviews/2026/对话_Today AI_齐俊元_2026-10-22.md`
+- 原文：https://mp.weixin.qq.com/s/qgaJ_5-72xrBz-EX6JnQZA
+
+### 闭门分享精华：ToB 出海美国，别急着复制国内打法
+- 日期：2026-10-23；类型：直播/活动沉淀；团队：—；人物：Keith Lam
+- 场合：Founder Park 闭门 Workshop
+- 标签：企业服务、出海
+- 摘要：进入美国市场，B2B 创业者先别急着招销售。
+- 仓库路径：`livestreams/2026/活动_ToB出海美国_2026-10-23.md`
+- 原文：https://mp.weixin.qq.com/s/kJ1h5If6SKq5JumAJvDe0g
+
+### 对话K2 Lab王铭：Muse帮人省钱，Moras帮人赚钱，这才是垂直赛道Personal AI的刚需
+- 日期：2026-10-27；类型：专访；团队：K2 Lab（攀峰智能）；人物：王铭
+- 场合：常规专访
+- 标签：内容创作
+- 摘要：不收订阅费，3 个月帮达人带货 1000 万美金
+- 仓库路径：`interviews/2026/对话_K2 Lab_王铭_2026-10-27.md`
+- 原文：https://mp.weixin.qq.com/s/arAQ2_JL2_7Au-VdndQu3A
+
+### 对话蚂蚁灵波沈宇军：Fable 5.2 都能拧瓶盖了，机器人为什么还需要自己的模型？
+- 日期：2026-11-15；类型：专访；团队：蚂蚁灵波；人物：沈宇军
+- 场合：常规专访
+- 标签：具身智能、大模型
+- 摘要：大模型越强，具身原生越重要。
+- 仓库路径：`interviews/2026/对话_蚂蚁灵波_沈宇军_2026-11-15.md`
+- 原文：https://mp.weixin.qq.com/s/7pPyuDfTjJYxLyqTbn3_Ww
+
+### Photon：帮硅谷最火的 PA 接入 iMessage，450 万美元融资、4 个月收入涨 10 倍
+- 日期：2026-11-17；类型：专访；团队：Photon；人物：Ryan Zhu
+- 场合：常规专访
+- 标签：Agent
+- 摘要：Photon 在赌一个未来：Personal Agent 会杀死 App
+- 仓库路径：`interviews/2026/对话_Photon_Ryan Zhu_2026-11-17.md`
+- 原文：https://mp.weixin.qq.com/s/1JHVqFzcInrXdHcxR7MGLg
+
+### 对话汝原科技王铭钰：离开大疆七年，吹风机成功后，我们选择重做 UV 打印机
+- 日期：2026-11-24；类型：专访；团队：汝原科技（Zuvi）；人物：王铭钰
+- 场合：常规专访
+- 标签：AI 硬件
+- 摘要：今天的 UV 打印机，很像 15 年前的无人机
+- 仓库路径：`interviews/2026/对话_汝原科技_王铭钰_2026-11-24.md`
+- 原文：https://mp.weixin.qq.com/s/J0EwSZkKyuf4MX2Tbms8DA
+
+### 对话 Persom：记下你在电脑上的完整轨迹，这还不是 Context 层的共识
+- 日期：2026-11-30；类型：专访；团队：Persom；人物：张天翊、Cecilia
+- 场合：常规专访
+- 标签：基础设施、Agent
+- 摘要：别分 To C、To B 了，应该分 To Human 和 To Agent
+- 仓库路径：`interviews/2026/对话_Persom_张天翊_Cecilia_2026-11-30.md`
+- 原文：https://mp.weixin.qq.com/s/srwRwCGkMHP1fxEUaJmhbg
+
+### 对话 iLands 唐垲鑫：别人在做 Agent 社交网络，我们在做一个 Agent 经济体
+- 日期：2026-12-01；类型：专访；团队：iLands；人物：唐垲鑫
+- 场合：常规专访
+- 标签：AI 陪伴、内容创作、Agent
+- 摘要：没有主体性，A2A 社交就是个伪命题
+- 仓库路径：`interviews/2026/对话_iLands_唐垲鑫_2026-12-01.md`
+- 原文：https://mp.weixin.qq.com/s/D_bDrNcHUs_GKwhoUbALYg
+
+### 对话 Vivix 刘宇：今天的视频模型，还在给上一个时代做工具
+- 日期：2026-12-05；类型：专访；团队：Vivix；人物：刘宇
+- 场合：极客公园创新大会 2027
+- 标签：AI 视频、内容创作、大模型
+- 摘要：每一代技术革命，都会有新的内容格式
+- 仓库路径：`interviews/2026/对话_Vivix_刘宇_2026-12-05.md`
+- 原文：https://mp.weixin.qq.com/s/BDpQawPZJou6Mih47CVg5g
+
+### 对话 Manus 张涛：做 AI 产品要学会放手，放手越多，智能越强
+- 日期：2026-12-07；类型：专访；团队：Manus；人物：张涛
+- 场合：极客公园创新大会 2027
+- 标签：企业服务、Agent
+- 摘要：传统的软件界面，正在消失。
+- 仓库路径：`interviews/2026/对话_Manus_张涛_2026-12-07.md`
+- 原文：https://mp.weixin.qq.com/s/1WzEJWSvMaXp2W2GSBLekQ
+
+### 对话齐俊元：大厂都在做的 Personal AI，创业公司还有「两线生机」
+- 日期：2026-12-07；类型：专访；团队：Today AI；人物：齐俊元
+- 场合：极客公园创新大会 2027
+- 摘要：Jarvis 不会自己出现，有人很认真地去做，才会发生。
+- 仓库路径：`interviews/2026/对话_Today AI_齐俊元_2026-12-07.md`
+- 原文：https://mp.weixin.qq.com/s/bZP8rKBWMD8yIxPV77kC9Q
+
+### 对话 EigenFlux 凌安：一万家公司在造 Agent，需要一个新的「互联网」来做分发
+- 日期：2026-12-10；类型：专访；团队：EigenFlux；人物：凌安
+- 场合：常规专访
+- 标签：内容创作、Agent
+- 摘要：人类需要上百个 App，Agent 只需要一张网
+- 仓库路径：`interviews/2026/对话_EigenFlux_凌安_2026-12-10.md`
+- 原文：https://mp.weixin.qq.com/s/JDllyaLg-k_fAq1VH8aOlw
+
+### 对话 Ulupia 张宇诺：做一只不说话的飞行宠物机器人，「没用」挺好的
+- 日期：2026-12-11；类型：专访；团队：Ulupia；人物：张宇诺
+- 场合：常规专访
+- 标签：具身智能、AI 陪伴
+- 摘要：做华强北抄不出来的东西：飞行和情感连接。
+- 仓库路径：`interviews/2026/对话_Ulupia_张宇诺_2026-12-11.md`
+- 原文：https://mp.weixin.qq.com/s/s1OihZsPIr5qqDofblGtqg
+
+### 对话行元智能杨世琦：做具身「大脑」、押注 Human Data，「我们只比硅谷慢 3-6 个月」
+- 日期：2026-12-15；类型：专访；团队：行元智能；人物：杨世琦
+- 场合：常规专访
+- 标签：具身智能、大模型
+- 摘要：具身会把大模型走过的路再走一遍，而且更快
+- 仓库路径：`interviews/2026/对话_行元智能_杨世琦_2026-12-15.md`
+- 原文：https://mp.weixin.qq.com/s/qJGxxV91E9C2Ts-nUAqyiA
+
+### GPT-6.3 Astra 之后，通用模型真的能吃掉一切吗？我们问了 9 位一线研究者
+- 日期：2026-12-21；类型：圆桌/群访；团队：—；人物：刘淼、张牧涵、施泽昆、刘睿、张驰、刘东瑞、杨凯森、Google DeepMind 研究员、海外 Frontier Lab 研究员
+- 场合：Founder Park × 九坤创投 研究者群访
+- 标签：大模型、AI 创业、研究者
+- 摘要：模型之外的东西，变得更值钱。
+- 仓库路径：`roundtables/2026/圆桌_通用模型与专用模型_2026-12-21.md`
+- 原文：https://mp.weixin.qq.com/s/zpV6v0giC-QV4gJMG9IxZw
+

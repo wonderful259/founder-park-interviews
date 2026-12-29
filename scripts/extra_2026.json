@@ -1,0 +1,440 @@
+[
+ {
+  "url": "https://mp.weixin.qq.com/s/D-5YKscYJVSB7VeVaZ-eJA",
+  "date": "2026-04-02",
+  "type": "interview",
+  "team": "泛灵人工智能",
+  "company": "泛灵人工智能",
+  "entrepreneurs": [
+   "Lotus",
+   "Alfred"
+  ],
+  "roles": [
+   "CEO",
+   "CPO"
+  ],
+  "interviewers": [
+   "万户"
+  ],
+  "editors": [
+   "夏天"
+  ],
+  "occasion": "常规专访",
+  "path": "interviews/2026/对话_泛灵人工智能_Lotus_Alfred_2026-04-02.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/sRvhhFPsm3X9kkMSABUhXQ",
+  "date": "2026-04-03",
+  "type": "interview",
+  "team": "Chance AI",
+  "company": "Chance AI",
+  "entrepreneurs": [
+   "曾熙"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "interviewers": [
+   "万户"
+  ],
+  "editors": [
+   "夏天"
+  ],
+  "occasion": "常规专访",
+  "path": "interviews/2026/对话_Chance AI_曾熙_2026-04-03.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/Rd-9BILSGIMju5aP5hKBkw",
+  "date": "2026-04-13",
+  "type": "interview",
+  "team": "奇朵（聪明口袋）",
+  "company": "奇朵（聪明口袋）",
+  "entrepreneurs": [
+   "黄勇"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "interviewers": [
+   "万户"
+  ],
+  "editors": [
+   "夏天"
+  ],
+  "occasion": "常规专访",
+  "path": "interviews/2026/对话_奇朵_黄勇_2026-04-13.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/Qjzz8w4HExwESW-rzDkNxg",
+  "date": "2026-09-18",
+  "type": "interview",
+  "team": "Reverie AI",
+  "company": "Reverie AI",
+  "entrepreneurs": [
+   "袁博地"
+  ],
+  "roles": [
+   "创始人"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "path": "interviews/2026/对话_Reverie AI_袁博地_2026-09-18.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/BGHB0_75JoJ580lTYtZl2A",
+  "date": "2026-05-27",
+  "type": "talk",
+  "team": "百川智能",
+  "company": "百川智能",
+  "entrepreneurs": [
+   "王小川"
+  ],
+  "roles": [
+   "创始人、CEO"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "清华大学「AI 医疗新范式」学术论坛演讲",
+  "path": "talks/2026/演讲_百川智能_王小川_2026-05-27.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/f7myFBahqUzVt3tj8ONaeg",
+  "date": "2026-09-01",
+  "type": "talk",
+  "team": "Yukai Engineering",
+  "company": "Yukai Engineering",
+  "entrepreneurs": [
+   "青木俊介"
+  ],
+  "roles": [
+   "联合创始人兼 CEO"
+  ],
+  "interviewers": [],
+  "editors": [
+   "siqi",
+   "万户"
+  ],
+  "occasion": "AGI Playground 2026 演讲",
+  "path": "talks/2026/演讲_Yukai Engineering_青木俊介_2026-09-01.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/yXjvrSsJ0NXgIAZ92qkddQ",
+  "date": "2026-09-02",
+  "type": "talk",
+  "team": "Ropedia",
+  "company": "Ropedia",
+  "entrepreneurs": [
+   "刘子纬"
+  ],
+  "roles": [
+   "联合创始人兼首席科学家"
+  ],
+  "interviewers": [],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "AGI Playground 2026 演讲",
+  "path": "talks/2026/演讲_Ropedia_刘子纬_2026-09-02.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/bW9_vrJV0taemRGXitRu6A",
+  "date": "2026-01-04",
+  "type": "livestream",
+  "team": "",
+  "company": "",
+  "entrepreneurs": [],
+  "roles": [],
+  "participants": [
+   "20 余位 AI 陪伴赛道一线创业者"
+  ],
+  "interviewers": [
+   "Founder Park 组织"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "第二期 AI 产品市集 Meetup（2025 年 12 月）",
+  "tags": [
+   "AI 陪伴",
+   "AI 硬件"
+  ],
+  "path": "livestreams/2026/活动_AI陪伴赛道复盘_2026-01-04.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/1M9Apbw3PqH4m3DfsStVHA",
+  "date": "2026-02-05",
+  "type": "livestream",
+  "team": "",
+  "company": "",
+  "entrepreneurs": [],
+  "roles": [],
+  "participants": [
+   "130 余位 AI 创业者"
+  ],
+  "interviewers": [
+   "Founder Park 组织"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 闭门活动（2026-02-04）",
+  "tags": [
+   "Agent",
+   "创业"
+  ],
+  "path": "livestreams/2026/活动_130位AI创业者聊Clawdbot_2026-02-05.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/lgpOC_sCR9-XsO-xdaBxOQ",
+  "date": "2026-02-10",
+  "type": "livestream",
+  "team": "",
+  "company": "",
+  "entrepreneurs": [],
+  "roles": [],
+  "participants": [
+   "AI 硬件创业者与专业用户"
+  ],
+  "interviewers": [
+   "Founder Park 组织"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "第三期 AI 产品市集 Meetup",
+  "tags": [
+   "AI 硬件"
+  ],
+  "path": "livestreams/2026/活动_AI硬件闭门探讨_2026-02-10.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/3MUh3BwgiF8uiW0Kj3Xonw",
+  "date": "2026-02-13",
+  "type": "livestream",
+  "team": "",
+  "company": "",
+  "entrepreneurs": [],
+  "roles": [],
+  "participants": [
+   "一线开发者、技术 founder、创业公司核心工程师"
+  ],
+  "interviewers": [
+   "Founder Park 组织"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 闭门分享",
+  "tags": [
+   "Agent",
+   "AI 编程"
+  ],
+  "path": "livestreams/2026/活动_OpenClaw技术闭门_2026-02-13.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/I9oyR4cZ6g-U5p3sRqlRmg",
+  "date": "2026-03-24",
+  "type": "livestream",
+  "team": "",
+  "company": "",
+  "entrepreneurs": [],
+  "roles": [],
+  "participants": [
+   "30 余位 AI 创业者"
+  ],
+  "interviewers": [
+   "Founder Park 组织"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "第四期 AI 产品市集 Meetup",
+  "tags": [
+   "Agent",
+   "创业"
+  ],
+  "path": "livestreams/2026/活动_OpenClaw闭门局_2026-03-24.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/u3t6R7baq7eTDO1Cqx1XkA",
+  "date": "2026-03-29",
+  "type": "livestream",
+  "team": "",
+  "company": "",
+  "entrepreneurs": [],
+  "roles": [],
+  "participants": [
+   "Jason（Cismea 海外战略渠道负责人）"
+  ],
+  "interviewers": [
+   "Founder Park 邀请分享"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 闭门分享",
+  "tags": [
+   "AI 硬件",
+   "出海"
+  ],
+  "path": "livestreams/2026/活动_AI硬件出海北美线下渠道_2026-03-29.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/zXXuJQ3eDhMLgSOZUMnaDw",
+  "date": "2026-05-26",
+  "type": "livestream",
+  "team": "",
+  "company": "",
+  "entrepreneurs": [],
+  "roles": [],
+  "participants": [
+   "AI Agent 创业者与 Builders"
+  ],
+  "interviewers": [
+   "Founder Park 组织",
+   "马多灵（主持）"
+  ],
+  "editors": [
+   "马多灵"
+  ],
+  "occasion": "Founder Park 闭门 Meetup「Make for Agent」",
+  "tags": [
+   "Agent",
+   "创业"
+  ],
+  "path": "livestreams/2026/活动_MakeforAgent闭门探讨_2026-05-26.md"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/kJ1h5If6SKq5JumAJvDe0g",
+  "date": "2026-10-23",
+  "type": "livestream",
+  "team": "",
+  "company": "",
+  "entrepreneurs": [],
+  "roles": [],
+  "participants": [
+   "Keith Lam（GTM 顾问）"
+  ],
+  "interviewers": [
+   "Founder Park 邀请分享"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park 闭门 Workshop",
+  "tags": [
+   "企业服务",
+   "出海"
+  ],
+  "path": "livestreams/2026/活动_ToB出海美国_2026-10-23.md"
+ },
+ {
+  "type": "interview",
+  "team": "阶跃星辰（StepFun）",
+  "company": "阶跃星辰（StepFun）",
+  "entrepreneurs": [],
+  "interviewees": [
+   "钟经纬"
+  ],
+  "roles": [
+   "阶跃 AI 桌面伙伴产品负责人"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "path": "interviews/2026/对话_阶跃AI_钟经纬_2026-01-19.md",
+  "url": "https://mp.weixin.qq.com/s/A_rRsDuPE_lR5GWitHPSQA",
+  "date": "2026-01-19"
+ },
+ {
+  "type": "interview",
+  "team": "蚂蚁灵波",
+  "company": "蚂蚁灵波",
+  "entrepreneurs": [],
+  "interviewees": [
+   "沈宇军"
+  ],
+  "roles": [
+   "首席科学家"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "path": "interviews/2026/对话_蚂蚁灵波_沈宇军_2026-11-15.md",
+  "url": "https://mp.weixin.qq.com/s/7pPyuDfTjJYxLyqTbn3_Ww",
+  "date": "2026-11-15"
+ },
+ {
+  "type": "roundtable",
+  "team": "",
+  "company": "",
+  "entrepreneurs": [],
+  "roles": [],
+  "participants": [
+   "刘淼（星曜同谐联合创始人、清华大学人工智能学院助理教授）",
+   "张牧涵（无涯智远首席科学家、北京大学人工智能研究院助理教授）",
+   "施泽昆（Sea AI Lab AI4Science 团队研究工程师）",
+   "刘睿（华为香港研究所小艺大模型应用实验室主任）",
+   "张驰（西湖大学 AGI 实验室负责人）",
+   "刘东瑞（上海人工智能实验室智能体安全负责人）",
+   "杨凯森（Einsia AI Lab 负责人）",
+   "Google DeepMind 研究员（匿名）",
+   "海外 Frontier Lab 研究员（匿名）"
+  ],
+  "interviewers": [
+   "Founder Park",
+   "九坤创投"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "Founder Park × 九坤创投 研究者群访",
+  "tags": [
+   "大模型",
+   "AI 创业",
+   "研究者"
+  ],
+  "path": "roundtables/2026/圆桌_通用模型与专用模型_2026-12-21.md",
+  "url": "https://mp.weixin.qq.com/s/zpV6v0giC-QV4gJMG9IxZw",
+  "date": "2026-12-21"
+ },
+ {
+  "url": "https://mp.weixin.qq.com/s/1JHVqFzcInrXdHcxR7MGLg",
+  "date": "2026-11-17",
+  "type": "interview",
+  "team": "Photon",
+  "company": "Photon",
+  "entrepreneurs": [
+   "Ryan Zhu"
+  ],
+  "interviewees": [
+   "Ryan Zhu"
+  ],
+  "roles": [
+   "联合创始人"
+  ],
+  "interviewers": [
+   "Founder Park（未署名）"
+  ],
+  "editors": [
+   "Founder Park（未署名）"
+  ],
+  "occasion": "常规专访",
+  "path": "interviews/2026/对话_Photon_Ryan Zhu_2026-11-17.md"
+ }
+]

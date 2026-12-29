@@ -1,0 +1,46 @@
+{
+ "generated_at": "2026-12-29",
+ "counts": {
+  "total": 195,
+  "by_type": {
+   "roundtable": 26,
+   "interview": 126,
+   "livestream": 15,
+   "talk": 18,
+   "panel": 10
+  },
+  "by_year": {
+   "2023": {
+    "total": 28,
+    "interview": 14,
+    "talk": 5,
+    "roundtable": 7,
+    "panel": 1,
+    "livestream": 1
+   },
+   "2024": {
+    "total": 46,
+    "talk": 6,
+    "interview": 31,
+    "roundtable": 6,
+    "panel": 3
+   },
+   "2025": {
+    "total": 50,
+    "interview": 27,
+    "livestream": 6,
+    "panel": 4,
+    "roundtable": 9,
+    "talk": 4
+   },
+   "2026": {
+    "total": 71,
+    "roundtable": 4,
+    "interview": 54,
+    "livestream": 8,
+    "talk": 3,
+    "panel": 2
+   }
+  }
+ }
+}

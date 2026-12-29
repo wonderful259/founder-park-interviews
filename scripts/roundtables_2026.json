@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://mp.weixin.qq.com/s/_9inGaEqWmTK1VXUrnVWhQ",
+    "type": "roundtable",
+    "participants": ["丁鑫栋（特赞 CTO、atypica.AI 创始人）", "刘之（科锐国际 CTO）", "任喜亮（得物 效率工程负责人）", "吴光宇（百道数据 CEO）", "吴显昆（Kuse.ai CEO）"],
+    "entrepreneurs": ["丁鑫栋", "吴光宇", "吴显昆"],
+    "roles": ["特赞 CTO、atypica.AI 创始人", "百道数据 CEO", "Kuse.ai CEO"],
+    "occasion": "WAIC 期间 Founder Park「Builders' Night Talk」闭门会群访",
+    "interviewers": ["Founder Park 组织"],
+    "editors": ["Founder Park（未署名）"],
+    "tags": ["Agent", "组织管理", "企业服务"],
+    "slug": "AI-Native组织落地与FDE"
+  },
+  {
+    "url": "https://mp.weixin.qq.com/s/UFxCQDsOxKgmOoFepXGF0g",
+    "type": "roundtable",
+    "participants": ["陆剑锋（WIZ.AI 董事长兼联合创始人）", "Eileen Weng（Ateve 创始人兼 CEO）", "Bill Cao（易点天下 zMaticoo Demand VP）", "吴恺（Airwallex 空中云汇全球首席营收官）"],
+    "entrepreneurs": ["陆剑锋", "Eileen Weng"],
+    "roles": ["WIZ.AI 董事长兼联合创始人", "Ateve 创始人兼 CEO"],
+    "occasion": "AGI Playground 2026（新加坡）",
+    "interviewers": ["胡少阳（Stealth Startup 创始人，客串主持）"],
+    "editors": ["朱俊熹", "万户"],
+    "tags": ["Agent", "企业服务", "出海"],
+    "slug": "ToC与ToB的Agent机会"
+  },
+  {
+    "url": "https://mp.weixin.qq.com/s/gCivZSRqigey5WK_234eMA",
+    "type": "panel",
+    "participants": ["林敏（AMI Labs 创始科学家、新加坡负责人）", "Andrew Chen（Mind Lab 创始人兼总裁，Mindverse 心洲科技旗下）"],
+    "entrepreneurs": ["林敏", "Andrew Chen"],
+    "roles": ["AMI Labs 创始科学家、新加坡负责人", "Mind Lab 创始人兼总裁"],
+    "occasion": "AGI Playground 2026（新加坡）",
+    "interviewers": ["Founder Park（未署名）"],
+    "editors": ["Founder Park（未署名）"],
+    "tags": ["大模型", "Agent", "持续学习"],
+    "slug": "中美NeoLab与持续学习"
+  },
+  {
+    "url": "https://mp.weixin.qq.com/s/0uQOCXYXQpK3O-TY54DBRQ",
+    "type": "panel",
+    "participants": ["戴若犁（Noitom Robotics 创始人兼 CEO）", "李天羽（Archon Robotics 联合创始人兼 CEO）"],
+    "entrepreneurs": ["戴若犁", "李天羽"],
+    "roles": ["Noitom Robotics 创始人兼 CEO", "Archon Robotics 联合创始人兼 CEO"],
+    "occasion": "AGI Playground 2026（新加坡）",
+    "interviewers": ["Li Yuan（极客公园记者）"],
+    "editors": [],
+    "tags": ["具身智能", "机器人", "数据"],
+    "slug": "具身智能需要什么数据"
+  },
+  {
+    "url": "https://mp.weixin.qq.com/s/LjaIXj4t9HZQDLIwEN7u3Q",
+    "type": "roundtable",
+    "participants": ["Shubho Sangupta（Axiom Math 联合创始人兼 CTO）", "鲍科（Radixark 核心技术成员）", "于林希（SoTALab 联合创始人，主持）"],
+    "entrepreneurs": ["Shubho Sangupta", "于林希"],
+    "roles": ["Axiom Math 联合创始人兼 CTO", "SoTALab 联合创始人"],
+    "occasion": "AGI Playground 2026",
+    "interviewers": ["圆桌论坛"],
+    "editors": [],
+    "tags": ["大模型", "推理", "基础设施"],
+    "slug": "可验证AI与推理基础设施"
+  }
+]
