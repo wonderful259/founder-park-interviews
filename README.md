@@ -83,7 +83,9 @@ Founder Park（极客公园旗下内容品牌）微信公众号自 2023 年 3 �
 
 - MCP 地址：`https://gitmcp.io/wonderful259/founder-park-interviews`
 - 在支持远程 MCP 的客户端（Claude、Cursor、Codex 等）中添加该地址；
-- GitMCP 会读取仓库的 `llms.txt`、`llms-full.txt`、`README.md`，并提供文档检索/读取工具；工具名以客户端实际加载结果为准；
+- GitMCP 会读取仓库的 `llms.txt`、`llms-full.txt`、`README.md`。实测接入后的工具为 `fetch_founder_park_docs`（读取 `llms.txt`）、`search_founder_docs`（语义检索）、`search_founder_code`（代码搜索）和 `fetch_generic_url_content`（按绝对 URL 读取文件）；
+- 推荐使用方式：`fetch_founder_park_docs` 读取索引 → 在索引中定位标题与仓库路径 → 用 `fetch_generic_url_content` 读取 `https://raw.githubusercontent.com/wonderful259/founder-park-interviews/main/<仓库路径>`；
+- 当前测试中 `search_founder_docs` 对中文查询返回无结果（可能仍在索引或检索能力受限），此时请直接按上面的索引方式定位；
 - GitMCP 是第三方托管服务，只对公开仓库可用。若不可用，请回退到官方 GitHub MCP 或本地克隆。
 
 **GitHub 官方 MCP（支持 OAuth / PAT，适合以后扩展私有仓库）**

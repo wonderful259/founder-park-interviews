@@ -7,6 +7,8 @@
 - 路径为仓库内相对路径；图片路径已改写为仓库内相对路径。
 - 内容许可：CC BY-NC 4.0；引用请保留原文标题、原文链接与 Founder Park 署名。
 - MCP：GitMCP `https://gitmcp.io/wonderful259/founder-park-interviews`；GitHub 官方 MCP `https://api.githubcopilot.com/mcp/`。
+- 在 GitMCP 中：先调用 `fetch_founder_park_docs` 读取本文件；需要读 manifest 或某篇文章时，用 `fetch_generic_url_content` 读取 `https://raw.githubusercontent.com/wonderful259/founder-park-interviews/main/<仓库路径>`。
+- GitMCP 的语义检索 `search_founder_docs` 当前对中文查询命中不稳定；返回无结果时按上面的索引方式定位。
 
 共 195 篇。
 
